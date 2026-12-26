@@ -13,10 +13,9 @@ Notre livre de recettes familial : un petit site à consulter dans la cuisine, s
 
 ## Ajouter ou modifier quelque chose
 
-1. `git pull` sur `main`.
-2. Créer une branche : `recette/nom-de-la-recette`, `correction/…` ou `site/…`.
-3. Faire le changement, pousser, ouvrir une PR vers `main`.
-4. Relire sa propre PR et la fusionner soi-même. Le site se met à jour tout seul.
+1. Faire son changement sur une branche.
+2. Ouvrir une PR vers `main`.
+3. Relire son diff et fusionner soi-même. Le site se met à jour tout seul.
 
 Les balises du projet et les règles complètes sont dans [CLAUDE.md](CLAUDE.md).
 

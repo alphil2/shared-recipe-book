@@ -43,17 +43,13 @@ Pour Claude : ne jamais ajouter ce genre d'information dans un fichier, même si
 
 `main` est ce qui est publié : le site se met à jour tout seul quand `main` change.
 
-1. `git pull` sur `main` avant de commencer.
-2. Une branche par changement, avec un nom court : `recette/tarte-au-sucre`, `correction/temps-cuisson`, `site/recherche`.
-3. Pousser la branche et ouvrir une PR vers `main`.
-4. **Chacun relit sa propre PR et la fusionne lui-même.** L'approbation de l'autre n'est pas requise ; on la demande seulement si on veut un deuxième avis.
-5. Avant de fusionner : jeter un œil au diff, et vérifier que le site se construit encore.
-6. Fusionner de la façon qu'on veut, puis supprimer la branche.
-7. Si deux PR touchent le même fichier, on se parle. Pas de `push --force` sur `main`.
+1. Faire son changement sur une branche.
+2. Ouvrir une PR vers `main`.
+3. Relire son diff et fusionner soi-même.
 
-Pas de protection de branche, pas de gabarit de PR, pas de convention de message imposée. Un titre de PR qui dit ce qui change suffit.
+C'est tout. Pas d'approbation à attendre, pas de nom de branche imposé, pas de protection de branche. Si deux PR se marchent sur les pieds, on se parle.
 
-Pour Claude : travailler sur une branche, ne pas commiter, pousser ni fusionner sans qu'on le demande.
+Pour Claude : quand on demande un changement, faire la branche, le commit et la PR d'un coup, sans redemander à chaque étape. Ne jamais fusionner : c'est Alexe ou Philippe qui fusionne.
 
 ## Documents
 
