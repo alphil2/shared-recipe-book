@@ -1,0 +1,141 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "tofu-croustillant-brocoli",
+    "title": "Tofu croustillant au brocoli",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 3,
+    "yield": null,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Tofu ferme",
+        "quantity": 454,
+        "unit": "g",
+        "note": "1 bloc (16 oz), en cubes de 2 cm (¾ po)"
+      },
+      {
+        "section": null,
+        "name": "Fécule de maïs",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile de canola",
+        "quantity": 0.5,
+        "quantityMax": 1,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": "Sauce",
+        "name": "Sauce soya réduite en sodium",
+        "quantity": 0.25,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": "Sauce",
+        "name": "Sirop d'érable",
+        "quantity": 3,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": "Sauce",
+        "name": "Sauce sriracha",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Brocoli",
+        "name": "Bouquets de brocoli",
+        "quantity": 2,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": "Brocoli",
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "note": "hachée"
+      },
+      {
+        "section": "Brocoli",
+        "name": "Huile de canola",
+        "quantity": 2,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Brocoli",
+        "name": "Sauce aux huîtres",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Brocoli",
+        "name": "Eau",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mettre le tofu dans un bol et le saupoudrer de fécule. Remuer délicatement pour bien enrober les cubes."
+      },
+      {
+        "section": null,
+        "text": "Chauffer l'huile dans un poêlon à feu moyen-vif. Ajouter les cubes en les espaçant le plus possible. Cuire de 3 à 4 minutes, retourner et cuire encore 3 à 4 minutes. Répéter jusqu'à ce que toutes les faces soient dorées."
+      },
+      {
+        "section": "Sauce",
+        "text": "Retirer l'excès d'huile, puis ajouter les ingrédients de la sauce. Porter à ébullition en remuant pour enrober le tofu."
+      },
+      {
+        "section": "Brocoli",
+        "text": "Pendant ce temps, dans un grand poêlon à feu moyen-vif, faire sauter le brocoli et l'ail dans l'huile 1 minute. Ajouter la sauce aux huîtres et l'eau, puis cuire encore 1 minute."
+      },
+      {
+        "section": null,
+        "text": "Servir le tofu avec le brocoli."
+      }
+    ],
+    "notes": null,
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "144",
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 345,
+      "proteinG": 24,
+      "carbsG": 27,
+      "fatG": 27,
+      "fiberG": 2,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Traduit de l'anglais.",
+      "Valeurs nutritives transcrites telles qu'imprimées, mais incohérentes : 24 g de protéines, 27 g de glucides et 27 g de lipides donneraient environ 445 kcal, pas 345."
+    ]
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "steaks-sauce-olives-vin-blanc",
+    "title": "Steaks de faux-filet avec sauce aux olives vertes et au vin blanc",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": null,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Faux-filet de bœuf désossé",
+        "quantity": 2,
+        "unit": "unité",
+        "note": "450 g (1 lb) et environ 2,5 cm (1 po) d'épaisseur chacun, paré"
+      },
+      {
+        "section": null,
+        "name": "Sel",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      },
+      {
+        "section": null,
+        "name": "Poivre",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      },
+      {
+        "section": null,
+        "name": "Huile d'avocat",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": "ou autre huile neutre"
+      },
+      {
+        "section": null,
+        "name": "Beurre salé",
+        "quantity": 3,
+        "unit": "c. à soupe",
+        "note": "divisé"
+      },
+      {
+        "section": null,
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "note": "émincée"
+      },
+      {
+        "section": null,
+        "name": "Olives vertes farcies de piment",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": "hachées finement"
+      },
+      {
+        "section": null,
+        "name": "Vin blanc sec",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Saumure du contenant d'olives",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Vinaigre de xérès",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "text": "Bien assécher les faux-filets, puis les saler et les poivrer.",
+        "section": null
+      },
+      {
+        "text": "Chauffer l'huile à feu moyen-élevé dans une grande poêle, jusqu'à ce qu'elle fume à peine. Cuire les steaks d'un côté à feu moyen de 5 à 7 minutes, jusqu'à ce qu'ils soient bien dorés.",
+        "section": null
+      },
+      {
+        "text": "Retourner et cuire 3 minutes. Ajouter l'ail et 15 ml (1 c. à soupe) de beurre, puis cuire encore 4 à 5 minutes.",
+        "section": null
+      },
+      {
+        "text": "Laisser reposer les steaks 10 minutes sur une planche, sous de l'aluminium posé sans serrer.",
+        "section": null
+      },
+      {
+        "text": "Dans la même poêle, à feu moyen-élevé, cuire les olives 1 minute en remuant. Ajouter le vin, gratter le fond et laisser réduire environ 3 minutes, presque à sec.",
+        "section": null
+      },
+      {
+        "text": "Éteindre le feu, sans déplacer la poêle. Incorporer la saumure, le vinaigre et le reste du beurre jusqu'à ce qu'il fonde. Assaisonner, puis réserver à couvert hors du rond.",
+        "section": null
+      },
+      {
+        "text": "Trancher les steaks en biseau, de ½ à 1 cm (¼ à ½ po) d'épaisseur. Servir avec leur jus et la sauce.",
+        "section": null
+      }
+    ],
+    "notes": "Donne de 2 à 4 portions.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "106",
+      "url": null
+    },
+    "nutrition": null,
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Le livre indique « de 2 à 4 portions » ; le format accepte un seul nombre. Choisir le nombre de portions."
+    ]
+  }
+}

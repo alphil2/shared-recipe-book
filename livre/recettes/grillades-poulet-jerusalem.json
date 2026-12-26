@@ -1,0 +1,184 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "grillades-poulet-jerusalem",
+    "title": "Grillades de poulet style Jérusalem",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 4,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 10,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Gros oignon rouge",
+        "quantity": 1,
+        "unit": "unité",
+        "note": "coupé en deux et tranché finement"
+      },
+      {
+        "section": "Oignon mariné",
+        "name": "Vinaigre",
+        "quantity": 0.25,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": "Oignon mariné",
+        "name": "Allulose en poudre",
+        "quantity": 0.5,
+        "unit": "c. à thé",
+        "note": "ou autre sucrant faible en glucides"
+      },
+      {
+        "section": "Oignon mariné",
+        "name": "Sel",
+        "quantity": 0.5,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Sauce au tahini",
+        "name": "Tahini (beurre de sésame)",
+        "quantity": 0.333,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": "Sauce au tahini",
+        "name": "Jus de citron frais",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": "Sauce au tahini",
+        "name": "Sel",
+        "quantity": 0.5,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Sauce au tahini",
+        "name": "Poivre noir moulu",
+        "quantity": 0.5,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Sauce au tahini",
+        "name": "Eau",
+        "quantity": 6,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": "Poulet",
+        "name": "Huile d'olive extra-vierge",
+        "quantity": 3,
+        "unit": "c. à soupe",
+        "note": "de bonne qualité ; divisée"
+      },
+      {
+        "section": "Poulet",
+        "name": "Coriandre moulue",
+        "quantity": 0.5,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": "Poulet",
+        "name": "Piment de la Jamaïque moulu",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Poulet",
+        "name": "Curcuma",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Poulet",
+        "name": "Cannelle",
+        "quantity": 0.75,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Poulet",
+        "name": "Sel",
+        "quantity": 0.5,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Poulet",
+        "name": "Poivre noir moulu",
+        "quantity": 0.5,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Poulet",
+        "name": "Hauts de cuisses de poulet désossés sans peau",
+        "quantity": 900,
+        "unit": "g",
+        "note": "parés, en morceaux de 3,5 cm (1 ½ po)"
+      },
+      {
+        "section": "Poulet",
+        "name": "Jus de citron frais",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "text": "Dissoudre l'allulose et le sel dans le vinaigre. Y faire mariner 250 ml (1 tasse) de l'oignon.",
+        "section": "Oignon mariné"
+      },
+      {
+        "text": "Fouetter le tahini avec le jus de citron, le sel et le poivre, puis avec l'eau. Réserver.",
+        "section": "Sauce au tahini"
+      },
+      {
+        "text": "Enrober le poulet et le reste de l'oignon de 30 ml (2 c. à soupe) d'huile, des épices, du sel et du poivre.",
+        "section": "Poulet"
+      },
+      {
+        "text": "Bien chauffer le reste de l'huile à feu moyen-élevé dans une grande poêle antiadhésive. Cuire le poulet à découvert, en une seule couche, de 10 à 12 minutes. Ne remuer qu'aux 2 à 3 minutes. Il doit être doré et atteindre 74 °C (165 °F) au centre.",
+        "section": "Poulet"
+      },
+      {
+        "text": "Hors du feu, ajouter le jus de citron et ajuster l'assaisonnement.",
+        "section": "Poulet"
+      },
+      {
+        "text": "Servir avec un peu de sauce et l'oignon mariné, le reste de la sauce à part.",
+        "section": null
+      }
+    ],
+    "notes": null,
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "90",
+      "url": null
+    },
+    "nutrition": null,
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo."
+    ]
+  }
+}

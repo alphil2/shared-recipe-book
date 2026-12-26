@@ -1,0 +1,143 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "galettes-avoine",
+    "title": "Galettes à l'avoine",
+    "description": null,
+    "category": "dessert",
+    "tags": [],
+    "servings": null,
+    "yield": {
+      "quantity": 20,
+      "unit": "galettes"
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 12,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Beurre",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": "ramolli"
+      },
+      {
+        "section": null,
+        "name": "Cassonade",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": "légèrement tassée"
+      },
+      {
+        "section": null,
+        "name": "Banane moyenne",
+        "quantity": 3,
+        "unit": "unité",
+        "note": "très mûre et écrasée (environ 1 tasse au total)"
+      },
+      {
+        "section": null,
+        "name": "Œuf",
+        "quantity": 1,
+        "unit": "unité",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Vanille",
+        "quantity": 2,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Flocons d'avoine à cuisson rapide (gruau)",
+        "quantity": 3,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Farine de blé entier",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Bicarbonate de soude",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Cannelle moulue",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pépites de chocolat mi-sucré",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": "ou chocolat noir concassé"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Placer la grille au centre du four et préchauffer à 180 °C (350 °F)."
+      },
+      {
+        "section": null,
+        "text": "Dans un grand bol, fouetter le beurre, la cassonade et les bananes à la fourchette jusqu'à consistance crémeuse. Ajouter l'œuf et la vanille, puis fouetter de nouveau."
+      },
+      {
+        "section": null,
+        "text": "Dans un autre bol, mélanger l'avoine, la farine, le bicarbonate et la cannelle."
+      },
+      {
+        "section": null,
+        "text": "Verser les ingrédients secs dans les liquides et mélanger pour humecter. Incorporer le chocolat."
+      },
+      {
+        "section": null,
+        "text": "Répartir sur une plaque couverte de papier parchemin, environ 30 ml (2 c. à soupe) par galette. Aplatir légèrement à la fourchette."
+      },
+      {
+        "section": null,
+        "text": "Cuire 12 minutes, ou jusqu'à ce que le contour soit légèrement doré et le centre encore tendre."
+      }
+    ],
+    "notes": "Avec un fruit et un yogourt, dépanne un matin pressé.",
+    "variants": [
+      "Ajouter des fruits séchés (canneberges, cerises, raisins, abricots ou dattes hachés), des noix de Grenoble, des amandes ou des graines de citrouille, de tournesol ou de soya.",
+      "Remplacer les bananes par la même quantité de compote de pommes non sucrée.",
+      "Allergie aux produits laitiers : utiliser une margarine sans produit laitier et remplacer le chocolat par des fruits séchés."
+    ],
+    "storage": "1 semaine au réfrigérateur ou 2 mois au congélateur. Laisser refroidir complètement avant de ranger dans un contenant hermétique.",
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "242",
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 202,
+      "proteinG": 3,
+      "carbsG": 27,
+      "fatG": 9,
+      "fiberG": 2,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Le livre donne 20 galettes, sans nombre de portions. Les valeurs nutritives sont « par portion » : probablement 1 galette, à confirmer."
+    ]
+  }
+}

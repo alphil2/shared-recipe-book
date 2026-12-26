@@ -1,0 +1,169 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "bol-de-riz-du-sportif",
+    "title": "Le bol de riz du sportif",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 6,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Riz basmati",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Bouillon de légumes ou de poulet",
+        "quantity": 2,
+        "unit": "tasse",
+        "note": "réduit en sodium"
+      },
+      {
+        "section": null,
+        "name": "Huile d'olive",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Céleri",
+        "quantity": 2,
+        "unit": "branche",
+        "note": "haché finement"
+      },
+      {
+        "section": null,
+        "name": "Poivron rouge",
+        "quantity": 1,
+        "unit": "unité",
+        "note": "en petits dés"
+      },
+      {
+        "section": null,
+        "name": "Poivron orange",
+        "quantity": 1,
+        "unit": "unité",
+        "note": "en petits dés"
+      },
+      {
+        "section": null,
+        "name": "Petits pois verts",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": "surgelés"
+      },
+      {
+        "section": null,
+        "name": "Maïs en grains",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": "surgelé"
+      },
+      {
+        "section": null,
+        "name": "Poulet cuit",
+        "quantity": 2,
+        "unit": "tasse",
+        "note": "coupé en dés"
+      },
+      {
+        "section": null,
+        "name": "Paprika fumé doux",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Cumin moulu",
+        "quantity": 0.5,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Poivre",
+        "quantity": null,
+        "unit": null,
+        "note": "du moulin"
+      },
+      {
+        "section": null,
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "pincée",
+        "note": "à l'étape 4"
+      },
+      {
+        "section": null,
+        "name": "Coriandre fraîche",
+        "quantity": 0.25,
+        "unit": "tasse",
+        "note": "hachée finement ; ou autre herbe fraîche"
+      },
+      {
+        "section": null,
+        "name": "Lime",
+        "quantity": 2,
+        "unit": "unité",
+        "note": "en quartiers"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mélanger le riz et le bouillon dans une casserole moyenne. Porter à ébullition à feu vif, puis couvrir et laisser mijoter 15 minutes à feu doux. Retirer du feu sans soulever le couvercle. Éviter de trop cuire le riz : il finira de cuire avec le reste."
+      },
+      {
+        "section": null,
+        "text": "Pendant ce temps, chauffer un poêlon antiadhésif et y étendre l'huile au pinceau. Cuire le céleri 5 minutes à feu moyen-vif."
+      },
+      {
+        "section": null,
+        "text": "Ajouter les poivrons, les pois et le maïs. Cuire encore 5 minutes à feu moyen en remuant quelques fois."
+      },
+      {
+        "section": null,
+        "text": "Quand les légumes sont tendres, ajouter le poulet, le paprika, le cumin, beaucoup de poivre et une pincée de sel. Bien mélanger, puis incorporer délicatement le riz. Retirer du feu."
+      },
+      {
+        "section": null,
+        "text": "Servir dans des bols, avec la coriandre et les quartiers de lime."
+      }
+    ],
+    "notes": "Convient la veille ou le jour d'une compétition, car le plat est facile à digérer. Avant l'effort, le livre conseille d'éviter l'ail, l'oignon, le piment, les épices et les plats gras.",
+    "variants": [
+      "Remplacer le poulet par une autre protéine maigre : crevettes nordiques, thon, filet de porc, crabe ou saumon en conserve.",
+      "Légumineuses ou tofu, seulement si on a l'habitude d'en manger. Ne pas essayer un nouvel aliment avant un match important."
+    ],
+    "storage": "4 jours au réfrigérateur. Ne se congèle pas.",
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "134",
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 291,
+      "proteinG": 21,
+      "carbsG": 43,
+      "fatG": 4,
+      "fiberG": 4,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo."
+    ]
+  }
+}

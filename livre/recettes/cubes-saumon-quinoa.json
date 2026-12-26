@@ -1,0 +1,154 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "cubes-saumon-quinoa",
+    "title": "Cubes de saumon et quinoa",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 4,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 30,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Sauce soya réduite en sodium",
+        "quantity": 0.25,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile de canola",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile de sésame",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Jus de citron",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Gingembre frais",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": "haché"
+      },
+      {
+        "section": null,
+        "name": "Filet de saumon frais",
+        "quantity": 600,
+        "unit": "g",
+        "note": "sans la peau, en cubes de 2,5 cm (1 po)"
+      },
+      {
+        "section": "Quinoa",
+        "name": "Huile de canola",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": "Quinoa",
+        "name": "Oignon jaune",
+        "quantity": 1,
+        "unit": "unité",
+        "note": "en dés"
+      },
+      {
+        "section": "Quinoa",
+        "name": "Quinoa",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": "Quinoa",
+        "name": "Bouillon de poulet",
+        "quantity": 1.333,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": "Quinoa",
+        "name": "Coriandre fraîche",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": "hachée"
+      },
+      {
+        "section": "Quinoa",
+        "name": "Sel",
+        "quantity": 1,
+        "unit": "pincée",
+        "note": null
+      },
+      {
+        "section": "Quinoa",
+        "name": "Poivre noir",
+        "quantity": 0.25,
+        "unit": "c. à thé",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Dans un grand sac hermétique, mélanger la sauce soya, les huiles de canola et de sésame, le jus de citron et le gingembre. Ajouter le saumon et laisser mariner environ 2 heures au réfrigérateur, pas plus, sinon il sera trop salé."
+      },
+      {
+        "section": null,
+        "text": "Placer la grille au centre du four et préchauffer le gril. Couvrir une plaque de papier parchemin."
+      },
+      {
+        "section": "Quinoa",
+        "text": "Pendant ce temps, chauffer l'huile de canola dans une casserole à feu moyen-vif et faire dorer l'oignon. Ajouter le quinoa et remuer 1 minute, jusqu'à ce qu'il soit légèrement grillé. Ajouter le bouillon et porter à ébullition. Couvrir et cuire 18 minutes à feu doux. Retirer du feu, défaire à la fourchette et laisser reposer 5 minutes. Ajouter la coriandre, le sel et le poivre."
+      },
+      {
+        "section": null,
+        "text": "Égoutter le saumon, le déposer sur la plaque et cuire 10 minutes au centre du four."
+      },
+      {
+        "section": null,
+        "text": "Servir le saumon avec le quinoa."
+      }
+    ],
+    "notes": "Prévoir 2 heures de marinade en plus de la préparation et de la cuisson.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 545,
+      "proteinG": 38,
+      "carbsG": 34,
+      "fatG": 28,
+      "fiberG": 4,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Numéro de page non visible sur la photo.",
+      "Traduit de l'anglais."
+    ]
+  }
+}

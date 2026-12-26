@@ -1,0 +1,112 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "granola-no-1",
+    "title": "Granola no 1",
+    "description": null,
+    "category": "breakfast",
+    "tags": [],
+    "servings": 14,
+    "yield": null,
+    "prepMinutes": 10,
+    "cookMinutes": 30,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Gros flocons d'avoine",
+        "quantity": 4,
+        "unit": "tasse",
+        "note": "à l'ancienne, pas instantanés"
+      },
+      {
+        "section": null,
+        "name": "Amandes",
+        "quantity": 0.75,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Graines de lin moulues",
+        "quantity": 0.25,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sirop d'érable",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Beurre",
+        "quantity": 0.25,
+        "unit": "tasse",
+        "note": "fondu"
+      },
+      {
+        "section": null,
+        "name": "Cannelle moulue",
+        "quantity": 2,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sel",
+        "quantity": 0.5,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Raisins secs",
+        "quantity": 0.75,
+        "unit": "tasse",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Placer la grille au centre du four et préchauffer à 150 °C (300 °F). Couvrir une plaque de papier parchemin."
+      },
+      {
+        "section": null,
+        "text": "Mélanger tous les ingrédients sauf les raisins. Étaler sur la plaque et cuire 30 minutes au centre du four, en remuant à mi-cuisson."
+      },
+      {
+        "section": null,
+        "text": "Sortir du four, ajouter les raisins et remuer."
+      }
+    ],
+    "notes": "Une portion = 125 ml (½ tasse). Servir avec du yogourt, de la compote de pommes, du lait ou de la boisson de soya, et des fruits frais. Toujours ajouter les fruits séchés après la cuisson, car ils brûlent facilement.",
+    "variants": [
+      "Remplacer les amandes par d'autres noix ou graines et les raisins par d'autres fruits séchés (pacanes et canneberges, pistaches et abricots)."
+    ],
+    "storage": "Jusqu'à 6 mois à température ambiante, dans un contenant hermétique.",
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "98",
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 247,
+      "proteinG": 6,
+      "carbsG": 34,
+      "fatG": 11,
+      "fiberG": 4,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Traduit de l'anglais."
+    ]
+  }
+}
