@@ -20,9 +20,9 @@ Une décision **Validée** ne change pas sans autorisation. Une décision **Prop
 
 | N° | Décision |
 |---|---|
-| D-01 | React, TypeScript, Vite, Supabase et Vercel, offres gratuites |
+| D-01 | React, TypeScript et Vite. *Supabase et Vercel : remplacés par A-01* |
 | D-02 | Contrat JSON natif 1.0. Tout changement est documenté ; aucun changement incompatible sans autorisation |
-| D-03 | Dépôt GitHub `shared-recipe-book` **privé**, source de vérité technique |
+| D-03 | Dépôt GitHub `shared-recipe-book` **privé**, source de vérité technique. *Propriétaire : voir A-02* |
 | D-04 | Identité propre, chaleureuse et familiale : un beau livre de recettes moderne. Détail plus bas |
 | M-10 | La compatibilité manuelle avec HYBRID 2027 telle que décrite suffit ; ne pas la complexifier |
 
@@ -41,19 +41,42 @@ Une décision **Validée** ne change pas sans autorisation. Une décision **Prop
 | T-01 | Titres en Lora, incluse dans l'application ; texte dans la police du système (San Francisco sur iPhone) | Chaleur des titres, lecture nette, aucun service externe |
 | T-02 | Texte et boutons en olive ; terracotta foncé `#97502F` pour le texte | Contraste d'au moins 4,5 pour 1 |
 | T-03 | Sans photo : une illustration par catégorie | Présentation soignée sans image inventée |
-| T-04 | Suppression avec confirmation et « Annuler » pendant 8 secondes | La corbeille (D-09) n'est pas encore décidée |
+| T-04 | Suppression avec confirmation et « Annuler » pendant 8 secondes | Évite une perte accidentelle sur l'appareil |
 | T-05 | Aucun changement au contrat JSON 1.0 | La photo reste hors du contrat |
+
+## Réorientation « 100 % GitHub » (2026-12-26)
+
+Validée par Alexandra. Elle remplace D-01 (pour Supabase et Vercel) et D-03 (pour le propriétaire), et modifie M-06.
+
+| N° | Décision |
+|---|---|
+| A-01 | GitHub est l'unique source de vérité et le seul service : dépôt, Actions, Pages. Ni Supabase, ni Vercel, ni base de données |
+| A-02 | Dépôt privé, propriété de Philippe (`alphil2`), avec Alexandra (`alexeturgeon11`) comme collaboratrice. Transfert vérifié : mêmes branches, mêmes commits |
+| A-03 | Recettes en JSON, un fichier par recette ; photos compressées dans le dépôt |
+| A-04 | Collaboration par branches et pull requests ; déploiement automatique après fusion dans `main` |
+| A-05 | Favoris en stockage local, par appareil |
+| A-06 | L'interface du lot 1 est validée et préservée |
+| A-07 | Contrat JSON 1.0 et compatibilité HYBRID 2027 conservés |
+| A-08 | **Aucune publication du site sans autorisation explicite** |
+
+### Décisions du lot 0 devenues sans objet
+
+| N° | Sujet | Remplacé par |
+|---|---|---|
+| D-05 | Comptes et mots de passe | Aucun compte dans l'application ; voir D-11 |
+| D-07 | Droits des membres | Droits du dépôt GitHub |
+| D-08 | Hors ligne | Tout le livre est gardé sur l'appareil, en lecture |
+| D-09 | Corbeille | Historique Git |
+| D-10 | Sauvegarde | Historique Git et copies locales du dépôt |
 
 ## À valider
 
 | N° | Proposition | Autre possibilité | Nécessaire avant |
 |---|---|---|---|
-| D-05 | Courriel et mot de passe ; comptes créés par la propriétaire, inscription publique fermée | Invitations par courriel, avec un service d'envoi externe | Lot 2 |
-| D-06 | Accepter la sauvegarde HYBRID, lue sur l'appareil, pour récupérer les recettes | Ajouter un export de bibliothèque dans HYBRID (autorisation requise) | Lot 3 |
-| D-07 | Tous les membres peuvent modifier et supprimer toutes les recettes | Suppression réservée à l'auteur et à la propriétaire | Lot 2 |
-| D-08 | Hors ligne : lecture et mode cuisine seulement | Modification hors ligne, nettement plus complexe | Lot 2 |
-| D-09 | Corbeille ; suppression définitive manuelle par la propriétaire | Suppression immédiate | Lot 2 |
-| D-10 | Sauvegarde : export complet du livre à la main, photos comprises | Supabase Pro, à partir de 25 $ US par mois | Lot 5 |
+| D-11 | Site public, mais **livre chiffré** avec une phrase de passe familiale | Site ouvert à tous | Lot 2 |
+| D-12 | Dans l'application, ajouts et modifications restent des brouillons à partager comme fichiers | Application en lecture seule, sans bouton d'ajout | Lot 2 |
+| D-13 | `main` protégée : pull request et contrôles réussis, sans approbation obligatoire de l'autre personne | Exiger l'approbation de l'autre personne | Lot 2 |
+| D-06 | Accepter la sauvegarde HYBRID, lue sur l'appareil, pour récupérer les recettes | Ajouter un export dans HYBRID (autorisation requise) | Lot 3 |
 
 ## Choix de contrat à remarquer (inclus dans D-02)
 
@@ -65,7 +88,3 @@ Une décision **Validée** ne change pas sans autorisation. Une décision **Prop
 | `reviewNotes` | Rend visibles les doutes de ChatGPT avant l'import |
 | Pas d'`id` dans les fichiers de ChatGPT | Évite d'écraser une autre recette |
 | Pas de photo dans le JSON | Fichiers légers ; un lien temporaire expirerait |
-
-## Pourquoi pas de lien de connexion par courriel (D-05)
-
-Sur iPhone, un lien reçu par courriel s'ouvre dans Safari, dont la session est séparée de celle de l'application installée. De plus, les courriels intégrés de Supabase ne partent que vers l'équipe du projet. Le mot de passe évite ces deux problèmes. Contrepartie : en cas d'oubli, la propriétaire doit intervenir.

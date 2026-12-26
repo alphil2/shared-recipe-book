@@ -6,14 +6,14 @@ Réunir les recettes de la famille (livres, cartes manuscrites, recettes personn
 
 ## Pour qui
 
-Une famille. Quelques personnes, chacune avec son compte, surtout sur iPhone. Le projet n'est pas commercial.
+Une famille, surtout sur iPhone. Philippe et Alexandra enrichissent le livre ; les autres le consultent. Le projet n'est pas commercial.
 
 ## Principes
 
 - La simplicité avant la sophistication.
 - La bibliothèque est l'écran d'accueil ; aucun tableau de bord.
 - Une information inconnue reste inconnue.
-- Les recettes appartiennent à la famille : on peut toujours tout exporter.
+- Les recettes appartiennent à la famille : elles restent dans des fichiers lisibles, avec tout leur historique.
 - L'application est indépendante de HYBRID 2027 ; les échanges se font par fichier, à la main.
 
 ## Ce que l'application n'est pas
@@ -27,4 +27,4 @@ Une famille. Quelques personnes, chacune avec son compte, surtout sur iPhone. Le
 - Retrouver une recette en quelques secondes sur son téléphone.
 - Ajouter une recette photographiée sans la retaper.
 - Cuisiner du début à la fin sans quitter la fiche.
-- Une recette ajoutée par un membre est visible par les autres.
+- Une recette fusionnée dans GitHub apparaît chez tous, sans autre manipulation.

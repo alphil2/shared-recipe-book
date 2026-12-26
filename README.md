@@ -2,7 +2,7 @@
 
 Une bibliothèque de recettes pour la famille : à consulter dans la cuisine, à enrichir ensemble, sur téléphone d'abord.
 
-**État : lot 0 validé le 2026-12-26 ; lot 1 (interface) développé et testé, à valider sur iPhone.** Les recettes sont fictives et restent sur l'appareil.
+**État : lots 0 et 1 validés.** L'interface existe, avec des recettes fictives. Tout le projet reposera sur GitHub : recettes, photos, tests et site. Le site n'est pas publié.
 
 ## Contenu
 
@@ -15,6 +15,7 @@ Une bibliothèque de recettes pour la famille : à consulter dans la cuisine, à
 ## Par où commencer
 
 - Comprendre le projet : [docs/00-VISION.md](docs/00-VISION.md)
+- Ajouter une recette : [docs/07-AJOUTER-UNE-RECETTE.md](docs/07-AJOUTER-UNE-RECETTE.md)
 - Décisions à prendre : [docs/05-DECISIONS.md](docs/05-DECISIONS.md)
 - Transformer une photo de recette en JSON avec ChatGPT : [docs/04-EXTRACTION-PROTOCOL.md](docs/04-EXTRACTION-PROTOCOL.md)
 

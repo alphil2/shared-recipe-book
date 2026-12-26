@@ -1,126 +1,108 @@
 # Architecture
 
-Statut : **validée** le 2026-12-26 (D-01) ; les points liés à D-05 à D-10 restent à confirmer dans leur lot. Limites des services vérifiées dans leur documentation le 2026-12-26.
+Statut : **validée** le 2026-12-26 (réorientation « 100 % GitHub », décision A-01). Elle remplace l'architecture Supabase et Vercel du lot 0, qui n'a jamais été mise en place. Les points D-11 à D-13 restent à décider. Règles de GitHub vérifiées dans sa documentation le même jour.
 
-## 1. Verdict
+## 1. Vue d'ensemble
 
-L'architecture proposée au mandat convient : React, TypeScript, Supabase, Vercel et PWA. Une application familiale tient dans les offres gratuites, à trois conditions : prévoir nos propres sauvegardes, ne pas dépendre des courriels de Supabase et compresser les photos.
+```
+Dépôt privé alphil2/shared-recipe-book
+  src/              application
+  livre/recettes/   une recette par fichier JSON
+  livre/photos/     une photo par recette, facultative
+        │  branche → pull request → contrôles → fusion dans main
+        ▼
+  GitHub Actions    contrôles, tests, compilation, déploiement
+        ▼
+  GitHub Pages      site https://alphil2.github.io/shared-recipe-book/
+        ▼
+  iPhone            PWA, copie hors ligne, favoris sur l'appareil
+```
 
-| Élément | Choix | Raison |
-|---|---|---|
-| Interface | React + TypeScript | Comme HYBRID 2027 |
-| Compilation | Vite | HYBRID compile tout dans un seul fichier avec un script maison ; ce besoin n'existe pas ici |
-| Données, comptes, photos | Supabase | Une base PostgreSQL avec des règles d'accès par ligne, adaptées au partage |
-| Hébergement | Vercel, offre Hobby | Gratuite pour un usage personnel non commercial |
-| Validation JSON | Ajv + schémas du dossier `schemas/` | Les schémas officiels servent aussi dans l'application |
-| Tests | Vitest, Playwright (Chromium et WebKit) | Comme demandé |
-
-Pas de bibliothèque d'état, de composants ou de routage au départ ; en ajouter une demande une décision. Les versions exactes seront fixées au lot 1.
-
-## 2. Limites des offres gratuites
-
-| Limite | Conséquence |
+| Besoin | Solution |
 |---|---|
-| Supabase met en pause un projet gratuit trop peu actif pendant une semaine | Peu probable avec un usage quotidien. Les données sont conservées ; il faut réactiver le projet à la main |
-| Aucune sauvegarde automatique | Corbeille (D-09) et export complet régulier (D-10) |
-| Base 500 Mo, fichiers 1 Go, transfert 5 Go par mois | Photos réduites avant l'envoi. À environ 300 Ko chacune (hypothèse), 1 Go en contient environ 3 000 |
-| Courriels intégrés : 2 par heure, seulement vers les membres de l'équipe du projet Supabase | Comptes créés par la propriétaire (D-05), ou service de courriel externe |
-| Vercel Hobby : 100 Go par mois ; le service est suspendu en cas de dépassement, sans facture | Largement suffisant |
+| Source de vérité | dépôt GitHub privé, propriété de Philippe (`alphil2`) |
+| Données | fichiers JSON au contrat 1.0 |
+| Contrôles et tests | GitHub Actions |
+| Hébergement | GitHub Pages |
+| Application | React, TypeScript, Vite, inchangés |
+| Favoris | stockage local de chaque appareil |
 
-L'offre Supabase Pro commence à 25 $ US par mois et ajoute des sauvegardes quotidiennes. Elle n'est pas nécessaire au départ.
+Aucune base de données, aucun compte dans l'application, aucun autre service.
 
-Sources : [Supabase, tarifs](https://supabase.com/pricing) · [mise en pause](https://supabase.com/kb/faqs/platform/free-project-pausing) · [courriels](https://supabase.com/docs/guides/auth/auth-smtp) · [limites d'authentification](https://supabase.com/docs/guides/auth/rate-limits) · [Vercel Hobby](https://vercel.com/docs/plans/hobby)
+## 2. Visibilité du site : à décider avant toute publication (D-11)
 
-## 3. Vue d'ensemble
+**Un site GitHub Pages est public, même si son dépôt est privé.** Seule une organisation GitHub Enterprise Cloud peut en limiter l'accès ; l'abonnement personnel de Philippe ne le permet pas.
+
+Sans protection, toute personne qui a l'adresse peut lire les recettes, les notes et les photos. Une demande aux moteurs de recherche de ne pas indexer le site n'est pas une protection.
+
+| Option | Pour | Contre |
+|---|---|---|
+| **A. Livre chiffré, phrase de passe familiale (recommandée)** | Le site est public, mais son contenu est illisible sans la phrase. Reste entièrement dans GitHub | Phrase à entrer une fois par appareil ; la changer n'efface pas les copies déjà téléchargées |
+| B. Site ouvert | Le plus simple | Recettes de famille visibles par tous ; les textes et photos de livres publiés poseraient un problème de droits d'auteur |
+| C. GitHub Enterprise Cloud | Accès réservé aux membres | Organisation et abonnement plus chers, démesurés pour une famille |
+
+### Fonctionnement de l'option A
+
+- Pendant la compilation, GitHub Actions chiffre recettes et photos (AES-GCM 256 bits, clé dérivée par PBKDF2). Le site ne contient que ces fichiers chiffrés et le code de l'application.
+- La phrase est un secret GitHub Actions. Elle n'est ni dans le dépôt, ni dans le site.
+- L'application la demande à la première ouverture, puis garde la clé sur l'appareil.
+- Les fichiers chiffrés étant publics, quelqu'un peut essayer des phrases sans limite. Il faut donc une phrase **longue et tirée au hasard**, d'au moins six mots.
+- Une seule phrase pour toute la famille : on ne peut pas retirer l'accès à une seule personne sans la changer pour tous.
+
+## 3. Données
 
 ```
-iPhone / navigateur
-  PWA React ── lecture hors ligne : copie locale de la dernière synchronisation
-     │ HTTPS, session de la personne
-  Supabase ── Auth (comptes) · PostgreSQL + RLS (données) · Storage privé (photos)
-
-  Vercel ── ne sert que les fichiers de l'application ; aucune donnée n'y passe
-
-HYBRID 2027 ◄── fichiers JSON, transférés à la main ──► PWA (conversion sur l'appareil)
+livre/recettes/pouding-erable.json
+livre/photos/pouding-erable.jpg
 ```
 
-Il n'y a pas de serveur à maintenir. La conversion HYBRID, la validation et la réduction des photos se font sur l'appareil.
+- Chaque fichier est une enveloppe `sharedRecipeBook.recipe` 1.0. **Le contrat ne change pas.**
+- Le nom du fichier est l'`id` de la recette. Dans le dépôt, l'`id` est obligatoire et ne change plus, même si le titre change.
+- La photo porte le même nom. Elle n'est donc pas citée dans le JSON.
+- Photo : JPEG, 1280 px au plus grand côté, 500 Ko au maximum, sans position GPS.
+- `revision` augmente à chaque modification ; la conversion HYBRID 2027 s'en sert.
+- Les tags du livre sont l'ensemble des tags des recettes. Renommer un tag modifie chaque fichier concerné.
+- Supprimer une recette, c'est supprimer son fichier. L'historique Git permet de la retrouver.
 
-**Synchronisation.** Les données sont relues à l'ouverture, au retour dans l'application et après chaque enregistrement. Pas de temps réel : il n'apporte rien à une recette lue par deux personnes.
+À la compilation, les fichiers sont réunis pour que l'application charge vite et fonctionne hors ligne.
 
-**Hors ligne (D-08).** Consultation et mode cuisine fonctionnent avec la dernière copie. Ajouter ou modifier demande une connexion, ce qui évite des conflits de fusion.
+## 4. Contribuer
 
-## 4. Modèle de données
+Une branche par ajout, une pull request, des contrôles, puis la fusion. Mode d'emploi : [07-AJOUTER-UNE-RECETTE.md](07-AJOUTER-UNE-RECETTE.md).
 
-```
-profiles ──< book_members >── books ──< recipes >──< recipe_tags >── tags
-    └──────────< favorites >──────────────┘
-```
+**Limite importante : le bouton « Enregistrer » de l'application ne peut pas écrire dans GitHub.** Un site statique n'a pas de serveur. Il faudrait garder un jeton GitHub dans le téléphone. Or les jetons limités à un seul dépôt ne fonctionnent pas pour une collaboratrice, comme Alexandra ; il lui faudrait un jeton donnant accès à tous ses dépôts. Ce risque est trop grand pour un livre de recettes.
 
-| Table | Colonnes principales |
+Proposition (D-12) : l'interface reste identique. Un ajout ou une modification est gardé comme **brouillon sur l'appareil**, puis partagé sous forme de fichier à verser dans GitHub.
+
+## 5. Contrôles automatiques
+
+| Quand | Contrôles |
 |---|---|
-| `profiles` | `user_id` (PK, compte), `display_name` |
-| `books` | `id`, `name`, `created_by`, `created_at` |
-| `book_members` | `book_id`, `user_id` (PK double), `role` : `owner` ou `member` |
-| `recipes` | voir plus bas |
-| `tags` | `id`, `book_id`, `name`, `name_key` ; unique (`book_id`, `name_key`) |
-| `recipe_tags` | `book_id`, `recipe_id`, `tag_id` ; clés étrangères composées avec `book_id` : un tag d'un autre livre est impossible |
-| `favorites` | `user_id`, `recipe_id` (PK double) |
+| Pull request et branches | schéma JSON, `id` unique et égal au nom du fichier, doublons de titre, photo sans recette, taille et GPS des photos, tests unitaires, parcours Chromium et WebKit |
+| Fusion dans `main` | les mêmes, puis compilation et déploiement |
 
-### Table `recipes`
+Le déploiement automatique sera ajouté au lot 2, mais **ne sera activé qu'après la décision D-11 et l'autorisation de publier**.
 
-| Colonne | Type | Note |
-|---|---|---|
-| `id` | uuid, PK | interne |
-| `book_id` | uuid | livre |
-| `external_id` | text | l'`id` des fichiers JSON ; unique (`book_id`, `external_id`) |
-| `title`, `description`, `notes`, `storage` | text | seul le titre est obligatoire |
-| `category` | text | limité aux six identifiants |
-| `servings`, `yield_quantity`, `yield_unit` | numeric, numeric, text | `null` = inconnu |
-| `prep_minutes`, `cook_minutes` | integer | `null` = inconnu |
-| `ingredients`, `steps`, `variants` | jsonb | même forme que le contrat JSON |
-| `source`, `nutrition`, `interop` | jsonb | facultatifs |
-| `photo_path` | text | fichier dans le stockage privé |
-| `revision` | integer | +1 à chaque modification |
-| `created_by`, `updated_by`, `created_at`, `updated_at` | | remplis par la base |
-| `deleted_at` | timestamptz | corbeille |
+## 6. Sécurité et limites
 
-**Pourquoi deux identifiants ?** Une recette venue de HYBRID garde son identifiant d'origine, et la même recette peut exister dans deux livres.
+- Dépôt privé ; accès en écriture pour Philippe et Alexandra seulement. Sur un compte personnel, un collaborateur a toujours le droit d'écrire.
+- `main` protégée : fusion par pull request, contrôles réussis (D-13).
+- Les workflows n'ont que les droits nécessaires ; le déploiement ne se lance que depuis `main`.
+- Une photo ou une recette retirée reste dans l'historique du dépôt privé.
+- Le texte des recettes est affiché comme du texte, jamais comme du HTML ; seuls les liens `http(s)` sont acceptés.
 
-**Pourquoi des ingrédients en `jsonb` ?** Une recette se lit et s'enregistre toujours en entier. Des tables séparées compliqueraient l'ordre, l'import et la concurrence sans servir une fonction demandée. La base contrôle que ce sont bien des listes.
+| Limite de GitHub | Conséquence |
+|---|---|
+| Pages depuis un dépôt privé : GitHub Pro, Team ou Enterprise | À confirmer sur le compte de Philippe : un abonnement Copilot seul ne suffit pas |
+| Site publié : 1 Go au maximum ; dépôt : 1 Go recommandé | À 300 Ko par photo (hypothèse), environ 3 000 photos |
+| Trafic : environ 100 Go par mois | Largement suffisant |
+| Actions, dépôt privé, GitHub Pro : crédit mensuel de 18 $ US, soit environ 3 000 minutes | Une exécution actuelle utilise environ 3 à 4 minutes. L'usage est imputé au compte de Philippe |
 
-**Modifications simultanées.** L'enregistrement précise la révision de départ. Si elle a changé, rien n'est écrasé et l'application le signale.
+**Sauvegarde.** Chaque copie locale du dépôt contient tout l'historique. Celle d'Alexandra sert de deuxième exemplaire, à condition d'être mise à jour.
 
-## 5. Sécurité
+**Adresse.** L'application sera servie sous `/shared-recipe-book/` ; la compilation et la PWA devront en tenir compte au lot 2.
 
-- RLS activée sur toutes les tables ; sans règle, l'accès est refusé.
-- Une fonction `is_member(book_id)`, dans un schéma non exposé, sert de base aux règles.
-
-| Objet | Lire | Écrire |
-|---|---|---|
-| `books` | membres | propriétaire |
-| `book_members` | membres du livre | propriétaire ; le dernier propriétaire ne peut pas être retiré |
-| `recipes`, `tags`, `recipe_tags` | membres | membres, sans pouvoir déplacer une recette vers un autre livre |
-| `favorites` | soi-même | soi-même, pour une recette d'un de ses livres |
-| `profiles` | soi-même et les membres de ses livres | soi-même |
-| Photos | membres du livre | membres du livre |
-
-- Photos dans un espace **privé**, au chemin `<book_id>/<recipe_id>/<fichier>`, lues par des liens temporaires. L'application retire la position GPS en recompressant l'image.
-- Inscription publique **désactivée**.
-- Import en lot par une fonction SQL exécutée avec les droits de la personne : tout ou rien, RLS comprise.
-- La clé publique de Supabase est visible dans l'application, par conception : la protection vient de RLS. La clé `service_role` ne va ni dans le dépôt, ni dans l'application, ni dans une variable `VITE_…`.
-- Le texte importé est affiché comme du texte, jamais comme du HTML ; seuls les liens `http(s)` sont acceptés.
-
-## 6. Tests
-
-| Niveau | Contenu | Où |
-|---|---|---|
-| Contrats | schémas, exemples, cas refusés, conversions HYBRID avec des fichiers fictifs figés | ordinateur et GitHub Actions |
-| Permissions | personne non connectée, étrangère au livre, membre, propriétaire ; tables et photos | GitHub Actions, avec un Supabase local temporaire |
-| Parcours | Chromium et WebKit | ordinateur et GitHub Actions |
-| Réel | installation et usage sur iPhone | manuel, à chaque lot |
-
-Docker n'est pas installé sur l'ordinateur, or le Supabase local en a besoin. Les tests de permissions iront donc dans GitHub Actions. Ils ne visent jamais la base de la famille.
+Sources : [GitHub Pages et abonnements](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) · [visibilité d'un site](https://docs.github.com/en/enterprise-cloud@latest/pages/getting-started-with-github-pages/changing-the-visibility-of-your-github-pages-site) · [limites de Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) · [jetons d'accès](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens) · [abonnements](https://docs.github.com/en/get-started/learning-about-github/githubs-plans) · [usage inclus](https://docs.github.com/en/billing/reference/product-usage-included) · [transfert d'un dépôt](https://docs.github.com/en/repositories/creating-and-managing-repositories/transferring-a-repository)
 
 ## 7. Éléments réutilisables de HYBRID 2027
 

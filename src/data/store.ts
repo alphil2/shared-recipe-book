@@ -1,5 +1,5 @@
 /**
- * Données du lot 1 : gardées dans ce navigateur (IndexedDB). Le lot 2 remplacera ce fichier par Supabase ;
+ * Données du lot 1 : gardées dans ce navigateur (IndexedDB). Au lot 2, le livre viendra du dépôt GitHub ;
  * les écrans n'utilisent que les fonctions exportées ici.
  */
 import { useSyncExternalStore } from 'react';

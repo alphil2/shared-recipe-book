@@ -15,7 +15,7 @@ playwright-report/
 # Données personnelles : jamais dans Git
 prive/
 personnel/
-photos/
+/photos/
 *sauvegarde*.json
 hybrid2027-*.json
 livre-recettes-*.json
