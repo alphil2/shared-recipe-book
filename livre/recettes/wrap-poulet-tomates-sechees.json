@@ -60,7 +60,7 @@
         "name": "Basilic frais",
         "quantity": 10,
         "unit": "feuille",
-        "note": "environ (« une dizaine »)"
+        "note": "environ"
       },
       {
         "section": null,
@@ -72,9 +72,9 @@
       {
         "section": null,
         "name": "Sel",
-        "quantity": null,
-        "unit": null,
-        "note": "une pincée, si désiré"
+        "quantity": 1,
+        "unit": "pincée",
+        "note": "facultatif"
       },
       {
         "section": null,

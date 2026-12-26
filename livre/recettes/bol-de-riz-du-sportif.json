@@ -100,9 +100,9 @@
       {
         "section": null,
         "name": "Sel",
-        "quantity": null,
-        "unit": null,
-        "note": "une pincée, à l'étape 4"
+        "quantity": 1,
+        "unit": "pincée",
+        "note": "à l'étape 4"
       },
       {
         "section": null,

@@ -142,28 +142,28 @@
     ],
     "steps": [
       {
-        "section": "Oignon mariné",
-        "text": "Dans un petit bol, mélanger le vinaigre, l'allulose et le sel jusqu'à dissolution. Ajouter 250 ml (1 tasse) d'oignon et laisser mariner."
+        "text": "Dissoudre l'allulose et le sel dans le vinaigre. Y faire mariner 250 ml (1 tasse) de l'oignon.",
+        "section": "Oignon mariné"
       },
       {
-        "section": "Sauce au tahini",
-        "text": "Dans un autre petit bol, mélanger le tahini, le jus de citron, le sel et le poivre. Incorporer l'eau en fouettant, puis réserver."
+        "text": "Fouetter le tahini avec le jus de citron, le sel et le poivre, puis avec l'eau. Réserver.",
+        "section": "Sauce au tahini"
       },
       {
-        "section": "Poulet",
-        "text": "Dans un bol, mélanger 30 ml (2 c. à soupe) d'huile, les épices, le sel et le poivre. Ajouter le poulet et le reste de l'oignon, puis remuer pour bien enrober."
+        "text": "Enrober le poulet et le reste de l'oignon de 30 ml (2 c. à soupe) d'huile, des épices, du sel et du poivre.",
+        "section": "Poulet"
       },
       {
-        "section": "Poulet",
-        "text": "Chauffer le reste de l'huile dans une grande poêle antiadhésive à feu moyen-élevé jusqu'à ce qu'elle brille, sans fumer. Étaler le poulet en une couche uniforme. Cuire à découvert de 10 à 12 minutes, en remuant seulement toutes les 2 à 3 minutes, jusqu'à ce que le poulet soit bien doré et atteigne 74 °C (165 °F) à l'intérieur."
+        "text": "Bien chauffer le reste de l'huile à feu moyen-élevé dans une grande poêle antiadhésive. Cuire le poulet à découvert, en une seule couche, de 10 à 12 minutes. Ne remuer qu'aux 2 à 3 minutes. Il doit être doré et atteindre 74 °C (165 °F) au centre.",
+        "section": "Poulet"
       },
       {
-        "section": "Poulet",
-        "text": "Hors du feu, ajouter le jus de citron et remuer. Goûter et rectifier l'assaisonnement."
+        "text": "Hors du feu, ajouter le jus de citron et ajuster l'assaisonnement.",
+        "section": "Poulet"
       },
       {
-        "section": null,
-        "text": "Dresser le poulet dans un plat, arroser d'un peu de sauce et garnir d'oignon mariné. Servir le reste de la sauce à côté."
+        "text": "Servir avec un peu de sauce et l'oignon mariné, le reste de la sauce à part.",
+        "section": null
       }
     ],
     "notes": null,
@@ -178,8 +178,7 @@
     },
     "nutrition": null,
     "reviewNotes": [
-      "Titre du livre et auteur non visibles sur la photo.",
-      "Colonne de gauche floue : vérifier les quantités de l'oignon mariné et de la sauce, surtout le tahini (lu « 80 ml (⅓ de tasse) »)."
+      "Titre du livre et auteur non visibles sur la photo."
     ]
   }
 }
