@@ -1,5 +1,7 @@
 # Architecture
 
+> **Attention, document en partie dépassé (2026-12-26).** Le projet est maintenant un site statique sur GitHub Pages, sans Supabase, sans Vercel et sans comptes (D-11 à D-13 dans [05-DECISIONS.md](05-DECISIONS.md)). Tout ce qui parle de Supabase, de Vercel, de RLS, de comptes ou de stockage privé ci-dessous ne s'applique plus. À réécrire au lot 1.
+
 Statut : **validée** le 2026-12-26 (D-01) ; les points liés à D-05 à D-10 restent à confirmer dans leur lot. Limites des services vérifiées dans leur documentation le 2026-12-26.
 
 ## 1. Verdict
