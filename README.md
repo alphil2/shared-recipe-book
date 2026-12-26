@@ -2,11 +2,11 @@
 
 Notre livre de recettes familial : un petit site à consulter dans la cuisine, sur téléphone d'abord.
 
-**État : lot 0 validé ; interface de consultation prête (lot 1). Le site n'est pas encore publié.**
+**État : lot 0 validé ; interface de consultation prête (lot 1) ; publication en cours (lot 2).**
 
 ## Comment ça marche
 
-- Le site est statique et hébergé sur GitHub Pages. On partage le lien à la famille, qui consulte.
+- Le site est statique et hébergé sur GitHub Pages. On partage le lien à la famille, qui consulte : <https://alphil2.github.io/shared-recipe-book/>.
 - Les recettes sont des fichiers dans ce dépôt. Alexe et Philippe sont les seuls à les modifier.
 - Pas de comptes, pas de base de données, pas d'autre service.
 - **Le dépôt est public : on y met des recettes, rien de personnel.** Pas de coordonnées, de noms complets, d'information de santé, de photos de personnes ni de mots de passe. La liste complète est dans [CLAUDE.md](CLAUDE.md).
