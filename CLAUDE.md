@@ -13,13 +13,31 @@ Un site statique, hébergé sur GitHub Pages, dont le lien est partagé à la fa
 1. **Le plus simple possible.** Entre deux solutions, on prend celle qui a le moins de pièces. Dans le doute, on ne l'ajoute pas.
 2. **Site statique sur GitHub Pages, rien d'autre.** Pas de Supabase, pas de Vercel, pas de serveur, pas de base de données, pas de comptes ni de connexion. Aucun nouveau service externe sans qu'on en parle d'abord.
 3. **Les recettes vivent dans le dépôt.** Un fichier JSON par recette, conforme à `schemas/recipe.schema.json`. Ajouter ou corriger une recette, c'est modifier un fichier et faire une PR. Le site n'a pas d'écran de modification.
-4. **Tout ce qui est dans le dépôt est public**, historique Git compris (le dépôt devient public pour GitHub Pages, D-15). Donc rien de privé dans une recette ou une photo (adresse, téléphone, santé), aucun secret (mot de passe, jeton, `.env`), aucune sauvegarde HYBRID.
+4. **Tout ce qui est dans le dépôt est public**, historique Git compris (le dépôt devient public pour GitHub Pages, D-15). Donc rien de personnel, aucun secret, aucune sauvegarde HYBRID. Détail dans « Rien de personnel dans le dépôt », plus bas.
 5. **Inconnu ≠ zéro.** Une information absente reste `null` ; elle n'est jamais inventée.
 6. **HYBRID 2027 est en lecture seule.** Aucun fichier de ce projet n'est modifié sans autorisation explicite. Aucune dépendance de code entre les deux.
 7. **Contrat JSON** : tout changement met à jour ensemble le schéma, les exemples et `docs/03-JSON-CONTRACT.md`, et augmente `schemaVersion`.
 8. **Interface en français, pensée pour l'iPhone en portrait.** Textes courts, aucun tableau de bord.
 9. **Une idée hors périmètre va dans le backlog** (`docs/06-BACKLOG.md`), pas dans le code.
 10. **Une décision nouvelle ou changée se note** dans `docs/05-DECISIONS.md`, en une ligne.
+
+## Rien de personnel dans le dépôt
+
+Le dépôt est public et Git n'oublie rien : ce qui est poussé une fois reste dans l'historique, même supprimé ensuite. On y met des recettes, et seulement des recettes.
+
+Ce qui n'y va jamais :
+
+- **Coordonnées** : adresse, téléphone, courriel, date de naissance, de nous ou de la famille.
+- **Noms complets.** « Recette de grand-maman Lise » va très bien ; le nom de famille, non.
+- **Santé** : allergies, diagnostics, poids, objectifs ou données de nutrition d'une personne. Une recette peut être « sans gluten » ; elle ne dit pas qui ne tolère pas le gluten.
+- **Photos de personnes**, surtout des enfants. Les photos montrent le plat. Elles sont exportées sans données de localisation (EXIF).
+- **Sauvegardes ou exports HYBRID 2027**, en tout ou en partie.
+- **Secrets** : mot de passe, jeton, clé, fichier `.env`.
+- **Documents sans rapport** : factures, courriels, captures d'écran, fichiers du travail.
+
+Avant de fusionner une PR, relire le diff avec cette liste en tête. Si quelque chose de personnel a été poussé par erreur, le dire tout de suite à l'autre : le supprimer dans un nouveau commit ne suffit pas, il faut nettoyer l'historique.
+
+Pour Claude : ne jamais ajouter ce genre d'information dans un fichier, même si elle figure dans la source (photo de recette, note, courriel). La retirer et le signaler.
 
 ## Git et PR
 
