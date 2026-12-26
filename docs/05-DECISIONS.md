@@ -34,7 +34,23 @@ Une décision **Validée** ne change pas sans autorisation. Une décision **Prop
 - Navigation inférieure : Bibliothèque, Favoris, Importer, Réglages.
 - Ingrédients et préparation au premier plan ; nutrition secondaire.
 
+## Simplification (2026-12-26)
+
+Décidée par Philippe après le lot 0 : le projet doit être le moins complexe possible. Ces décisions remplacent ce qui les contredit plus haut et plus bas.
+
+| N° | Décision | Remplace |
+|---|---|---|
+| D-11 | Site statique hébergé sur GitHub Pages. Ni Supabase, ni Vercel, ni serveur, ni base de données | D-01 (React, TypeScript et Vite restent) |
+| D-12 | Pas de comptes. La famille consulte par un lien ; seuls Alexe et Philippe modifient, par des PR dans le dépôt. Les favoris, s'il y en a, restent sur l'appareil | M-06, D-05, D-07 |
+| D-13 | Les recettes et leurs photos sont des fichiers du dépôt, au format du contrat JSON. Git sert d'historique, de corbeille et de sauvegarde | D-09, D-10 |
+| D-14 | Chacun ouvre ses PR, les relit et les fusionne lui-même. Aucune protection de branche. Règles dans `CLAUDE.md` | — |
+| D-15 | Le dépôt deviendra **public** au moment d'activer GitHub Pages : le compte `alphil2` est gratuit, et Pages ne publie pas depuis un dépôt privé sans forfait payant. On ne paie pas pour ça | D-03 |
+
+Conséquence de D-15 : le code, les recettes, les photos et l'historique Git sont visibles de tous, pas seulement de ceux qui ont le lien du site.
+
 ## À valider
+
+D-05, D-07, D-09 et D-10 ne s'appliquent plus (voir D-11 à D-13). D-06 et D-08 restent ouvertes.
 
 | N° | Proposition | Autre possibilité | Nécessaire avant |
 |---|---|---|---|

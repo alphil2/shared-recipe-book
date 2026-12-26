@@ -1,5 +1,7 @@
 # Spécifications fonctionnelles
 
+> **Attention, document en partie dépassé (2026-12-26).** Le site est maintenant en consultation seule, sans comptes : les recettes se modifient par des PR dans le dépôt (D-11 à D-13 dans [05-DECISIONS.md](05-DECISIONS.md)). Ce qui parle de comptes, de membres, de partage, de corbeille ou d'ajout et de modification dans l'interface ne s'applique plus.
+
 Les points marqués **(D-xx)** dépendent d'une décision du [registre](05-DECISIONS.md).
 
 ## 1. Bibliothèque (accueil)

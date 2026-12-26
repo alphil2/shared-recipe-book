@@ -1,5 +1,7 @@
 # Backlog
 
+> **Attention, lots à redécouper (2026-12-26).** Depuis la simplification (D-11 à D-13 dans [05-DECISIONS.md](05-DECISIONS.md)), il n'y a plus de Supabase, de Vercel ni de comptes : le lot 2 tel que décrit disparaît, et l'aperçu se fait sur GitHub Pages.
+
 ## Lots
 
 | Lot | Contenu | Terminé quand… | État |
