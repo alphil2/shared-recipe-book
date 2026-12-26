@@ -1,6 +1,6 @@
 # Spécifications fonctionnelles
 
-> **Attention, document en partie dépassé (2026-12-26).** Le site est maintenant en consultation seule, sans comptes : les recettes se modifient par des PR dans le dépôt (D-11 à D-13 dans [05-DECISIONS.md](05-DECISIONS.md)). Ce qui parle de comptes, de membres, de partage, de corbeille ou d'ajout et de modification dans l'interface ne s'applique plus.
+Le site sert à consulter. Les recettes se modifient dans le dépôt, par des PR (D-11 à D-13).
 
 Les points marqués **(D-xx)** dépendent d'une décision du [registre](05-DECISIONS.md).
 
@@ -9,7 +9,7 @@ Les points marqués **(D-xx)** dépendent d'une décision du [registre](05-DECIS
 - Liste des recettes du livre : photo si elle existe, titre, catégorie, temps connus, favori.
 - Recherche dans le titre, les ingrédients et les tags, sans tenir compte des accents ni de la casse.
 - Filtres : une catégorie, plusieurs tags, favoris. Ils se combinent : une recette doit correspondre à la catégorie **et** à tous les tags choisis.
-- Ajouter, modifier, supprimer. La suppression demande une confirmation et passe par une corbeille **(D-09)**.
+- Navigation : Bibliothèque et Favoris (D-16).
 
 ## 2. Catégories
 
@@ -26,15 +26,15 @@ Une seule par recette. L'identifiant ne change jamais, même si le libellé chan
 
 ## 3. Tags
 
-Zéro, un ou plusieurs par recette. Ils sont libres, sans hiérarchie, et partagés par le livre. « Protéiné » et « proteine » avec un accent ou une casse différents ne créent pas deux tags identiques : la comparaison ignore accents et casse, pas l'orthographe. Renommer un tag le renomme partout.
+Zéro, un ou plusieurs par recette. Ils sont libres, sans hiérarchie, et partagés par le livre. « Protéiné » et « proteine » avec un accent ou une casse différents ne créent pas deux tags identiques : la comparaison ignore accents et casse, pas l'orthographe. Renommer un tag, c'est le changer dans chaque fichier.
 
 ## 4. Fiche recette
 
 | Information | Obligatoire | Remarque |
 |---|---|---|
-| Identifiant | oui | attribué par l'application, stable |
+| Identifiant | oui | stable ; c'est le nom du fichier |
 | Titre | oui | |
-| Catégorie | oui | |
+| Catégorie | oui | `null` si elle reste à choisir : la fiche s'affiche sans catégorie |
 | Ingrédients | au moins un | nom, quantité, unité, note, section (« Glaçage ») |
 | Étapes | non | certaines cartes anciennes n'en ont pas |
 | Description, notes, variantes, conservation | non | |
@@ -44,11 +44,11 @@ Zéro, un ou plusieurs par recette. Ils sont libres, sans hiérarchie, et partag
 | Photo | non | une seule par recette |
 | Provenance | non | type, livre ou personne, auteur, page, lien |
 | Valeurs nutritionnelles | non | par portion, avec leur provenance |
-| Dates de création et de modification | oui | gérées par l'application |
+| Dates de création et de modification | non | Git les connaît |
 
 Une information inconnue est masquée ou affichée « non précisé », jamais « 0 ».
 
-## 5. Mode cuisine
+## 5. Mode cuisine (à venir)
 
 - Cocher les ingrédients ; les coches restent sur l'appareil et s'effacent sur demande.
 - Étapes en grand texte, faciles à suivre.
@@ -58,28 +58,20 @@ Une information inconnue est masquée ou affichée « non précisé », jamais �
 
 ## 6. Partage
 
-- Un compte par personne.
-- Rôles : **propriétaire** (gère aussi les membres et le livre) et **membre** (consulte, ajoute, modifie, supprime).
-- Les favoris sont personnels.
-- Une personne qui n'est pas membre d'un livre ne voit ni son nom, ni ses recettes, ni ses photos.
-- Si deux personnes modifient la même recette, la seconde est avertie avant d'écraser quoi que ce soit.
+- La famille consulte le site par son lien. Il n'y a pas de compte.
+- Alexe et Philippe ajoutent, corrigent et retirent des recettes par PR ([mode d'emploi](07-AJOUTER-UNE-RECETTE.md)).
+- Les favoris restent sur l'appareil. Ils disparaissent si on efface les données du site.
+- Une fois le site ouvert, tout le livre se consulte hors ligne (D-17).
 
-## 7. Importation
+## 7. Contrôle des fichiers
 
-1. Coller un texte JSON ou choisir un fichier.
-2. Le format est reconnu automatiquement : recette, lot, bibliothèque HYBRID ou sauvegarde HYBRID **(D-06)**.
-3. Validation, avec des messages en français qui nomment la recette et le champ.
-4. Aperçu de chaque recette : nouvelle, mise à jour, identique ou doublon possible. Les points à vérifier signalés par ChatGPT y figurent.
-5. Correction possible de tous les champs. Une recette sans catégorie bloque sa propre importation, pas celle des autres.
-6. Tags : associés à un tag existant ou créés, avec la liste des nouveaux tags affichée.
-7. Confirmation, puis enregistrement en une seule opération : tout ce qui est choisi, ou rien.
+Chaque PR vérifie : format JSON 1.0, `id` égal au nom du fichier, titres en double, photo rattachée à une recette, poids de la photo et absence de données EXIF.
 
-## 8. Exportation
+## 8. Échanges avec HYBRID 2027 (à venir)
 
-- Une recette, une sélection ou tout le livre, au format natif ou au format HYBRID.
-- Les pertes et les blocages sont annoncés avant l'export HYBRID.
-- Sur iPhone, remise par la feuille de partage.
+- Exporter une recette, une sélection ou tout le livre au format HYBRID, avec les pertes et les blocages annoncés avant.
+- Récupérer les recettes de HYBRID en fichiers du livre **(D-06)**. Une sauvegarde HYBRID ne va jamais dans le dépôt.
 
 ## 9. Hors périmètre
 
-Menus, épicerie, suivi nutritionnel, commentaires, notation, livres publics, appel direct à une IA, synchronisation automatique avec HYBRID 2027.
+Menus, épicerie, suivi nutritionnel, commentaires, notation, comptes, ajout ou modification dans le site, appel direct à une IA, synchronisation automatique avec HYBRID 2027.

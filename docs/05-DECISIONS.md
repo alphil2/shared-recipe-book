@@ -45,21 +45,20 @@ Décidée par Philippe après le lot 0 : le projet doit être le moins complexe 
 | D-13 | Les recettes et leurs photos sont des fichiers du dépôt, au format du contrat JSON. Git sert d'historique, de corbeille et de sauvegarde | D-09, D-10 |
 | D-14 | Chacun ouvre ses PR, les relit et les fusionne lui-même. Aucune protection de branche. Règles dans `CLAUDE.md` | — |
 | D-15 | Le dépôt deviendra **public** au moment d'activer GitHub Pages : le compte `alphil2` est gratuit, et Pages ne publie pas depuis un dépôt privé sans forfait payant. On ne paie pas pour ça | D-03 |
+| D-16 | L'interface du lot 1 est reprise en consultation seule. Navigation : Bibliothèque et Favoris. Les écrans Ajouter, Modifier, Importer et Réglages sont retirés | navigation de D-04 |
+| D-17 | Hors ligne : tout le livre, en lecture | D-08 |
+
+D-16 et D-17 sont adoptées avec la fusion de la PR qui les introduit.
 
 Conséquence de D-15 : le code, les recettes, les photos et l'historique Git sont visibles de tous, pas seulement de ceux qui ont le lien du site.
 
 ## À valider
 
-D-05, D-07, D-09 et D-10 ne s'appliquent plus (voir D-11 à D-13). D-06 et D-08 restent ouvertes.
+D-05 et D-07 à D-10 ne s'appliquent plus (voir D-11 à D-13 et D-17). Seule D-06 reste ouverte.
 
 | N° | Proposition | Autre possibilité | Nécessaire avant |
 |---|---|---|---|
-| D-05 | Courriel et mot de passe ; comptes créés par la propriétaire, inscription publique fermée | Invitations par courriel, avec un service d'envoi externe | Lot 2 |
-| D-06 | Accepter la sauvegarde HYBRID, lue sur l'appareil, pour récupérer les recettes | Ajouter un export de bibliothèque dans HYBRID (autorisation requise) | Lot 3 |
-| D-07 | Tous les membres peuvent modifier et supprimer toutes les recettes | Suppression réservée à l'auteur et à la propriétaire | Lot 2 |
-| D-08 | Hors ligne : lecture et mode cuisine seulement | Modification hors ligne, nettement plus complexe | Lot 2 |
-| D-09 | Corbeille ; suppression définitive manuelle par la propriétaire | Suppression immédiate | Lot 2 |
-| D-10 | Sauvegarde : export complet du livre à la main, photos comprises | Supabase Pro, à partir de 25 $ US par mois | Lot 5 |
+| D-06 | Accepter la sauvegarde HYBRID, lue sur l'appareil, pour récupérer les recettes | Ajouter un export de bibliothèque dans HYBRID (autorisation requise) | Lot 4 |
 
 ## Choix de contrat à remarquer (inclus dans D-02)
 

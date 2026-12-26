@@ -6,7 +6,7 @@ Réunir les recettes de la famille (livres, cartes manuscrites, recettes personn
 
 ## Pour qui
 
-Une famille. Quelques personnes, chacune avec son compte, surtout sur iPhone. Le projet n'est pas commercial.
+Une famille, surtout sur iPhone. Alexe et Philippe enrichissent le livre ; les autres le consultent. Le projet n'est pas commercial.
 
 ## Principes
 
@@ -27,4 +27,4 @@ Une famille. Quelques personnes, chacune avec son compte, surtout sur iPhone. Le
 - Retrouver une recette en quelques secondes sur son téléphone.
 - Ajouter une recette photographiée sans la retaper.
 - Cuisiner du début à la fin sans quitter la fiche.
-- Une recette ajoutée par un membre est visible par les autres.
+- Une recette fusionnée dans `main` est visible par toute la famille.

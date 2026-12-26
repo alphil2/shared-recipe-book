@@ -5,7 +5,7 @@
 1. Prendre des photos nettes : page entière, à plat, sans reflet. Une recette sur deux pages = deux photos.
 2. Ouvrir une conversation ChatGPT, y coller la consigne ci-dessous et joindre les photos. Se limiter à une dizaine de recettes à la fois.
 3. Comparer les quantités et les températures avec l'original : ce sont les erreurs les plus gênantes.
-4. Copier le JSON dans l'application (lot 3), vérifier l'aperçu, puis confirmer.
+4. Suivre [07-AJOUTER-UNE-RECETTE.md](07-AJOUTER-UNE-RECETTE.md).
 
 Pour un résultat plus fiable, joindre aussi `schemas/recipe.schema.json` et `schemas/recipe-batch.schema.json`.
 
@@ -51,6 +51,6 @@ RÈGLES
 
 ## À savoir
 
-- ChatGPT peut se tromper sans le signaler. L'aperçu ne remplace pas la comparaison avec l'original.
+- ChatGPT peut se tromper sans le signaler. Le contrôle automatique ne remplace pas la comparaison avec l'original.
 - Une photo envoyée à ChatGPT quitte l'appareil : éviter celles qui montrent d'autres renseignements personnels.
-- Les recettes tirées de livres publiés sont destinées à l'usage privé de la famille.
+- Le dépôt est public. Reformuler les étapes d'un livre publié, ne pas recopier ses textes et ne jamais y mettre la photo d'une page.

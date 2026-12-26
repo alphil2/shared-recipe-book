@@ -19,10 +19,10 @@ Le modèle de recette est le même dans les deux.
 - Un champ inconnu est refusé, pour repérer les fautes de frappe d'un fichier généré.
 - `id` est **absent** d'une nouvelle recette et **présent** dans un export. Un identifiant inventé par ChatGPT pourrait faire passer une recette différente pour une mise à jour.
 - Les identifiants présents doivent être uniques dans un lot. L'application le contrôle, car JSON Schema ne peut pas l'exprimer.
-- `reviewNotes` signale les doutes d'extraction. Affiché dans l'aperçu, jamais enregistré.
+- `reviewNotes` signale les doutes d'extraction. À retirer une fois le doute réglé ; le site ne l'affiche pas.
 - `interop` conserve des données HYBRID sans équivalent ici. Géré par l'application.
-- La photo n'est pas dans le JSON : elle s'ajoute dans l'application.
-- Les dates d'un fichier sont informatives ; la base attribue les siennes.
+- La photo n'est pas dans le JSON : c'est le fichier `livre/photos/<id>.jpg`.
+- Les dates d'un fichier sont informatives.
 
 ### Unités
 
@@ -31,6 +31,10 @@ Les 22 unités de HYBRID sont recommandées : g, kg, ml, l, oz, lb, unité, port
 ### Versions
 
 `schemaVersion` vaut exactement `1.0`. Un ajout crée la version 1.1, un changement incompatible la 2.0. L'application continue de lire toutes les versions déjà publiées et refuse clairement une version plus récente qu'elle.
+
+### Dans le dépôt
+
+Une recette par fichier, `livre/recettes/<id>.json`, dans une enveloppe `sharedRecipeBook.recipe`. L'`id` y est obligatoire et égal au nom du fichier, en minuscules, chiffres et tirets. Le contrat reste en version 1.0.
 
 ## 3. Doublons
 
@@ -41,7 +45,7 @@ Dans l'ordre :
 3. même titre, sans tenir compte des accents ni de la casse → **doublon possible**, décoché ; choix entre ignorer, remplacer ou ajouter quand même ;
 4. sinon → **nouvelle**, cochée.
 
-La même comparaison s'applique entre les recettes d'un même lot. Une recette dans la corbeille est signalée.
+La même comparaison s'applique entre les recettes d'un même lot.
 
 ## 4. Ce que HYBRID 2027 sait faire
 

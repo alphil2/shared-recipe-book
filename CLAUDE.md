@@ -2,7 +2,7 @@
 
 Petit site web familial (mobile d'abord, en français) pour consulter notre livre de recettes. Projet personnel, non commercial. C'est le projet d'Alexe ; Philippe et elle sont les deux seuls à le modifier.
 
-**État : lot 0 validé le 2026-12-26 ; simplification décidée le même jour (D-11 à D-14) ; lot 1 en cours.**
+**État : lot 0 validé le 2026-12-26 ; simplification décidée le même jour (D-11 à D-15) ; interface de consultation prête (lot 1), site non publié.**
 
 ## L'idée en une phrase
 
@@ -51,16 +51,23 @@ C'est tout. Pas d'approbation à attendre, pas de nom de branche imposé, pas de
 
 Pour Claude : quand on demande un changement, faire la branche, le commit et la PR d'un coup, sans redemander à chaque étape. Ne jamais fusionner : c'est Alexe ou Philippe qui fusionne.
 
+## Code
+
+- Avant un commit : `npm test`, `npm run build`, `npm run test:e2e`.
+- `src/data/store.ts` est le seul accès aux recettes et aux favoris. `src/data/demo.ts` reste fictif et sert aux tests.
+- Couleurs : variables de `src/styles.css`. Le sauge et le terracotta d'origine ne servent pas au texte (contraste insuffisant).
+
 ## Documents
 
-| Document | Rôle | À jour ? |
-|---|---|---|
-| [docs/05-DECISIONS.md](docs/05-DECISIONS.md) | Registre des décisions | Oui |
-| [docs/03-JSON-CONTRACT.md](docs/03-JSON-CONTRACT.md) | Formats JSON et conversion HYBRID 2027 | Oui |
-| [docs/04-EXTRACTION-PROTOCOL.md](docs/04-EXTRACTION-PROTOCOL.md) | Consigne à donner à ChatGPT pour transformer une photo en JSON | Oui |
-| [docs/00-VISION.md](docs/00-VISION.md) | Vision du projet | À relire |
-| [docs/01-SPECIFICATIONS.md](docs/01-SPECIFICATIONS.md) | Ce que fait le site | En partie : comptes, partage et modification dans l'interface ne s'appliquent plus |
-| [docs/02-ARCHITECTURE.md](docs/02-ARCHITECTURE.md) | Technique | En partie : Supabase, Vercel, RLS et comptes ne s'appliquent plus |
-| [docs/06-BACKLOG.md](docs/06-BACKLOG.md) | Lots et idées reportées | En partie : les lots sont à redécouper |
+| Document | Rôle |
+|---|---|
+| [docs/05-DECISIONS.md](docs/05-DECISIONS.md) | Registre des décisions |
+| [docs/07-AJOUTER-UNE-RECETTE.md](docs/07-AJOUTER-UNE-RECETTE.md) | Verser une recette dans le livre |
+| [docs/03-JSON-CONTRACT.md](docs/03-JSON-CONTRACT.md) | Formats JSON et conversion HYBRID 2027 |
+| [docs/04-EXTRACTION-PROTOCOL.md](docs/04-EXTRACTION-PROTOCOL.md) | Consigne à donner à ChatGPT pour transformer une photo en JSON |
+| [docs/02-ARCHITECTURE.md](docs/02-ARCHITECTURE.md) | Technique et commandes |
+| [docs/01-SPECIFICATIONS.md](docs/01-SPECIFICATIONS.md) | Ce que fait le site |
+| [docs/06-BACKLOG.md](docs/06-BACKLOG.md) | Lots et idées reportées |
+| [docs/00-VISION.md](docs/00-VISION.md) | Vision du projet |
 
 En cas de contradiction, ce fichier et `docs/05-DECISIONS.md` l'emportent sur les autres documents.

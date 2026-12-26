@@ -1,128 +1,54 @@
 # Architecture
 
-> **Attention, document en partie dépassé (2026-12-26).** Le projet est maintenant un site statique sur GitHub Pages, sans Supabase, sans Vercel et sans comptes (D-11 à D-13 dans [05-DECISIONS.md](05-DECISIONS.md)). Tout ce qui parle de Supabase, de Vercel, de RLS, de comptes ou de stockage privé ci-dessous ne s'applique plus. À réécrire au lot 1.
+Réécrite le 2026-12-26 selon D-11 à D-17 ([05-DECISIONS.md](05-DECISIONS.md)).
 
-Statut : **validée** le 2026-12-26 (D-01) ; les points liés à D-05 à D-10 restent à confirmer dans leur lot. Limites des services vérifiées dans leur documentation le 2026-12-26.
+## 1. Vue d'ensemble
 
-## 1. Verdict
+```
+livre/recettes/*.json  +  livre/photos/*.jpg  +  src/
+        │  branche → PR → contrôles → fusion dans main
+        ▼
+site statique (GitHub Pages) → téléphone : consultation, hors ligne, favoris locaux
+```
 
-L'architecture proposée au mandat convient : React, TypeScript, Supabase, Vercel et PWA. Une application familiale tient dans les offres gratuites, à trois conditions : prévoir nos propres sauvegardes, ne pas dépendre des courriels de Supabase et compresser les photos.
+React, TypeScript et Vite. Aucun serveur, aucune base de données, aucun compte.
 
-| Élément | Choix | Raison |
-|---|---|---|
-| Interface | React + TypeScript | Comme HYBRID 2027 |
-| Compilation | Vite | HYBRID compile tout dans un seul fichier avec un script maison ; ce besoin n'existe pas ici |
-| Données, comptes, photos | Supabase | Une base PostgreSQL avec des règles d'accès par ligne, adaptées au partage |
-| Hébergement | Vercel, offre Hobby | Gratuite pour un usage personnel non commercial |
-| Validation JSON | Ajv + schémas du dossier `schemas/` | Les schémas officiels servent aussi dans l'application |
-| Tests | Vitest, Playwright (Chromium et WebKit) | Comme demandé |
+## 2. Code
 
-Pas de bibliothèque d'état, de composants ou de routage au départ ; en ajouter une demande une décision. Les versions exactes seront fixées au lot 1.
-
-## 2. Limites des offres gratuites
-
-| Limite | Conséquence |
+| Endroit | Rôle |
 |---|---|
-| Supabase met en pause un projet gratuit trop peu actif pendant une semaine | Peu probable avec un usage quotidien. Les données sont conservées ; il faut réactiver le projet à la main |
-| Aucune sauvegarde automatique | Corbeille (D-09) et export complet régulier (D-10) |
-| Base 500 Mo, fichiers 1 Go, transfert 5 Go par mois | Photos réduites avant l'envoi. À environ 300 Ko chacune (hypothèse), 1 Go en contient environ 3 000 |
-| Courriels intégrés : 2 par heure, seulement vers les membres de l'équipe du projet Supabase | Comptes créés par la propriétaire (D-05), ou service de courriel externe |
-| Vercel Hobby : 100 Go par mois ; le service est suspendu en cas de dépassement, sans facture | Largement suffisant |
+| `livre/` | une recette par fichier, une photo facultative du même nom |
+| `src/data/store.ts` | réunit les fichiers du livre à la compilation ; garde les favoris sur l'appareil |
+| `src/domain/` | modèle, recherche, affichage des quantités ; sans interface |
+| `src/screens/`, `src/ui/` | bibliothèque, favoris, fiche |
+| `src/data/demo.ts` | recettes fictives, pour les tests seulement |
 
-L'offre Supabase Pro commence à 25 $ US par mois et ajoute des sauvegardes quotidiennes. Elle n'est pas nécessaire au départ.
+Le site est compilé pour l'adresse `/shared-recipe-book/` (`base` dans `vite.config.ts`).
 
-Sources : [Supabase, tarifs](https://supabase.com/pricing) · [mise en pause](https://supabase.com/kb/faqs/platform/free-project-pausing) · [courriels](https://supabase.com/docs/guides/auth/auth-smtp) · [limites d'authentification](https://supabase.com/docs/guides/auth/rate-limits) · [Vercel Hobby](https://vercel.com/docs/plans/hobby)
+## 3. Commandes
 
-## 3. Vue d'ensemble
-
-```
-iPhone / navigateur
-  PWA React ── lecture hors ligne : copie locale de la dernière synchronisation
-     │ HTTPS, session de la personne
-  Supabase ── Auth (comptes) · PostgreSQL + RLS (données) · Storage privé (photos)
-
-  Vercel ── ne sert que les fichiers de l'application ; aucune donnée n'y passe
-
-HYBRID 2027 ◄── fichiers JSON, transférés à la main ──► PWA (conversion sur l'appareil)
-```
-
-Il n'y a pas de serveur à maintenir. La conversion HYBRID, la validation et la réduction des photos se font sur l'appareil.
-
-**Synchronisation.** Les données sont relues à l'ouverture, au retour dans l'application et après chaque enregistrement. Pas de temps réel : il n'apporte rien à une recette lue par deux personnes.
-
-**Hors ligne (D-08).** Consultation et mode cuisine fonctionnent avec la dernière copie. Ajouter ou modifier demande une connexion, ce qui évite des conflits de fusion.
-
-## 4. Modèle de données
-
-```
-profiles ──< book_members >── books ──< recipes >──< recipe_tags >── tags
-    └──────────< favorites >──────────────┘
-```
-
-| Table | Colonnes principales |
+| Commande | Effet |
 |---|---|
-| `profiles` | `user_id` (PK, compte), `display_name` |
-| `books` | `id`, `name`, `created_by`, `created_at` |
-| `book_members` | `book_id`, `user_id` (PK double), `role` : `owner` ou `member` |
-| `recipes` | voir plus bas |
-| `tags` | `id`, `book_id`, `name`, `name_key` ; unique (`book_id`, `name_key`) |
-| `recipe_tags` | `book_id`, `recipe_id`, `tag_id` ; clés étrangères composées avec `book_id` : un tag d'un autre livre est impossible |
-| `favorites` | `user_id`, `recipe_id` (PK double) |
+| `npm install` | installer |
+| `npm run dev` | ouvrir le site sur http://localhost:5180/shared-recipe-book/ |
+| `npm test` | règles et contrôle de chaque fichier du livre |
+| `npm run test:e2e` | parcours Chromium et WebKit, avec les recettes fictives |
+| `npm run build` | compiler dans `dist/` |
 
-### Table `recipes`
+## 4. Contrôles et publication
 
-| Colonne | Type | Note |
-|---|---|---|
-| `id` | uuid, PK | interne |
-| `book_id` | uuid | livre |
-| `external_id` | text | l'`id` des fichiers JSON ; unique (`book_id`, `external_id`) |
-| `title`, `description`, `notes`, `storage` | text | seul le titre est obligatoire |
-| `category` | text | limité aux six identifiants |
-| `servings`, `yield_quantity`, `yield_unit` | numeric, numeric, text | `null` = inconnu |
-| `prep_minutes`, `cook_minutes` | integer | `null` = inconnu |
-| `ingredients`, `steps`, `variants` | jsonb | même forme que le contrat JSON |
-| `source`, `nutrition`, `interop` | jsonb | facultatifs |
-| `photo_path` | text | fichier dans le stockage privé |
-| `revision` | integer | +1 à chaque modification |
-| `created_by`, `updated_by`, `created_at`, `updated_at` | | remplis par la base |
-| `deleted_at` | timestamptz | corbeille |
+- GitHub Actions lance les contrôles et les tests sur chaque PR et sur `main`.
+- **La publication n'est pas encore en place.** Il reste à ajouter le déploiement et à activer GitHub Pages dans les réglages du dépôt.
 
-**Pourquoi deux identifiants ?** Une recette venue de HYBRID garde son identifiant d'origine, et la même recette peut exister dans deux livres.
+## 5. Sécurité et vie privée
 
-**Pourquoi des ingrédients en `jsonb` ?** Une recette se lit et s'enregistre toujours en entier. Des tables séparées compliqueraient l'ordre, l'import et la concurrence sans servir une fonction demandée. La base contrôle que ce sont bien des listes.
+- Tout le dépôt est public, historique compris. Règles dans [CLAUDE.md](../CLAUDE.md).
+- Le texte des recettes est affiché comme du texte, jamais comme du HTML ; seuls les liens `http(s)` sont ouverts.
+- Le site n'envoie aucune donnée et n'appelle aucun autre service.
 
-**Modifications simultanées.** L'enregistrement précise la révision de départ. Si elle a changé, rien n'est écrasé et l'application le signale.
+## 6. Limites
 
-## 5. Sécurité
-
-- RLS activée sur toutes les tables ; sans règle, l'accès est refusé.
-- Une fonction `is_member(book_id)`, dans un schéma non exposé, sert de base aux règles.
-
-| Objet | Lire | Écrire |
-|---|---|---|
-| `books` | membres | propriétaire |
-| `book_members` | membres du livre | propriétaire ; le dernier propriétaire ne peut pas être retiré |
-| `recipes`, `tags`, `recipe_tags` | membres | membres, sans pouvoir déplacer une recette vers un autre livre |
-| `favorites` | soi-même | soi-même, pour une recette d'un de ses livres |
-| `profiles` | soi-même et les membres de ses livres | soi-même |
-| Photos | membres du livre | membres du livre |
-
-- Photos dans un espace **privé**, au chemin `<book_id>/<recipe_id>/<fichier>`, lues par des liens temporaires. L'application retire la position GPS en recompressant l'image.
-- Inscription publique **désactivée**.
-- Import en lot par une fonction SQL exécutée avec les droits de la personne : tout ou rien, RLS comprise.
-- La clé publique de Supabase est visible dans l'application, par conception : la protection vient de RLS. La clé `service_role` ne va ni dans le dépôt, ni dans l'application, ni dans une variable `VITE_…`.
-- Le texte importé est affiché comme du texte, jamais comme du HTML ; seuls les liens `http(s)` sont acceptés.
-
-## 6. Tests
-
-| Niveau | Contenu | Où |
-|---|---|---|
-| Contrats | schémas, exemples, cas refusés, conversions HYBRID avec des fichiers fictifs figés | ordinateur et GitHub Actions |
-| Permissions | personne non connectée, étrangère au livre, membre, propriétaire ; tables et photos | GitHub Actions, avec un Supabase local temporaire |
-| Parcours | Chromium et WebKit | ordinateur et GitHub Actions |
-| Réel | installation et usage sur iPhone | manuel, à chaque lot |
-
-Docker n'est pas installé sur l'ordinateur, or le Supabase local en a besoin. Les tests de permissions iront donc dans GitHub Actions. Ils ne visent jamais la base de la famille.
+GitHub Pages : site de 1 Go au maximum, environ 100 Go de trafic par mois ([limites](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits)). Toutes les photos sont gardées hors ligne : à revoir si le livre en compte plus d'une centaine.
 
 ## 7. Éléments réutilisables de HYBRID 2027
 
