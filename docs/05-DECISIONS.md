@@ -34,6 +34,16 @@ Une décision **Validée** ne change pas sans autorisation. Une décision **Prop
 - Navigation inférieure : Bibliothèque, Favoris, Importer, Réglages.
 - Ingrédients et préparation au premier plan ; nutrition secondaire.
 
+## Choix techniques du lot 1
+
+| N° | Choix | Raison |
+|---|---|---|
+| T-01 | Titres en Lora, incluse dans l'application ; texte dans la police du système (San Francisco sur iPhone) | Chaleur des titres, lecture nette, aucun service externe |
+| T-02 | Texte et boutons en olive ; terracotta foncé `#97502F` pour le texte | Contraste d'au moins 4,5 pour 1 |
+| T-03 | Sans photo : une illustration par catégorie | Présentation soignée sans image inventée |
+| T-04 | Suppression avec confirmation et « Annuler » pendant 8 secondes | La corbeille (D-09) n'est pas encore décidée |
+| T-05 | Aucun changement au contrat JSON 1.0 | La photo reste hors du contrat |
+
 ## À valider
 
 | N° | Proposition | Autre possibilité | Nécessaire avant |

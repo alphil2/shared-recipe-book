@@ -2,7 +2,7 @@
 
 Application web familiale (PWA, mobile d'abord, en français) pour constituer, consulter et partager une bibliothèque de recettes. Projet personnel, non commercial.
 
-**État : lot 0 validé le 2026-12-26 ; lot 1 en cours.**
+**État : lot 0 validé le 2026-12-26 ; lot 1 développé et testé, en attente de validation sur iPhone. Ne pas commencer le lot 2 avant.**
 
 ## À lire avant d'agir
 
@@ -14,6 +14,12 @@ Application web familiale (PWA, mobile d'abord, en français) pour constituer, c
 | [docs/04-EXTRACTION-PROTOCOL.md](docs/04-EXTRACTION-PROTOCOL.md) | Consigne à donner à ChatGPT |
 | [docs/05-DECISIONS.md](docs/05-DECISIONS.md) | Registre des décisions et de leur statut |
 | [docs/06-BACKLOG.md](docs/06-BACKLOG.md) | Lots, critères et idées reportées |
+
+## Code
+
+- `src/domain` : règles sans interface, testées. `src/data/store.ts` : **seul** point d'accès aux données ; le lot 2 le remplacera par Supabase.
+- Avant chaque commit : `npm test`, `npm run build`, `npm run test:e2e`.
+- Couleurs : variables de `src/styles.css`. Le sauge et le terracotta d'origine ne servent pas au texte (contraste insuffisant).
 
 ## Règles
 

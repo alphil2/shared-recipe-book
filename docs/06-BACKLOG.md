@@ -5,11 +5,18 @@
 | Lot | Contenu | Terminé quand… | État |
 |---|---|---|---|
 | 0 | Analyse, architecture, contrats, documentation | les décisions D-01 à D-04 sont prises | **Validé le 2026-12-26** |
-| 1 | Projet, PWA, bibliothèque, recherche, filtres, fiche, ajout, modification et suppression, avec des recettes fictives gardées sur l'appareil | l'interface est validée sur iPhone | À faire |
+| 1 | Projet, PWA, bibliothèque, recherche, filtres, fiche, ajout, modification et suppression, avec des recettes fictives gardées sur l'appareil | l'interface est validée sur iPhone | **Développé et testé, à valider** |
 | 2 | Comptes, base, RLS, photos, partage, copie hors ligne | deux comptes partagent un livre et un troisième ne voit rien | À faire |
 | 3 | Import, aperçu, doublons, export, conversion HYBRID | un aller-retour réel avec HYBRID réussit | À faire |
 | 4 | Mode cuisine, ajustement des portions, favoris, gestion des tags | une recette est cuisinée avec l'application | À faire |
 | 5 | Stabilisation, accessibilité, sauvegarde complète, déploiement final | la famille l'utilise | À faire |
+
+### Précisions sur le lot 1
+
+- Favoris et photo sont déjà utilisables sur l'appareil, car les cartes validées les affichent. Le partage des photos et les favoris par compte restent au lot 2.
+- L'onglet Importer existe, mais annonce seulement la fonction ; elle est au lot 3.
+- Les données du lot 1 sont un essai : elles ne seront pas transférées vers la version partagée.
+- Reste à vérifier sur un vrai iPhone : installation, hors ligne, choix d'une photo, clavier.
 
 Les tests accompagnent chaque lot ; le lot 5 les complète. Un aperçu Vercel est utile dès le lot 1 pour valider sur iPhone.
 
