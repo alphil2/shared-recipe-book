@@ -1,0 +1,39 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Exemple fictif",
+  "generatedAt": "2026-12-26T12:00:00-05:00",
+  "recipe": {
+    "title": "Pouding du dimanche à l'érable",
+    "description": "Gâteau simple cuit sur un sirop d'érable crémeux.",
+    "category": "dessert",
+    "tags": ["Recette de grand-maman", "Temps des fêtes"],
+    "servings": 8,
+    "yield": null,
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "ingredients": [
+      { "section": "Sirop", "name": "Sirop d'érable", "quantity": 1.5, "unit": "tasse" },
+      { "section": "Sirop", "name": "Crème à cuisson 35 %", "quantity": 1, "unit": "tasse" },
+      { "section": "Pâte", "name": "Farine tout usage", "quantity": 1.5, "unit": "tasse" },
+      { "section": "Pâte", "name": "Poudre à pâte", "quantity": 2, "unit": "c. à thé" },
+      { "section": "Pâte", "name": "Beurre", "quantity": 0.25, "unit": "tasse", "note": "ramolli" },
+      { "section": "Pâte", "name": "Sucre", "quantity": 0.5, "unit": "tasse" },
+      { "section": "Pâte", "name": "Œuf", "quantity": 1, "unit": "unité" },
+      { "section": "Pâte", "name": "Lait", "quantity": 0.75, "unit": "tasse" },
+      { "section": "Pâte", "name": "Sel", "quantity": null, "unit": null, "note": "au goût" }
+    ],
+    "steps": [
+      { "section": "Sirop", "text": "Porter le sirop d'érable et la crème à ébullition, puis verser dans un plat de 20 cm." },
+      { "section": "Pâte", "text": "Battre le beurre et le sucre, puis ajouter l'œuf." },
+      { "section": "Pâte", "text": "Incorporer les ingrédients secs en alternant avec le lait." },
+      { "text": "Déposer la pâte à la cuillère sur le sirop et cuire 40 minutes à 180 °C (350 °F)." }
+    ],
+    "notes": "Servir tiède.",
+    "variants": ["Ajouter une demi-tasse de noix à la pâte."],
+    "storage": null,
+    "source": { "type": "handwritten", "name": "Carnet familial (fictif)", "author": null, "page": null, "url": null },
+    "nutrition": null,
+    "reviewNotes": ["La quantité de lait est difficile à lire : ¾ tasse ou ¼ tasse ?"]
+  }
+}

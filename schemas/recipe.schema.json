@@ -1,0 +1,141 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://shared-recipe-book.local/schemas/recipe.schema.json",
+  "title": "Livre de recettes partagé — recette individuelle (sharedRecipeBook.recipe 1.0)",
+  "description": "Échange d'une seule recette. null ou champ absent = inconnu, jamais 0. Voir docs/03-JSON-CONTRACT.md.",
+  "type": "object",
+  "required": ["format", "schemaVersion", "recipe"],
+  "additionalProperties": false,
+  "properties": {
+    "format": { "const": "sharedRecipeBook.recipe" },
+    "schemaVersion": { "const": "1.0" },
+    "generatedBy": { "$ref": "#/$defs/nullableText", "description": "Outil ou personne à l'origine du fichier (ex. « ChatGPT »). Informatif." },
+    "generatedAt": { "$ref": "#/$defs/nullableDateTime" },
+    "recipe": { "$ref": "#/$defs/recipe" }
+  },
+  "$defs": {
+    "text": { "type": "string", "pattern": "\\S" },
+    "nullableText": { "type": ["string", "null"] },
+    "nullableDateTime": { "type": ["string", "null"], "format": "date-time" },
+    "minutes": { "type": ["integer", "null"], "minimum": 0, "maximum": 20160 },
+    "category": {
+      "description": "Identifiant technique stable. Libellés : breakfast = Déjeuners, meal = Repas, dessert = Desserts, snack = Collations, side = Accompagnements, drink = Boissons. null = à choisir dans l'aperçu ; une recette ne peut pas être enregistrée sans catégorie.",
+      "enum": ["breakfast", "meal", "dessert", "snack", "side", "drink", null]
+    },
+    "nutrient": { "type": ["number", "null"], "minimum": 0, "maximum": 2000 },
+    "recipe": {
+      "type": "object",
+      "required": ["title", "category", "ingredients", "steps"],
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[A-Za-z0-9_.:@-]{1,120}$",
+          "description": "Identifiant stable. Toujours présent dans un export. À OMETTRE pour une nouvelle recette (extraction ChatGPT) : l'application l'attribue."
+        },
+        "revision": { "type": "integer", "minimum": 1, "description": "Numéro de révision, augmenté par l'application à chaque modification." },
+        "title": { "$ref": "#/$defs/text", "maxLength": 200 },
+        "description": { "$ref": "#/$defs/nullableText" },
+        "category": { "$ref": "#/$defs/category" },
+        "tags": {
+          "type": "array",
+          "description": "Libellés des tags. Associés aux tags existants du livre sans tenir compte des accents ni de la casse.",
+          "maxItems": 30,
+          "uniqueItems": true,
+          "items": { "$ref": "#/$defs/text", "maxLength": 50 }
+        },
+        "servings": { "type": ["number", "null"], "exclusiveMinimum": 0, "maximum": 200, "description": "Nombre de portions (personnes)." },
+        "yield": {
+          "description": "Rendement, quand la recette l'exprime autrement qu'en portions (ex. 24 biscuits).",
+          "type": ["object", "null"],
+          "required": ["quantity", "unit"],
+          "additionalProperties": false,
+          "properties": {
+            "quantity": { "type": "number", "exclusiveMinimum": 0 },
+            "unit": { "$ref": "#/$defs/text" }
+          }
+        },
+        "prepMinutes": { "$ref": "#/$defs/minutes" },
+        "cookMinutes": { "$ref": "#/$defs/minutes" },
+        "ingredients": { "type": "array", "minItems": 1, "items": { "$ref": "#/$defs/ingredient" } },
+        "steps": {
+          "type": "array",
+          "description": "Étapes dans l'ordre. Peut être vide (carte manuscrite sans préparation).",
+          "items": { "$ref": "#/$defs/step" }
+        },
+        "notes": { "$ref": "#/$defs/nullableText" },
+        "variants": { "type": "array", "items": { "$ref": "#/$defs/text" } },
+        "storage": { "$ref": "#/$defs/nullableText", "description": "Conservation et congélation." },
+        "source": { "$ref": "#/$defs/source" },
+        "nutrition": { "$ref": "#/$defs/nutrition" },
+        "createdAt": { "$ref": "#/$defs/nullableDateTime" },
+        "updatedAt": { "$ref": "#/$defs/nullableDateTime" },
+        "reviewNotes": {
+          "type": "array",
+          "description": "Points à vérifier signalés pendant l'extraction. Affichés dans l'aperçu, jamais enregistrés ni exportés.",
+          "items": { "$ref": "#/$defs/text" }
+        },
+        "interop": {
+          "type": "object",
+          "description": "Données d'une autre application, conservées pour ne rien perdre au retour. Géré par l'application ; ChatGPT ne le remplit jamais.",
+          "additionalProperties": false,
+          "properties": { "hybrid2027": { "type": "object" } }
+        }
+      }
+    },
+    "ingredient": {
+      "type": "object",
+      "required": ["name"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "$ref": "#/$defs/text", "maxLength": 200 },
+        "quantity": { "type": ["number", "null"], "exclusiveMinimum": 0, "description": "null = non précisée (ex. « sel, au goût »)." },
+        "quantityMax": { "type": ["number", "null"], "exclusiveMinimum": 0, "description": "Borne supérieure d'un intervalle (« 2 à 3 »). Exige quantity." },
+        "unit": {
+          "type": ["string", "null"],
+          "pattern": "\\S",
+          "description": "Unités recommandées : g, kg, ml, l, oz, lb, unité, portion, repas, tasse, c. à soupe, c. à thé, tranche, barre, sachet, boîte, bouteille, canette, pot, œuf, poignée, pincée. Une autre unité (gousse, branche…) est acceptée. Aucune conversion."
+        },
+        "note": { "$ref": "#/$defs/nullableText", "description": "Précision : « haché finement », « au goût », « facultatif »." },
+        "section": { "$ref": "#/$defs/nullableText", "description": "Sous-groupe de la recette (« Glaçage »)." }
+      },
+      "if": { "required": ["quantityMax"], "properties": { "quantityMax": { "type": "number" } } },
+      "then": { "required": ["quantity"], "properties": { "quantity": { "type": "number" } } }
+    },
+    "step": {
+      "type": "object",
+      "required": ["text"],
+      "additionalProperties": false,
+      "properties": {
+        "text": { "$ref": "#/$defs/text" },
+        "section": { "$ref": "#/$defs/nullableText" }
+      }
+    },
+    "source": {
+      "type": ["object", "null"],
+      "additionalProperties": false,
+      "properties": {
+        "type": { "enum": ["cookbook", "handwritten", "personal", "website", "hybrid2027", "other", null] },
+        "name": { "$ref": "#/$defs/nullableText", "description": "Titre du livre, nom du site ou personne." },
+        "author": { "$ref": "#/$defs/nullableText" },
+        "page": { "$ref": "#/$defs/nullableText" },
+        "url": { "type": ["string", "null"], "pattern": "^https?://" }
+      }
+    },
+    "nutrition": {
+      "description": "Valeurs pour UNE portion. null = inconnu ; 0 = réellement nul.",
+      "type": ["object", "null"],
+      "required": ["kcal", "proteinG", "carbsG", "fatG", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "kcal": { "type": ["number", "null"], "minimum": 0, "maximum": 20000 },
+        "proteinG": { "$ref": "#/$defs/nutrient" },
+        "carbsG": { "$ref": "#/$defs/nutrient" },
+        "fatG": { "$ref": "#/$defs/nutrient" },
+        "fiberG": { "$ref": "#/$defs/nutrient" },
+        "source": { "enum": ["product_label", "ai_estimate", "recipe_calculated", "manual", "external", "unknown"] },
+        "precision": { "enum": ["exact", "approximate", "rough", null] }
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "format": "sharedRecipeBook.recipeBatch",
+  "schemaVersion": "1.0",
+  "batchId": "exemple-fictif-01",
+  "generatedBy": "Exemple fictif",
+  "generatedAt": "2026-12-26T12:00:00-05:00",
+  "recipes": [
+    {
+      "id": "3f0c5f0e-6a0b-4c57-9d1c-0a5b8a1e7c11",
+      "revision": 3,
+      "title": "Mijoté de lentilles au paprika",
+      "description": "Repas de semaine sans viande.",
+      "category": "meal",
+      "tags": ["Protéiné", "Mijoteuse"],
+      "servings": 6,
+      "yield": null,
+      "prepMinutes": 15,
+      "cookMinutes": 45,
+      "ingredients": [
+        { "name": "Lentilles vertes sèches", "quantity": 400, "unit": "g", "note": "rincées" },
+        { "name": "Ail", "quantity": 2, "quantityMax": 3, "unit": "gousse", "note": "haché" },
+        { "name": "Tomates en dés", "quantity": 1, "unit": "boîte", "note": "796 ml" },
+        { "name": "Paprika fumé", "quantity": 1, "unit": "c. à soupe" },
+        { "name": "Sel et poivre", "note": "au goût" }
+      ],
+      "steps": [
+        { "text": "Faire revenir l'ail et le paprika une minute dans un peu d'huile." },
+        { "text": "Ajouter les lentilles, les tomates et un litre d'eau." },
+        { "text": "Mijoter 45 minutes à couvert, saler à la fin." }
+      ],
+      "notes": "Ajouter un peu d'eau en réchauffant.",
+      "variants": ["Remplacer le paprika par du cari."],
+      "storage": "4 jours au réfrigérateur ; se congèle.",
+      "source": { "type": "personal", "name": null, "author": null, "page": null, "url": null },
+      "nutrition": { "kcal": 290, "proteinG": 18, "carbsG": 46, "fatG": 3, "fiberG": null, "source": "ai_estimate", "precision": "approximate" },
+      "createdAt": "2026-12-01T18:00:00Z",
+      "updatedAt": "2026-12-20T18:00:00Z"
+    },
+    {
+      "title": "Biscuits croquants à l'avoine",
+      "description": null,
+      "category": "snack",
+      "tags": ["Rapide"],
+      "servings": null,
+      "yield": { "quantity": 24, "unit": "biscuits" },
+      "prepMinutes": 10,
+      "cookMinutes": 12,
+      "ingredients": [
+        { "name": "Flocons d'avoine", "quantity": 2, "unit": "tasse" },
+        { "name": "Beurre fondu", "quantity": 0.5, "unit": "tasse" },
+        { "name": "Cassonade", "quantity": 0.75, "unit": "tasse" },
+        { "name": "Œuf", "quantity": 1, "unit": "unité" }
+      ],
+      "steps": [
+        { "text": "Mélanger tous les ingrédients." },
+        { "text": "Former 24 boules, aplatir et cuire 12 minutes à 180 °C (350 °F)." }
+      ],
+      "source": { "type": "cookbook", "name": "Livre fictif des petites douceurs", "author": null, "page": "42", "url": null }
+    },
+    {
+      "title": "Tisane glacée de tante Rose",
+      "category": null,
+      "servings": null,
+      "ingredients": [
+        { "name": "Tisane aux petits fruits" },
+        { "name": "Miel", "quantity": 1, "unit": "c. à soupe" }
+      ],
+      "steps": [],
+      "reviewNotes": [
+        "Catégorie non précisée : Boissons ?",
+        "La carte ne donne aucune étape de préparation.",
+        "Quantité de tisane illisible."
+      ]
+    }
+  ]
+}
