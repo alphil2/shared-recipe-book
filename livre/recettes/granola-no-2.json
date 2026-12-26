@@ -1,0 +1,113 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "granola-no-2",
+    "title": "Granola no 2",
+    "description": null,
+    "category": "breakfast",
+    "tags": [],
+    "servings": 13,
+    "yield": null,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Gros flocons d'avoine",
+        "quantity": 1.5,
+        "unit": "tasse",
+        "note": "à l'ancienne, pas instantanés"
+      },
+      {
+        "section": null,
+        "name": "Flocons de seigle",
+        "quantity": 1.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pacanes",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Noix de coco râpée non sucrée",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Graines de citrouille",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Beurre",
+        "quantity": 0.25,
+        "unit": "tasse",
+        "note": "fondu"
+      },
+      {
+        "section": null,
+        "name": "Miel",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Canneberges séchées",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Placer la grille au centre du four et préchauffer à 150 °C (300 °F). Couvrir une plaque de papier parchemin."
+      },
+      {
+        "section": null,
+        "text": "Mélanger tous les ingrédients sauf les canneberges. Étaler sur la plaque et cuire 25 minutes au centre du four, en remuant à mi-cuisson."
+      },
+      {
+        "section": null,
+        "text": "Ajouter les canneberges et remuer."
+      }
+    ],
+    "notes": "Une portion = 125 ml (½ tasse). Se mange nature, avec du yogourt, du lait ou de la boisson de soya, ou sur une compote de pommes, une salade de fruits, de la crème glacée ou un sorbet.",
+    "variants": [
+      "Remplacer les graines de citrouille par d'autres graines (tournesol) et les pacanes par d'autres noix (noix de Grenoble, pistaches).",
+      "Remplacer le beurre par de l'huile de coco."
+    ],
+    "storage": "6 mois à température ambiante, dans un contenant hermétique.",
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "112",
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 249,
+      "proteinG": 5,
+      "carbsG": 32,
+      "fatG": 13,
+      "fiberG": 4,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Traduit de l'anglais."
+    ]
+  }
+}

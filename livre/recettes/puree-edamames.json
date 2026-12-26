@@ -1,0 +1,117 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "puree-edamames",
+    "title": "Purée d'edamames",
+    "description": null,
+    "category": "side",
+    "tags": [],
+    "servings": 2,
+    "yield": null,
+    "prepMinutes": 5,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Edamames surgelés",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Roquette",
+        "quantity": 2,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tahini (beurre de sésame)",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Eau",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Vinaigre balsamique",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Jus de citron",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sel",
+        "quantity": 0.25,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Poivre noir",
+        "quantity": 0.25,
+        "unit": "c. à thé",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": "Au micro-ondes",
+        "text": "Dans un bol allant au micro-ondes, cuire les edamames dans 60 ml (¼ tasse) d'eau à puissance élevée (1200 watts) de 3 à 4 minutes."
+      },
+      {
+        "section": "Au micro-ondes",
+        "text": "Réduire tous les ingrédients en purée au robot culinaire."
+      },
+      {
+        "section": "Sur la cuisinière",
+        "text": "Verser 125 ml (½ tasse) d'eau dans une petite casserole à feu vif et y placer une marguerite (ou une passoire en métal). À ébullition, y mettre les edamames et cuire de 4 à 5 minutes. Refroidir sous l'eau froide."
+      },
+      {
+        "section": "Sur la cuisinière",
+        "text": "Réduire tous les ingrédients en purée au robot culinaire."
+      }
+    ],
+    "notes": "Deux cuissons au choix : micro-ondes ou cuisinière. L'eau de cuisson s'ajoute à celle de la liste. Peut garnir des burgers végétariens (le livre renvoie à ses galettes de betterave, p. 150).",
+    "variants": [],
+    "storage": "Jusqu'à 4 jours au réfrigérateur, dans un contenant hermétique.",
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 190,
+      "proteinG": 10,
+      "carbsG": 13,
+      "fatG": 12,
+      "fiberG": 5,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Numéro de page non visible sur la photo.",
+      "Traduit de l'anglais.",
+      "Temps de cuisson total non indiqué ; les étapes donnent de 3 à 5 minutes.",
+      "Catégorie « Accompagnements » à confirmer."
+    ]
+  }
+}

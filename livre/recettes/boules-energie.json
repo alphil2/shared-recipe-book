@@ -1,0 +1,96 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "boules-energie",
+    "title": "Boules d'énergie",
+    "description": null,
+    "category": "snack",
+    "tags": [],
+    "servings": null,
+    "yield": {
+      "quantity": 25,
+      "unit": "boules"
+    },
+    "prepMinutes": 15,
+    "cookMinutes": 10,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Dattes dénoyautées",
+        "quantity": 2,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Eau",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Poudre de cacao",
+        "quantity": 0.25,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Beurre d'arachide",
+        "quantity": 0.75,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Chapelure de biscuits Graham",
+        "quantity": 3,
+        "unit": "tasse",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Dans une petite casserole, cuire les dattes dans l'eau à feu moyen-vif 10 minutes, ou jusqu'à ce qu'elles soient tendres."
+      },
+      {
+        "section": null,
+        "text": "Réduire les dattes en purée avec l'eau de cuisson au mélangeur à main. Incorporer le cacao à la cuillère en bois, puis le beurre d'arachide jusqu'à consistance lisse. Ajouter la chapelure et remuer."
+      },
+      {
+        "section": null,
+        "text": "Façonner à la main 25 boules d'environ 4 cm (1 ½ po). Manger tout de suite ou réfrigérer dans un contenant hermétique."
+      }
+    ],
+    "notes": null,
+    "variants": [
+      "Remplacer la chapelure Graham par la même quantité de flocons d'avoine."
+    ],
+    "storage": "Jusqu'à 3 mois au congélateur, dans un sac hermétique. Se mangent quelques minutes après la sortie du congélateur.",
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 138,
+      "proteinG": 3,
+      "carbsG": 22,
+      "fatG": 5,
+      "fiberG": 2,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Numéro de page non visible sur la photo.",
+      "Traduit de l'anglais.",
+      "Le livre donne 25 boules, sans nombre de portions. Les valeurs nutritives sont pour 1 boule."
+    ]
+  }
+}

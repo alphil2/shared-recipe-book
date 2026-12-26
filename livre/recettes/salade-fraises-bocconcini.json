@@ -1,0 +1,87 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "salade-fraises-bocconcini",
+    "title": "Salade de fraises et de bocconcini",
+    "description": null,
+    "category": null,
+    "tags": [],
+    "servings": 4,
+    "yield": null,
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Fraises fraîches",
+        "quantity": 2,
+        "unit": "tasse",
+        "note": "équeutées et coupées en 4"
+      },
+      {
+        "section": null,
+        "name": "Menthe fraîche",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": "hachée finement"
+      },
+      {
+        "section": null,
+        "name": "Bocconcini de taille cocktail",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sirop d'érable",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Poivre rose",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": "concassé"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mélanger tous les ingrédients dans un bol."
+      },
+      {
+        "section": null,
+        "text": "Servir en entrée ou en dessert."
+      }
+    ],
+    "notes": "Un contenant de 200 g (19 bocconcini cocktail de marque Saputo) donne 250 ml (1 tasse) de fromage égoutté. Couper les bocconcini plus gros de la taille des morceaux de fraises.",
+    "variants": [
+      "Remplacer les bocconcini par de la mozzarella di buffala déchiquetée avec les doigts et ajouter un filet d'huile d'olive."
+    ],
+    "storage": "3 jours au réfrigérateur. Ne se congèle pas.",
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "208",
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 194,
+      "proteinG": 11,
+      "carbsG": 11,
+      "fatG": 12,
+      "fiberG": 1,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Catégorie à choisir : le livre propose cette salade en entrée ou en dessert."
+    ]
+  }
+}

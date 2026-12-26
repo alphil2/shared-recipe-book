@@ -1,0 +1,162 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "wrap-poulet-tomates-sechees",
+    "title": "Wrap « presque végé » au poulet et aux tomates séchées",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 6,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 0,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Haricots blancs",
+        "quantity": 1,
+        "unit": "boîte",
+        "note": "boîte de 540 ml (19 oz), rincés et égouttés"
+      },
+      {
+        "section": null,
+        "name": "Poitrine de poulet cuit",
+        "quantity": 1,
+        "unit": "unité",
+        "note": "d'environ 200 g (7 oz), en gros morceaux"
+      },
+      {
+        "section": null,
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "note": "entière ; facultatif"
+      },
+      {
+        "section": null,
+        "name": "Poivrons rouges marinés",
+        "quantity": 0.333,
+        "unit": "tasse",
+        "note": "égouttés"
+      },
+      {
+        "section": null,
+        "name": "Tomates séchées dans l'huile",
+        "quantity": 0.333,
+        "unit": "tasse",
+        "note": "égouttées"
+      },
+      {
+        "section": null,
+        "name": "Yogourt nature",
+        "quantity": 0.333,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Basilic frais",
+        "quantity": 10,
+        "unit": "feuille",
+        "note": "environ (« une dizaine »)"
+      },
+      {
+        "section": null,
+        "name": "Poivre",
+        "quantity": null,
+        "unit": null,
+        "note": "du moulin"
+      },
+      {
+        "section": null,
+        "name": "Sel",
+        "quantity": null,
+        "unit": null,
+        "note": "une pincée, si désiré"
+      },
+      {
+        "section": null,
+        "name": "Tortilla de blé entier",
+        "quantity": 4,
+        "unit": "unité",
+        "note": "grande"
+      },
+      {
+        "section": null,
+        "name": "Poivron jaune",
+        "quantity": 0.5,
+        "unit": "unité",
+        "note": "en julienne"
+      },
+      {
+        "section": null,
+        "name": "Concombre moyen",
+        "quantity": 0.5,
+        "unit": "unité",
+        "note": "en bâtonnets"
+      },
+      {
+        "section": null,
+        "name": "Jeunes pousses de pois mange-tout",
+        "quantity": 100,
+        "unit": "g",
+        "note": "ou pousses de brocoli"
+      },
+      {
+        "section": null,
+        "name": "Corde de boucherie",
+        "quantity": null,
+        "unit": null,
+        "note": "pour nouer les wraps ; facultatif"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Réduire les haricots et le poulet en purée au robot culinaire. Racler les parois à la spatule et mélanger de nouveau."
+      },
+      {
+        "section": null,
+        "text": "Ajouter l'ail, les poivrons marinés, les tomates séchées, le yogourt, le basilic et beaucoup de poivre. Goûter et saler au besoin. Mixer jusqu'à consistance lisse et onctueuse."
+      },
+      {
+        "section": null,
+        "text": "Étendre la purée sur les tortillas en laissant environ 1 cm (3/8 po) libre sur le pourtour."
+      },
+      {
+        "section": null,
+        "text": "Garnir le centre de poivron jaune, de concombre et de pousses."
+      },
+      {
+        "section": null,
+        "text": "Rouler en pressant fermement, puis couper en deux en biseau. Ficeler au besoin."
+      }
+    ],
+    "notes": "En pique-nique ou en camping, transporter séparément la tartinade, les tortillas et les légumes, puis assembler à la dernière minute.",
+    "variants": [
+      "À l'apéro, servir la tartinade sur des croûtons de pain baguette."
+    ],
+    "storage": "Tartinade : 3 jours au réfrigérateur. Ne se congèle pas. Assembler les wraps au moment de servir.",
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "100",
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 384,
+      "proteinG": 31,
+      "carbsG": 53,
+      "fatG": 6,
+      "fiberG": 9,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Le livre indique 6 portions pour 4 grandes tortillas : transcrit tel quel."
+    ]
+  }
+}

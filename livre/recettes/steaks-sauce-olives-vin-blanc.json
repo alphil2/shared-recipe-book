@@ -1,0 +1,146 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "steaks-sauce-olives-vin-blanc",
+    "title": "Steaks de faux-filet avec sauce aux olives vertes et au vin blanc",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": null,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Faux-filet de bœuf désossé",
+        "quantity": 2,
+        "unit": "unité",
+        "note": "450 g (1 lb) et environ 2,5 cm (1 po) d'épaisseur chacun, paré"
+      },
+      {
+        "section": null,
+        "name": "Sel",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      },
+      {
+        "section": null,
+        "name": "Poivre",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      },
+      {
+        "section": null,
+        "name": "Huile d'avocat",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": "ou autre huile neutre"
+      },
+      {
+        "section": null,
+        "name": "Beurre salé",
+        "quantity": 3,
+        "unit": "c. à soupe",
+        "note": "divisé"
+      },
+      {
+        "section": null,
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "note": "émincée"
+      },
+      {
+        "section": null,
+        "name": "Olives vertes farcies de piment",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": "hachées finement"
+      },
+      {
+        "section": null,
+        "name": "Vin blanc sec",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Saumure du contenant d'olives",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Vinaigre de xérès",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Éponger les deux côtés des faux-filets avec du papier absorbant, puis saler et poivrer."
+      },
+      {
+        "section": null,
+        "text": "Dans une grande poêle, chauffer l'huile à feu moyen-élevé jusqu'à ce qu'elle fume très légèrement. Y déposer les steaks, réduire à feu moyen et cuire de 5 à 7 minutes, jusqu'à ce que le dessous soit bien doré."
+      },
+      {
+        "section": null,
+        "text": "Retourner les steaks et cuire 3 minutes."
+      },
+      {
+        "section": null,
+        "text": "Ajouter 15 ml (1 c. à soupe) de beurre et l'ail. Remuer la poêle pour répartir le beurre et cuire encore 4 à 5 minutes, jusqu'à ce que le second côté soit bien doré."
+      },
+      {
+        "section": null,
+        "text": "Déposer les steaks sur une planche, couvrir de papier d'aluminium sans serrer et laisser reposer 10 minutes."
+      },
+      {
+        "section": null,
+        "text": "Pendant ce temps, chauffer la même poêle à feu moyen-élevé et cuire les olives 1 minute en remuant."
+      },
+      {
+        "section": null,
+        "text": "Déglacer avec le vin en raclant le fond avec une cuillère en bois. Laisser mijoter environ 3 minutes, jusqu'à évaporation presque complète."
+      },
+      {
+        "section": null,
+        "text": "Éteindre le feu en laissant la poêle sur le rond. Ajouter la saumure, le vinaigre et le reste du beurre, puis remuer jusqu'à ce que le beurre soit fondu. Retirer du rond, saler et poivrer, couvrir et réserver."
+      },
+      {
+        "section": null,
+        "text": "Couper les steaks en biseau, en tranches de ½ à 1 cm (¼ à ½ po)."
+      },
+      {
+        "section": null,
+        "text": "Dresser les tranches, verser le jus de cuisson de la planche, puis napper de sauce."
+      }
+    ],
+    "notes": "Donne de 2 à 4 portions.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "106",
+      "url": null
+    },
+    "nutrition": null,
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Le livre indique « de 2 à 4 portions » ; le format accepte un seul nombre. Choisir le nombre de portions.",
+      "Colonne des ingrédients un peu floue : vérifier les quantités."
+    ]
+  }
+}

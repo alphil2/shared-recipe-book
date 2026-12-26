@@ -1,0 +1,104 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "barres-energie-cafe",
+    "title": "Barres d'énergie au café",
+    "description": null,
+    "category": "snack",
+    "tags": [],
+    "servings": null,
+    "yield": {
+      "quantity": 12,
+      "unit": "barres"
+    },
+    "prepMinutes": 10,
+    "cookMinutes": 5,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Beurre d'amande",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Café fort",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sirop d'érable",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Flocons d'avoine à cuisson rapide",
+        "quantity": 2,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Amandes",
+        "quantity": 1,
+        "unit": "tasse",
+        "note": "grossièrement moulues ; ou poudre d'amande"
+      },
+      {
+        "section": null,
+        "name": "Abricots séchés",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": "ou pommes séchées, hachés grossièrement"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Couvrir de papier parchemin un moule carré de 23 cm (9 po)."
+      },
+      {
+        "section": null,
+        "text": "Dans une casserole à feu moyen-vif, fouetter le beurre d'amande, le café et le sirop d'érable 5 minutes, jusqu'à consistance lisse."
+      },
+      {
+        "section": null,
+        "text": "Dans un grand bol, mélanger l'avoine, les amandes et les fruits séchés. Incorporer le mélange liquide à la cuillère en bois."
+      },
+      {
+        "section": null,
+        "text": "Verser dans le moule et presser fermement. Réfrigérer 4 heures, puis couper en 12 barres."
+      }
+    ],
+    "notes": "Prévoir 4 heures de réfrigération.",
+    "variants": [],
+    "storage": "Jusqu'à 7 jours au réfrigérateur dans un contenant hermétique, ou 3 mois au congélateur dans un sac hermétique.",
+    "source": {
+      "type": "cookbook",
+      "name": null,
+      "author": null,
+      "page": "106",
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 218,
+      "proteinG": 7,
+      "carbsG": 23,
+      "fatG": 12,
+      "fiberG": 4,
+      "source": "external"
+    },
+    "reviewNotes": [
+      "Titre du livre et auteur non visibles sur la photo.",
+      "Traduit de l'anglais.",
+      "Le livre donne 12 barres, sans nombre de portions. Les valeurs nutritives sont pour 1 barre."
+    ]
+  }
+}
