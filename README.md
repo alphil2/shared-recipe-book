@@ -2,7 +2,7 @@
 
 Notre livre de recettes familial : un petit site à consulter dans la cuisine, sur téléphone d'abord.
 
-**État : lot 0 validé le 2026-12-26 ; lot 1 en cours.**
+**État : lot 0 validé ; interface de consultation prête (lot 1). Le site n'est pas encore publié.**
 
 ## Comment ça marche
 
@@ -21,6 +21,8 @@ Les balises du projet et les règles complètes sont dans [CLAUDE.md](CLAUDE.md)
 
 ## Contenu
 
+- `livre/` : les recettes et leurs photos
+- `src/`, `tests/` : le site et ses tests
 - `docs/` : vision, spécifications, architecture, contrat JSON, protocole d'extraction, décisions, backlog
 - `schemas/` : schémas JSON officiels (recette individuelle et lot)
 - `examples/` : exemples fictifs, conformes aux schémas
@@ -28,7 +30,8 @@ Les balises du projet et les règles complètes sont dans [CLAUDE.md](CLAUDE.md)
 ## Par où commencer
 
 - Comprendre le projet : [docs/00-VISION.md](docs/00-VISION.md)
+- Ajouter une recette : [docs/07-AJOUTER-UNE-RECETTE.md](docs/07-AJOUTER-UNE-RECETTE.md)
 - Décisions prises : [docs/05-DECISIONS.md](docs/05-DECISIONS.md)
 - Transformer une photo de recette en JSON avec ChatGPT : [docs/04-EXTRACTION-PROTOCOL.md](docs/04-EXTRACTION-PROTOCOL.md)
 
-Les instructions d'installation et de développement seront ajoutées au lot 1.
+- Installer et lancer le site : [docs/02-ARCHITECTURE.md](docs/02-ARCHITECTURE.md), section 3

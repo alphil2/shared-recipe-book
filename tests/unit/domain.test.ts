@@ -1,0 +1,67 @@
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
+import Ajv2020 from 'ajv/dist/2020.js';
+import addFormats from 'ajv-formats';
+import { describe, expect, it } from 'vitest';
+import { demoRecipes } from '../../src/data/demo';
+import type { StoredRecipe } from '../../src/domain/recipe';
+import { allTags, filterRecipes, NO_FILTERS } from '../../src/domain/search';
+import { fold, formatMinutes, formatQuantity } from '../../src/domain/text';
+
+const json = (p: string) => JSON.parse(readFileSync(p, 'utf8'));
+const ajv = new Ajv2020({ allErrors: true, strict: false });
+(addFormats as unknown as (a: unknown) => void)(ajv);
+ajv.addSchema(json('schemas/recipe.schema.json'));
+ajv.addSchema(json('schemas/recipe-batch.schema.json'));
+const one = ajv.getSchema('https://shared-recipe-book.local/schemas/recipe.schema.json')!;
+const batch = ajv.getSchema('https://shared-recipe-book.local/schemas/recipe-batch.schema.json')!;
+const wrap = (recipe: StoredRecipe) => { const { photo: _photo, ...r } = recipe; return { format: 'sharedRecipeBook.recipe', schemaVersion: '1.0', recipe: r }; };
+const demo = demoRecipes();
+const titles = (f: Partial<typeof NO_FILTERS>) => filterRecipes(demo, { ...NO_FILTERS, ...f }).map((r) => r.id);
+
+describe('contrat JSON 1.0', () => {
+  it('les exemples officiels sont valides', () => { expect(one(json('examples/recipe.json'))).toBe(true); expect(batch(json('examples/recipe-batch.json'))).toBe(true); });
+  it.each(demo.map((r) => [r.title, r] as const))('recette fictive conforme : %s', (_, r) => { one(wrap(r)); expect(one.errors).toBeNull(); });
+  it.each([
+    ['titre vide', (r: any) => { r.title = ' '; }], ['titre absent', (r: any) => { delete r.title; }], ['catégorie inconnue', (r: any) => { r.category = 'soupe'; }],
+    ['quantité 0', (r: any) => { r.ingredients[0].quantity = 0; }], ['quantité en texte', (r: any) => { r.ingredients[0].quantity = '1/2'; }], ['intervalle sans minimum', (r: any) => { r.ingredients[8].quantityMax = 3; }],
+    ['portions 0', (r: any) => { r.servings = 0; }], ['champ inconnu', (r: any) => { r.titre = 'x'; }], ['aucun ingrédient', (r: any) => { r.ingredients = []; }], ['lien dangereux', (r: any) => { r.source.url = 'javascript:alert(1)'; }],
+  ])('fichier refusé : %s', (_, f) => { const x = json('examples/recipe.json'); f(x.recipe); expect(one(x)).toBe(false); });
+});
+
+describe('recherche et filtres', () => {
+  it('ignore accents, casse et ligatures', () => { expect(titles({ query: 'CREPES' })).toEqual(['demo-crepes']); expect(titles({ query: 'oeufs' })).toContain('demo-crepes'); });
+  it('cherche dans les ingrédients et les tags', () => { expect(titles({ query: 'cumin' })).toEqual(['demo-legumes']); expect(titles({ query: 'mijoteuse' })).toEqual(['demo-lentilles']); });
+  it('exige tous les mots', () => expect(titles({ query: 'lait cannelle' })).toEqual(['demo-chocolat']));
+  it('combine catégorie et tous les tags', () => {
+    expect(titles({ category: 'breakfast', tags: ['Rapide'] })).toEqual(['demo-crepes', 'demo-gruau']);
+    expect(titles({ category: 'breakfast', tags: ['Rapide', 'santé'] })).toEqual(['demo-gruau']);
+    expect(titles({ category: 'dessert', tags: ['Rapide'] })).toEqual([]);
+  });
+  it('classe les tags par usage', () => {
+    expect(allTags(demo)[0]).toBe('Rapide');
+  });
+});
+
+describe('quantités et temps', () => {
+  it.each([[{ quantity: 1.5, unit: 'tasse' }, '1 ½ tasse'], [{ quantity: 0.333, unit: 'tasse' }, '⅓ tasse'], [{ quantity: 2, quantityMax: 3, unit: 'gousse' }, '2 à 3 gousses'], [{ quantity: 3, unit: 'unité' }, '3'], [{ quantity: 1.5, unit: 'kg' }, '1,5 kg'], [{ quantity: 2, unit: 'c. à soupe' }, '2 c. à soupe'], [{ quantity: null }, '']])('%o → %s', (i, t) => expect(formatQuantity(i)).toBe(t));
+  it('durées', () => { expect(formatMinutes(45)).toBe('45 min'); expect(formatMinutes(90)).toBe('1 h 30'); expect(formatMinutes(60)).toBe('1 h'); });
+});
+
+/* Chaque fichier du livre est contrôlé avant d'être publié. */
+const list = (d: string) => (existsSync(d) ? readdirSync(d) : []);
+const files = list('livre/recettes'), photos = list('livre/photos').filter((f) => f !== '.gitkeep');
+describe('livre', () => {
+  it.each(files)('%s', (f) => {
+    expect(f, 'nom : minuscules, chiffres et tirets, en .json').toMatch(/^[a-z0-9]+(-[a-z0-9]+)*\.json$/);
+    const x = json(`livre/recettes/${f}`);
+    one(x); expect(one.errors).toBeNull();
+    expect(`${x.recipe.id}.json`, 'l’id doit être le nom du fichier').toBe(f);
+  });
+  it('aucun titre en double', () => { const t = files.map((f) => fold(json(`livre/recettes/${f}`).recipe.title)); expect(t.filter((x, i) => t.indexOf(x) !== i)).toEqual([]); });
+  it.each(photos)('photo %s', (f) => {
+    expect(files, 'la photo porte le nom d’une recette, en .jpg').toContain(f.replace(/\.jpg$/, '.json'));
+    const b = readFileSync(`livre/photos/${f}`);
+    expect(b.length, '500 Ko au maximum').toBeLessThanOrEqual(500_000);
+    expect(b.includes('Exif\0\0'), 'données EXIF (lieu, date) à retirer').toBe(false);
+  });
+});

@@ -1,7 +1,7 @@
 # Dépendances et sorties
 node_modules/
 dist/
-dist-apercu/
+dist-exemple/
 test-results/
 playwright-report/
 .vite/
@@ -15,7 +15,7 @@ playwright-report/
 # Données personnelles : jamais dans Git
 prive/
 personnel/
-photos/
+/photos/
 *sauvegarde*.json
 hybrid2027-*.json
 livre-recettes-*.json
