@@ -2,7 +2,7 @@
 
 Petit site web familial (mobile d'abord, en français) pour consulter notre livre de recettes. Projet personnel, non commercial. C'est le projet d'Alexe ; Philippe et elle sont les deux seuls à le modifier.
 
-**État : lot 0 validé le 2026-12-26 ; simplification décidée le même jour (D-11 à D-15) ; interface de consultation prête (lot 1), site non publié.**
+**État : lot 0 validé le 2026-12-26 ; simplification décidée le même jour (D-11 à D-15) ; interface de consultation prête (lot 1) ; publication en cours (lot 2).**
 
 ## L'idée en une phrase
 

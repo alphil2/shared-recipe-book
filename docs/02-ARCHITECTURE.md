@@ -38,7 +38,10 @@ Le site est compilé pour l'adresse `/shared-recipe-book/` (`base` dans `vite.co
 ## 4. Contrôles et publication
 
 - GitHub Actions lance les contrôles et les tests sur chaque PR et sur `main`.
-- **La publication n'est pas encore en place.** Il reste à ajouter le déploiement et à activer GitHub Pages dans les réglages du dépôt.
+- Après une fusion dans `main`, si tout réussit, le site est publié sur <https://alphil2.github.io/shared-recipe-book/>. Une PR ne publie jamais rien.
+- **À faire une seule fois**, par le propriétaire du dépôt : **Settings › Pages › Build and deployment › Source : GitHub Actions**. Sans ce réglage, l'étape « publier » échoue et rien n'est mis en ligne.
+- Relancer une publication : onglet **Actions**, « Tests et publication », **Run workflow**.
+- Retirer le site : **Settings › Pages**, menu du site, **Unpublish site**.
 
 ## 5. Sécurité et vie privée
 

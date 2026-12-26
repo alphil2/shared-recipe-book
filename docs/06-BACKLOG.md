@@ -7,8 +7,8 @@ Redécoupés le 2026-12-26. Les lots 2 à 5 sont **proposés**.
 | Lot | Contenu | Terminé quand… | État |
 |---|---|---|---|
 | 0 | Analyse, contrats, documentation | décisions prises | **Validé** |
-| 1 | Bibliothèque, recherche, filtres, favoris, fiche, hors ligne ; recettes lues dans `livre/` | la PR est fusionnée | En revue |
-| 2 | Premières recettes, déploiement sur GitHub Pages | le site s'ouvre sur les deux téléphones | À faire |
+| 1 | Bibliothèque, recherche, filtres, favoris, fiche, hors ligne ; recettes lues dans `livre/` | la PR est fusionnée | **Fusionné le 2026-12-26** |
+| 2 | Premières recettes, déploiement sur GitHub Pages | le site s'ouvre sur les deux téléphones | En cours |
 | 3 | Mode cuisine, ajustement des portions | une recette est cuisinée avec le site | À faire |
 | 4 | Échanges avec HYBRID | un aller-retour réel réussit | À faire |
 | 5 | Stabilisation, accessibilité, essai complet sur iPhone | la famille l'utilise | À faire |

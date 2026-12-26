@@ -9,7 +9,7 @@ Pour Alexe et Philippe. Le livre est dans le dépôt [alphil2/shared-recipe-book
 1. ChatGPT transforme la photo en JSON ([consigne](04-EXTRACTION-PROTOCOL.md)).
 2. Vous comparez les quantités et les températures avec l'original.
 3. La recette entre dans GitHub par une pull request, de l'une des deux façons ci-dessous.
-4. Les contrôles passent au vert, vous fusionnez, et le site se met à jour (dès que la publication sera en place).
+4. Les contrôles passent au vert, vous fusionnez, et le site se met à jour en quelques minutes.
 
 ## Façon 1 : avec Claude Code (la plus simple)
 
