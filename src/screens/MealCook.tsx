@@ -19,10 +19,16 @@ function useAwake(on: boolean) {
   }, [on]);
 }
 
-export function MealCook({ list, endAt, setEndAt }: { list: StoredRecipe[]; endAt: number | null; setEndAt: (t: number | null) => void }) {
+const NONE: ReadonlySet<string> = new Set();
+
+export function MealCook({ list, endAt, setEndAt, prepped = NONE, setPrepped }: { list: StoredRecipe[]; endAt: number | null; setEndAt: (t: number | null) => void; /** Ingrédients déjà prêts, « recette/rang ». */ prepped?: ReadonlySet<string>; setPrepped: (s: ReadonlySet<string>) => void }) {
   const t = mealTimeline(list);
   const timed = t.items.length > 0;
   const [view, setView] = useState<'chrono' | 'recettes'>(timed ? 'chrono' : 'recettes');
+  const [prep, setPrep] = useState(false);
+  const count = list.reduce((n, r) => n + r.ingredients.length, 0);
+  const ready = list.reduce((n, r) => n + r.ingredients.filter((_, j) => prepped.has(`${r.id}/${j}`)).length, 0);
+  const check = (key: string) => { const next = new Set(prepped); if (!next.delete(key)) next.add(key); setPrepped(next); };
   const running = endAt !== null;
   const now = useNow(running);
   useAwake(running);
@@ -34,8 +40,19 @@ export function MealCook({ list, endAt, setEndAt }: { list: StoredRecipe[]; endA
   return (
     <main className="wrap cook">
       <header className="masthead"><a className="link" href="#repas"><Icon name="back" size={20} />Changer le repas</a><h1>Cuisiner ce repas</h1></header>
-      <section className="ingredients" aria-labelledby="h-ing"><h2 id="h-ing">Ingrédients</h2>
-        {list.map((r) => <div key={r.id}><h3>{r.title}</h3><ul>{r.ingredients.map((i, j) => { const q = formatQuantity(i); return <li key={j}>{q && <b>{q} </b>}{i.name}{i.note && <span>, {i.note}</span>}</li>; })}</ul></div>)}
+      <section aria-labelledby="h-ing">
+        <div className="pills" role="group" aria-label="Ingrédients ou mise en place">
+          <button aria-pressed={!prep} onClick={() => setPrep(false)}>Ingrédients</button>
+          <button aria-pressed={prep} onClick={() => setPrep(true)}>Chef prep</button>
+        </div>
+        <div className={`ingredients ${prep ? 'prep' : ''}`}><h2 id="h-ing">{prep ? 'Chef prep' : 'Ingrédients'}</h2>
+          {prep && <p className="muted">Comme les grands chefs : coupe, mesure et mets tout en petits bols avant de partir le chrono. Coche à mesure.</p>}
+          {list.map((r) => <div key={r.id}><h3>{r.title}</h3><ul>{r.ingredients.map((i, j) => {
+            const q = formatQuantity(i), key = `${r.id}/${j}`, line = <>{q && <b>{q} </b>}{i.name}{i.note && <span>, {i.note}</span>}</>;
+            return <li key={j}>{prep ? <label><input type="checkbox" checked={prepped.has(key)} onChange={() => check(key)} /><span>{line}</span></label> : line}</li>;
+          })}</ul></div>)}
+          {prep && <p className="count" role="status">{ready === count ? 'Tout est prêt. Il ne reste qu’à cuisiner !' : `${ready} sur ${count} prêts`}</p>}
+        </div>
       </section>
       <section aria-labelledby="h-prep"><h2 id="h-prep">Préparation</h2>
         {timed && <div className="pills" role="group" aria-label="Présentation">

@@ -20,6 +20,7 @@ export function App() {
   const [meal, setMeal] = useState<MealChoice>(NO_MEAL);
   /** Fin du chrono du repas, gardée ici pour survivre à un détour par une fiche. */
   const [endAt, setEndAt] = useState<number | null>(null);
+  const [prepped, setPrepped] = useState<ReadonlySet<string>>(new Set());
   const cooking = chosenRecipes(meals, meal);
   const scroll = useRef<Record<string, number>>({});
   const route = `${page}/${rawId ?? ''}`;
@@ -34,8 +35,8 @@ export function App() {
   const screen = () => {
     if (page === 'bibliotheque') return <Library filters={filters} setFilters={setFilters} />;
     if (page === 'favoris') return <Library favorites filters={favFilters} setFilters={setFavFilters} />;
-    if (page === 'repas' && rawId === 'cuisine' && cooking.length) return <MealCook list={cooking} endAt={endAt} setEndAt={setEndAt} />;
-    if (page === 'repas' && (!rawId || rawId === 'cuisine')) return <MealBuilder choice={meal} setChoice={(c) => { setMeal(c); setEndAt(null); }} />;
+    if (page === 'repas' && rawId === 'cuisine' && cooking.length) return <MealCook list={cooking} endAt={endAt} setEndAt={setEndAt} prepped={prepped} setPrepped={setPrepped} />;
+    if (page === 'repas' && (!rawId || rawId === 'cuisine')) return <MealBuilder choice={meal} setChoice={(c) => { setMeal(c); setEndAt(null); setPrepped(new Set()); }} />;
     if (page === 'recette' && recipe) return <RecipeDetail r={recipe} />;
     return <main className="wrap plain"><h1>Recette introuvable</h1><p>Elle a peut-être été retirée du livre.</p><a className="btn" href="#bibliotheque">Retour à la bibliothèque</a></main>;
   };
