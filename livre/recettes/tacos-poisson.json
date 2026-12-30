@@ -57,7 +57,7 @@
       },
       {
         "section": null,
-        "name": "Jus citron",
+        "name": "Jus de lime",
         "quantity": 60,
         "unit": "g",
         "note": null
@@ -103,8 +103,7 @@
       "precision": "approximate"
     },
     "reviewNotes": [
-      "Épices : nommé dans les étapes, sans quantité dans HYBRID 2027.",
-      "Les étapes parlent de lime, la liste de jus de citron."
+      "Épices : nommé dans les étapes, sans quantité dans HYBRID 2027."
     ],
     "interop": {
       "hybrid2027": {
@@ -143,11 +142,6 @@
             "name": "Maïs",
             "unit": "g",
             "ref": "mais"
-          },
-          {
-            "name": "Jus citron",
-            "unit": "g",
-            "ref": "citron"
           },
           {
             "name": "Huile olive",
