@@ -1,3 +1,5 @@
+import { useKey } from '../data/github';
+import { useBook } from '../data/store';
 import { CATEGORY_LABELS, groupBySection, type SourceType, type StoredRecipe } from '../domain/recipe';
 import { formatMinutes, formatNumber, formatQuantity } from '../domain/text';
 import { CategoryArt, Icon } from '../ui/Icon';
@@ -8,6 +10,7 @@ const VALUE_SOURCE = { product_label: 'étiquette', ai_estimate: 'estimation par
 const back = () => { if (history.length > 1) history.back(); else location.hash = 'bibliotheque'; };
 
 export function RecipeDetail({ r }: { r: StoredRecipe }) {
+  const author = useKey() !== null, pending = useBook().pending.has(r.id), edit = `#modifier/${encodeURIComponent(r.id)}`;
   const facts: [string, string][] = [];
   if (r.prepMinutes != null) facts.push(['Préparation', formatMinutes(r.prepMinutes)]);
   if (r.cookMinutes != null) facts.push(['Cuisson', r.cookMinutes === 0 ? 'Aucune' : formatMinutes(r.cookMinutes)]);
@@ -27,6 +30,8 @@ export function RecipeDetail({ r }: { r: StoredRecipe }) {
         <h1>{r.title}</h1>
         {r.description && <p className="lead">{r.description}</p>}
         {facts.length > 0 && <dl className="facts">{facts.map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>}
+        {author && <a className="btn edit-go" href={edit}>Modifier</a>}
+        {pending && <p className="muted sent" role="status">Modification enregistrée. La famille la verra dans quelques minutes.</p>}
         <div className="cols">
           <section className="ingredients" aria-labelledby="h-ing"><h2 id="h-ing">Ingrédients</h2>
             {groupBySection(r.ingredients).map((g, k) => <div key={k}>{g.section && <h3>{g.section}</h3>}<ul>{g.items.map((i, j) => { const q = formatQuantity(i); return <li key={j}>{q && <b>{q} </b>}{i.name}{i.note && <span>, {i.note}</span>}</li>; })}</ul></div>)}
@@ -44,6 +49,7 @@ export function RecipeDetail({ r }: { r: StoredRecipe }) {
         {r.tags.length > 0 && <ul className="tags big" aria-label="Tags">{r.tags.map((t) => <li key={t}>{t}</li>)}</ul>}
         {values.length > 0 && <details className="nutri"><summary>Valeurs nutritionnelles, par portion</summary><dl>{values.map(([k, v, u]) => <div key={k}><dt>{k}</dt><dd>{String(v).replace('.', ',')} {u}</dd></div>)}</dl><p className="muted">Provenance : {VALUE_SOURCE[n9!.source]}{n9!.precision && n9!.precision !== 'exact' ? ', valeurs approximatives' : ''}.</p></details>}
         {src && <p className="origin">{[src.name || (src.type && SOURCE_LABELS[src.type]), src.author, src.page && `page ${src.page}`].filter(Boolean).join(', ')}{src.url && /^https?:\/\//.test(src.url) && <> <a href={src.url} target="_blank" rel="noreferrer">Voir la page d’origine</a></>}</p>}
+        {!author && <a className="link edit-go" href={edit}>Modifier (auteurs du livre)</a>}
       </div>
     </main>
   );

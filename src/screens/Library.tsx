@@ -1,4 +1,4 @@
-import { recipes, useFavorites } from '../data/store';
+import { useBook, useFavorites } from '../data/store';
 import { CATEGORIES, CATEGORY_LABELS } from '../domain/recipe';
 import { allTags, filterRecipes, NO_FILTERS, type Filters } from '../domain/search';
 import { fold } from '../domain/text';
@@ -6,6 +6,7 @@ import { Icon } from '../ui/Icon';
 import { RecipeCard } from '../ui/kit';
 
 export function Library({ favorites, filters: f, setFilters }: { favorites?: boolean; filters: Filters; setFilters: (f: Filters) => void }) {
+  const { recipes } = useBook();
   const saved = useFavorites();
   const all = favorites ? recipes.filter((r) => saved.has(r.id)) : recipes;
   const list = filterRecipes(all, f);

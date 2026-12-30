@@ -12,7 +12,7 @@ Un site statique, hébergé sur GitHub Pages, dont le lien est partagé à la fa
 
 1. **Le plus simple possible.** Entre deux solutions, on prend celle qui a le moins de pièces. Dans le doute, on ne l'ajoute pas.
 2. **Site statique sur GitHub Pages, rien d'autre.** Pas de Supabase, pas de Vercel, pas de serveur, pas de base de données, pas de comptes ni de connexion. Aucun nouveau service externe sans qu'on en parle d'abord.
-3. **Les recettes vivent dans le dépôt.** Un fichier JSON par recette, conforme à `schemas/recipe.schema.json`. Ajouter ou corriger une recette, c'est modifier un fichier et faire une PR. Le site n'a pas d'écran de modification.
+3. **Les recettes vivent dans le dépôt.** Un fichier JSON par recette, conforme à `schemas/recipe.schema.json`. Ajouter une recette, c'est ajouter un fichier et faire une PR. Pour ajuster une recette existante, il y a aussi le bouton « Modifier » du site (D-23).
 4. **Tout ce qui est dans le dépôt est public**, historique Git compris (le dépôt devient public pour GitHub Pages, D-15). Donc rien de personnel, aucun secret, aucune sauvegarde HYBRID. Détail dans « Rien de personnel dans le dépôt », plus bas.
 5. **Inconnu ≠ zéro.** Une information absente reste `null` ; elle n'est jamais inventée.
 6. **HYBRID 2027 est en lecture seule.** Aucun fichier de ce projet n'est modifié sans autorisation explicite. Aucune dépendance de code entre les deux.

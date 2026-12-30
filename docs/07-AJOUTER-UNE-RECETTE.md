@@ -34,8 +34,20 @@ Claude sépare le lot, attribue les identifiants, repère les doublons, scinde c
 
 ## Modifier ou supprimer
 
-- **Modifier** : ouvrez le fichier, cliquez sur le crayon, augmentez `revision` de 1 (ajoutez `"revision": 2` si elle est absente), puis proposez le changement sur une nouvelle branche. Ne changez jamais l'`id`.
+- **Modifier dans le site** : bouton « Modifier » de la fiche. Portions, temps, ingrédients, étapes, durées et notes. Le changement paraît tout de suite sur l'appareil, et pour la famille après quelques minutes. Il faut une clé GitHub, une seule fois par appareil ([plus bas](#la-clé-github)).
+- **Modifier autre chose** (titre, catégorie, tags) : ouvrez le fichier, cliquez sur le crayon, augmentez `revision` de 1 (ajoutez `"revision": 2` si elle est absente), puis proposez le changement sur une nouvelle branche. Ne changez jamais l'`id`.
 - **Supprimer** : supprimez le JSON et la photo dans une pull request. L'historique permet de les retrouver.
+
+## La clé GitHub
+
+Philippe crée les clés, une par personne : GitHub ne permet pas à une collaboratrice de créer une clé limitée au dépôt de quelqu'un d'autre.
+
+1. Philippe ouvre le [formulaire déjà rempli](https://github.com/settings/personal-access-tokens/new?name=Livre+de+recettes&target_name=alphil2&expires_in=365&contents=write).
+2. **Repository access › Only select repositories › shared-recipe-book**. La seule permission à cocher est **Contents : Read and write**.
+3. **Generate token**, puis copier la clé. GitHub ne la montre qu'une fois.
+4. Sur le téléphone, ouvrir une fiche, toucher « Modifier » et coller la clé. La coller là où on utilise le site : l'app de l'écran d'accueil et Safari ne partagent pas la clé. Dans Safari, l'iPhone peut l'effacer après une semaine sans visite.
+
+La clé donne le droit de changer tout le dépôt : ne pas l'envoyer par courriel ni par texto, et ne jamais la mettre dans un fichier. Téléphone perdu ou doute : la supprimer sur GitHub, dans **Settings › Developer settings › Fine-grained tokens**. Elle expire après un an.
 
 ## Cosmétiques
 

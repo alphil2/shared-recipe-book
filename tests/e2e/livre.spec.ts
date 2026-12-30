@@ -161,12 +161,70 @@ test('cuisiner : tous les ingrédients, par recette ou sur un seul chrono', asyn
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fais ton repas');
 });
 
+/** Faux GitHub : aucun test n'écrit dans le vrai dépôt. */
+const fakeGitHub = async (page: Page, id: string, put: (body: { message: string; branch: string; sha: string; file: any }) => number) => {
+  const b64 = (o: unknown) => Buffer.from(JSON.stringify(o)).toString('base64');
+  const recipe = { id, title: 'Carottes rôties au miel', category: 'side', tags: [], servings: 4, prepMinutes: 10, cookMinutes: 30, ingredients: [{ name: 'Carottes', quantity: 700, unit: 'g', note: 'en bâtonnets' }, { name: 'Miel', quantity: 1, unit: 'c. à soupe' }], steps: [{ text: 'Rôtir.', minutes: 30 }] };
+  await page.route('https://api.github.com/**', async (route) => {
+    const q = route.request(), cors = { 'access-control-allow-origin': '*', 'access-control-allow-headers': '*', 'access-control-allow-methods': '*' };
+    if (q.method() === 'OPTIONS') return route.fulfill({ status: 204, headers: cors });
+    if (q.headers().authorization !== 'Bearer cle-fictive') return route.fulfill({ status: 401, headers: cors, json: {} });
+    expect(q.url()).toContain(`/repos/alphil2/shared-recipe-book/contents/livre/recettes/${id}.json`);
+    if (q.method() === 'GET') return route.fulfill({ headers: cors, json: { sha: 'abc', content: b64({ format: 'sharedRecipeBook.recipe', schemaVersion: '1.1', recipe }) } });
+    const body = q.postDataJSON();
+    return route.fulfill({ status: put({ ...body, file: JSON.parse(Buffer.from(body.content, 'base64').toString('utf8')) }), headers: cors, json: {} });
+  });
+};
+
+test.describe('modifier', () => {
+  test.use({ serviceWorkers: 'block' });
+  test('la clé, puis la modification paraît tout de suite', async ({ page }) => {
+    const sent: any[] = [];
+    let answer = 409;
+    await fakeGitHub(page, 'demo-legumes', (b) => { sent.push(b); return answer; });
+    await page.goto('./#recette/demo-legumes');
+    await page.getByRole('link', { name: 'Modifier (auteurs du livre)' }).click();
+    await page.getByLabel('Clé GitHub').fill('mauvaise');
+    await page.getByRole('button', { name: 'Garder la clé' }).click();
+    await expect(page.getByRole('alert')).toContainText('La clé est refusée');
+    await page.getByRole('button', { name: 'Changer la clé' }).click();
+    await page.getByLabel('Clé GitHub').fill('cle-fictive');
+    await page.getByRole('button', { name: 'Garder la clé' }).click();
+    const first = page.getByRole('group', { name: 'Ingrédient 1' });
+    await expect(first.getByLabel('Nom')).toHaveValue('Carottes');
+    await noOverflow(page);
+    await first.getByLabel('Quantité').fill('beaucoup');
+    await page.getByRole('button', { name: 'Enregistrer' }).click();
+    await expect(page.getByRole('alert')).toContainText('quantité illisible');
+    expect(sent).toHaveLength(0);
+    await first.getByLabel('Quantité').fill('800');
+    await page.getByLabel('Durée (min)').fill('35');
+    await page.getByRole('button', { name: 'Ajouter un ingrédient' }).click();
+    await page.getByRole('group', { name: 'Ingrédient 3' }).getByLabel('Nom').fill('Thym séché à l’érable');
+    await page.getByRole('button', { name: 'Enregistrer' }).click();
+    await expect(page.getByRole('alert')).toContainText('a changé sur GitHub');
+    await expect(first.getByLabel('Quantité')).toHaveValue('800');
+    answer = 200;
+    await page.getByRole('button', { name: 'Enregistrer' }).click();
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText('Carottes rôties au miel');
+    await expect(page.locator('.ingredients')).toContainText('800 g Carottes');
+    await expect(page.locator('.ingredients')).toContainText('Thym séché à l’érable');
+    await expect(page.getByText('Modification enregistrée')).toBeVisible();
+    expect(sent).toHaveLength(2);
+    expect(sent[1]).toMatchObject({ branch: 'main', sha: 'abc', message: 'Modifier « Carottes rôties au miel » depuis le site', file: { schemaVersion: '1.1', recipe: { id: 'demo-legumes', revision: 2, servings: 4, steps: [{ minutes: 35 }] } } });
+    await page.reload();
+    await expect(page.locator('.ingredients')).toContainText('800 g Carottes');
+    // Le navigateur journalise les deux refus simulés plus haut ; toute autre erreur reste un échec.
+    errors.set(page, errors.get(page)!.filter((e) => !/status of (401|409)/.test(e)));
+  });
+});
+
 test('petit écran et liens inconnus', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 568 });
   for (const h of ['bibliotheque', 'recette/demo-lentilles', 'favoris', 'repas']) { await page.goto(`./#${h}`); await expect(page.locator('h1')).toBeVisible(); await noOverflow(page); }
   await page.goto('./#recette/nexiste-pas');
   await expect(page.getByRole('heading', { name: 'Recette introuvable' })).toBeVisible();
-  await page.goto('./#modifier/demo-poulet');
+  await page.goto('./#modifier/nexiste-pas');
   await expect(page.getByRole('heading', { name: 'Recette introuvable' })).toBeVisible();
 });
 

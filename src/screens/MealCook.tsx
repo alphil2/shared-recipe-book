@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { useKey } from '../data/github';
 import { formatClock, mealTimeline } from '../domain/meal';
 import type { StoredRecipe } from '../domain/recipe';
 import { formatQuantity } from '../domain/text';
@@ -22,6 +23,7 @@ function useAwake(on: boolean) {
 const NONE: ReadonlySet<string> = new Set();
 
 export function MealCook({ list, endAt, setEndAt, prepped = NONE, setPrepped }: { list: StoredRecipe[]; endAt: number | null; setEndAt: (t: number | null) => void; /** Ingrédients déjà prêts, « recette/rang ». */ prepped?: ReadonlySet<string>; setPrepped: (s: ReadonlySet<string>) => void }) {
+  const author = useKey() !== null;
   const t = mealTimeline(list);
   const timed = t.items.length > 0;
   const [view, setView] = useState<'chrono' | 'recettes'>(timed ? 'chrono' : 'recettes');
@@ -50,7 +52,7 @@ export function MealCook({ list, endAt, setEndAt, prepped = NONE, setPrepped }: 
           {list.map((r) => <div key={r.id}><h3>{r.title}</h3><ul>{r.ingredients.map((i, j) => {
             const q = formatQuantity(i), key = `${r.id}/${j}`, line = <>{q && <b>{q} </b>}{i.name}{i.note && <span>, {i.note}</span>}</>;
             return <li key={j}>{prep ? <label><input type="checkbox" checked={prepped.has(key)} onChange={() => check(key)} /><span>{line}</span></label> : line}</li>;
-          })}</ul></div>)}
+          })}</ul>{author && <a className="link" href={`#modifier/${encodeURIComponent(r.id)}`} aria-label={`Modifier : ${r.title}`}>Modifier</a>}</div>)}
           {prep && <p className="count" role="status">{ready === count ? 'Tout est prêt. Il ne reste qu’à cuisiner !' : `${ready} sur ${count} prêts`}</p>}
         </div>
       </section>

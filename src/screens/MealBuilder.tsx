@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { fullMeals, meals } from '../data/store';
+import { useBook } from '../data/store';
 import { chosenRecipes, NO_MEAL, toggleSide, type MealChoice } from '../domain/meal';
 import type { StoredRecipe } from '../domain/recipe';
 import { RecipeCard } from '../ui/kit';
@@ -9,6 +9,7 @@ function Choices({ label, list, on, pick }: { label: string; list: StoredRecipe[
 }
 
 export function MealBuilder({ choice: c, setChoice }: { choice: MealChoice; setChoice: (c: MealChoice) => void }) {
+  const { meals, fullMeals } = useBook();
   const opt = meals.find((m) => m.protein.id === c.protein);
   const chosen = chosenRecipes(meals, fullMeals, c);
   const [full, setFull] = useState(c.complete !== null);

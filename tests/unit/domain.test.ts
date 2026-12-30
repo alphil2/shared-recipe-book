@@ -3,6 +3,7 @@ import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import { describe, expect, it } from 'vitest';
 import { demoMeals, demoRecipes } from '../../src/data/demo';
+import { applyDraft, newIngredient, newStep, parseQuantity, toDraft, toFile } from '../../src/domain/edit';
 import { chosenRecipes, completeMeals, formatClock, mealOptions, NO_MEAL, mealTimeline, toggleSide } from '../../src/domain/meal';
 import type { StoredRecipe } from '../../src/domain/recipe';
 import { allTags, filterRecipes, NO_FILTERS } from '../../src/domain/search';
@@ -83,6 +84,31 @@ describe('quantités et temps', () => {
   it('durées', () => { expect(formatMinutes(45)).toBe('45 min'); expect(formatMinutes(90)).toBe('1 h 30'); expect(formatMinutes(60)).toBe('1 h'); });
 });
 
+describe('modifier', () => {
+  it.each([['', null, null], ['250', 250, null], ['1,5', 1.5, null], ['1/2', 0.5, null], ['1 ½', 1.5, null], ['¼', 0.25, null], ['2 à 3', 2, 3], ['2-3', 2, 3]] as const)('quantité « %s »', (s, quantity, quantityMax) => expect(parseQuantity(s)).toEqual({ quantity, quantityMax }));
+  it.each(['0', '-2', 'deux', '3 à 2', '2 à', '1/0', '1 à 2 à 3'])('quantité refusée « %s »', (s) => expect(parseQuantity(s)).toBeUndefined());
+  const base = () => json('examples/recipe.json');
+  it('change les champs, garde le reste et augmente la révision', () => {
+    const f = base(), d = toDraft(f.recipe);
+    d.servings = '6'; d.cook = ''; d.ingredients[0].quantity = '2 à 3'; d.ingredients.push({ ...newIngredient(d.ingredients), name: 'Lime' }, newIngredient(d.ingredients)); d.steps[0].minutes = '12'; d.steps.push(newStep(d.steps)); d.notes = ' ';
+    const { recipe, changed, errors } = applyDraft(f.recipe, d);
+    expect([errors, changed, recipe.revision]).toEqual([[], true, (f.recipe.revision ?? 1) + 1]);
+    expect([recipe.servings, recipe.cookMinutes, recipe.notes, recipe.steps[0].minutes, recipe.steps.length]).toEqual([6, null, null, 12, f.recipe.steps.length]);
+    expect(recipe.ingredients[0]).toMatchObject({ quantity: 2, quantityMax: 3 });
+    expect(recipe.ingredients.at(-1)).toMatchObject({ name: 'Lime', quantity: null });
+    expect([recipe.title, recipe.source, recipe.nutrition, recipe.interop]).toEqual([f.recipe.title, f.recipe.source, f.recipe.nutrition, f.recipe.interop]);
+    one(toFile({ ...f, schemaVersion: '1.0' }, recipe)); expect(one.errors).toBeNull();
+    expect(toFile({ ...f, schemaVersion: '1.0' }, recipe).schemaVersion).toBe('1.1');
+    expect(toFile({ ...f, schemaVersion: '1.2' }, recipe).schemaVersion).toBe('1.2');
+  });
+  it('refuse une saisie illisible', () => {
+    const f = base(), d = toDraft(f.recipe);
+    d.servings = '0'; d.prep = '1,5'; d.ingredients = [{ ...d.ingredients[0], name: '' }]; d.steps[0].minutes = '0';
+    expect(applyDraft(f.recipe, d).errors).toHaveLength(4);
+    expect(applyDraft(f.recipe, { ...toDraft(f.recipe), ingredients: [] }).errors).toEqual(['Garder au moins un ingrédient.']);
+  });
+});
+
 /* Chaque fichier du livre est contrôlé avant d'être publié. */
 const list = (d: string) => (existsSync(d) ? readdirSync(d) : []);
 const files = list('livre/recettes'), photos = list('livre/photos').filter((f) => f !== '.gitkeep');
@@ -94,6 +120,12 @@ describe('livre', () => {
     expect(`${x.recipe.id}.json`, 'l’id doit être le nom du fichier').toBe(f);
     if (x.recipe.steps.some((s: { minutes?: number }) => s.minutes != null)) expect(['1.1', '1.2'], 'une durée d’étape exige schemaVersion 1.1 ou plus').toContain(x.schemaVersion);
     if (x.recipe.category === 'cosmetic') expect(x.schemaVersion, 'la catégorie cosmetic exige schemaVersion 1.2').toBe('1.2');
+  });
+  it.each(files)('%s s’ouvre dans le formulaire et reste conforme', (f) => {
+    const x = json(`livre/recettes/${f}`), d = toDraft(x.recipe);
+    expect(applyDraft(x.recipe, d)).toMatchObject({ changed: false, errors: [] });
+    d.notes = 'Essai'; d.ingredients[0].quantity = '1 ½';
+    one(toFile(x, applyDraft(x.recipe, d).recipe)); expect(one.errors).toBeNull();
   });
   it('aucun titre en double', () => { const t = files.map((f) => fold(json(`livre/recettes/${f}`).recipe.title)); expect(t.filter((x, i) => t.indexOf(x) !== i)).toEqual([]); });
   it('repas.json ne nomme que des recettes du livre, chacune une fois', () => {

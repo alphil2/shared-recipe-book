@@ -18,7 +18,8 @@ React, TypeScript et Vite. Aucun serveur, aucune base de données, aucun compte.
 | Endroit | Rôle |
 |---|---|
 | `livre/` | une recette par fichier, une photo facultative du même nom ; `repas.json` pour « Fais ton repas » |
-| `src/data/store.ts` | réunit les fichiers du livre à la compilation ; garde les favoris sur l'appareil |
+| `src/data/store.ts` | réunit les fichiers du livre à la compilation ; garde les favoris sur l'appareil, et les recettes modifiées jusqu'à leur publication |
+| `src/data/github.ts` | lit et enregistre une recette par l'API de GitHub, avec la clé gardée sur l'appareil |
 | `src/domain/` | modèle, recherche, composition d'un repas, affichage des quantités ; sans interface |
 | `src/screens/`, `src/ui/` | bibliothèque, « Fais ton repas », favoris, fiche |
 | `src/data/demo.ts` | recettes fictives, pour les tests seulement |
@@ -47,7 +48,10 @@ Le site est compilé pour l'adresse `/shared-recipe-book/` (`base` dans `vite.co
 
 - Tout le dépôt est public, historique compris. Règles dans [CLAUDE.md](../CLAUDE.md).
 - Le texte des recettes est affiché comme du texte, jamais comme du HTML ; seuls les liens `http(s)` sont ouverts.
-- Le site n'envoie aucune donnée et n'appelle aucun autre service.
+- Pour la famille, le site n'envoie aucune donnée. Seul l'écran « Modifier » appelle l'API de GitHub (D-23).
+- La clé GitHub est dans le stockage local du navigateur, jamais dans le dépôt. Une clé par personne, limitée à ce dépôt et à la permission **Contents**. Téléphone perdu : la supprimer sur GitHub.
+- Tous les sites publiés sous `alphil2.github.io` partagent ce stockage : ne rien y publier dont on n'est pas sûr.
+- « Modifier » enregistre directement dans `main`. Si les contrôles échouent, l'ancienne version du site reste en ligne ; Git permet de revenir en arrière.
 
 ## 6. Limites
 

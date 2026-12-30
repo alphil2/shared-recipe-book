@@ -1,6 +1,6 @@
 # Spécifications fonctionnelles
 
-Le site sert à consulter. Les recettes se modifient dans le dépôt, par des PR (D-11 à D-13).
+Le site sert à consulter. Les recettes s'ajoutent dans le dépôt, par des PR (D-11 à D-13) ; Alexe et Philippe peuvent ajuster une recette existante avec le bouton « Modifier » (D-23).
 
 Les points marqués **(D-xx)** dépendent d'une décision du [registre](05-DECISIONS.md).
 
@@ -88,4 +88,4 @@ Chaque PR vérifie : format JSON 1.0, `id` égal au nom du fichier, titres en do
 
 ## 9. Hors périmètre
 
-Menus, épicerie, suivi nutritionnel, commentaires, notation, comptes, ajout ou modification dans le site, appel direct à une IA, synchronisation automatique avec HYBRID 2027.
+Menus, épicerie, suivi nutritionnel, commentaires, notation, comptes, ajout ou suppression dans le site, appel direct à une IA, synchronisation automatique avec HYBRID 2027.
