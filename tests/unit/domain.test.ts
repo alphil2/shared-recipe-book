@@ -2,7 +2,8 @@ import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import Ajv2020 from 'ajv/dist/2020.js';
 import addFormats from 'ajv-formats';
 import { describe, expect, it } from 'vitest';
-import { demoRecipes } from '../../src/data/demo';
+import { demoMeals, demoRecipes } from '../../src/data/demo';
+import { mealOptions, toggleSide } from '../../src/domain/meal';
 import type { StoredRecipe } from '../../src/domain/recipe';
 import { allTags, filterRecipes, NO_FILTERS } from '../../src/domain/search';
 import { fold, formatMinutes, formatQuantity } from '../../src/domain/text';
@@ -42,6 +43,18 @@ describe('recherche et filtres', () => {
   });
 });
 
+describe('fais ton repas', () => {
+  it('rattache protéine, sauces et accompagnements aux recettes', () => {
+    const [m, l] = mealOptions(demoMeals, demo);
+    expect([m.protein.id, m.sauces.map((r) => r.id), m.sides.map((r) => r.id)]).toEqual(['demo-poulet', ['demo-sauce'], ['demo-legumes', 'demo-salade']]);
+    expect(l.sauces).toEqual([]);
+  });
+  it('écarte un identifiant sans recette', () => {
+    expect(mealOptions({ proteines: [{ recette: 'absente', sauces: [], accompagnements: [] }, { recette: 'demo-poulet', sauces: ['absente'], accompagnements: [] }] }, demo).map((m) => [m.protein.id, m.sauces.length])).toEqual([['demo-poulet', 0]]);
+  });
+  it('deux accompagnements au plus', () => { expect(toggleSide(['a', 'b'], 'c')).toEqual(['b', 'c']); expect(toggleSide(['a', 'b'], 'a')).toEqual(['b']); expect(toggleSide([], 'a')).toEqual(['a']); });
+});
+
 describe('quantités et temps', () => {
   it.each([[{ quantity: 1.5, unit: 'tasse' }, '1 ½ tasse'], [{ quantity: 0.333, unit: 'tasse' }, '⅓ tasse'], [{ quantity: 2, quantityMax: 3, unit: 'gousse' }, '2 à 3 gousses'], [{ quantity: 3, unit: 'unité' }, '3'], [{ quantity: 1.5, unit: 'kg' }, '1,5 kg'], [{ quantity: 2, unit: 'c. à soupe' }, '2 c. à soupe'], [{ quantity: null }, '']])('%o → %s', (i, t) => expect(formatQuantity(i)).toBe(t));
   it('durées', () => { expect(formatMinutes(45)).toBe('45 min'); expect(formatMinutes(90)).toBe('1 h 30'); expect(formatMinutes(60)).toBe('1 h'); });
@@ -58,6 +71,20 @@ describe('livre', () => {
     expect(`${x.recipe.id}.json`, 'l’id doit être le nom du fichier').toBe(f);
   });
   it('aucun titre en double', () => { const t = files.map((f) => fold(json(`livre/recettes/${f}`).recipe.title)); expect(t.filter((x, i) => t.indexOf(x) !== i)).toEqual([]); });
+  it('repas.json ne nomme que des recettes du livre, chacune une fois', () => {
+    if (!existsSync('livre/repas.json')) return;
+    const { proteines, ...rest } = json('livre/repas.json');
+    expect(rest, 'seul champ : proteines').toEqual({});
+    const ids = files.map((f) => f.replace(/\.json$/, ''));
+    for (const p of proteines) {
+      expect(Object.keys(p).sort()).toEqual(['accompagnements', 'recette', 'sauces']);
+      const all = [p.recette, ...p.sauces, ...p.accompagnements];
+      for (const id of all) expect(ids, `recette inconnue : ${id}`).toContain(id);
+      expect(new Set(all).size, `doublon sous ${p.recette}`).toBe(all.length);
+    }
+    const prot = proteines.map((p: { recette: string }) => p.recette);
+    expect(new Set(prot).size, 'protéine en double').toBe(prot.length);
+  });
   it.each(photos)('photo %s', (f) => {
     expect(files, 'la photo porte le nom d’une recette, en .jpg').toContain(f.replace(/\.jpg$/, '.json'));
     const b = readFileSync(`livre/photos/${f}`);

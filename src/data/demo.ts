@@ -1,4 +1,5 @@
 /** Recettes FICTIVES, pour les tests seulement (mode « exemple »). */
+import type { MealFile } from '../domain/meal';
 import type { Category, Ingredient, StoredRecipe } from '../domain/recipe';
 
 const i = (name: string, quantity: number | null = null, unit: string | null = null, note: string | null = null, section: string | null = null): Ingredient => ({ name, quantity, unit, note, section });
@@ -29,6 +30,13 @@ const SEEDS: Seed[] = [
   { id: 'demo-salade', title: 'Salade de pommes de terre tiède à la moutarde', category: 'side', tags: ['Recette de maman'], servings: 6, prepMinutes: 15, cookMinutes: 20,
     ingredients: [i('Petites pommes de terre', 1, 'kg'), i('Moutarde à l’ancienne', 2, 'c. à soupe'), i('Vinaigre de cidre', 2, 'c. à soupe'), i('Huile d’olive', 0.25, 'tasse'), i('Échalotes', 2, 'unité', 'hachées')], steps: s('Cuire les pommes de terre dans l’eau salée une vingtaine de minutes.', 'Fouetter la moutarde, le vinaigre et l’huile.', 'Trancher les pommes de terre tièdes et mélanger avec la vinaigrette et les échalotes.') },
   { id: 'demo-tisane', title: 'Tisane glacée de tante Rose', category: 'drink', tags: [], ingredients: [i('Tisane aux petits fruits'), i('Miel', 1, 'c. à soupe')], steps: [], source: { type: 'handwritten', name: 'Carte de tante Rose (fictive)' } },
+  { id: 'demo-sauce', title: 'Sauce au yogourt et à l’aneth', category: 'side', servings: 4, prepMinutes: 5, cookMinutes: 0,
+    ingredients: [i('Yogourt grec nature', 0.5, 'tasse'), i('Aneth frais', 2, 'c. à soupe', 'haché'), i('Jus de citron', 1, 'c. à soupe')], steps: s('Mélanger tous les ingrédients.', 'Réfrigérer jusqu’au service.') },
 ];
+
+export const demoMeals: MealFile = { proteines: [
+  { recette: 'demo-poulet', sauces: ['demo-sauce'], accompagnements: ['demo-legumes', 'demo-salade'] },
+  { recette: 'demo-lentilles', sauces: [], accompagnements: ['demo-salade'] },
+] };
 
 export const demoRecipes = (): StoredRecipe[] => SEEDS.map((r) => ({ revision: 1, tags: [], createdAt: '2026-12-26T12:00:00.000Z', updatedAt: '2026-12-26T12:00:00.000Z', ...structuredClone(r) }));

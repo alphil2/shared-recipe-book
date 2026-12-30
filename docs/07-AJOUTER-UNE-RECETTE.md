@@ -37,6 +37,10 @@ Claude sépare le lot, attribue les identifiants, repère les doublons, réduit 
 - **Modifier** : ouvrez le fichier, cliquez sur le crayon, augmentez `revision` de 1 (ajoutez `"revision": 2` si elle est absente), puis proposez le changement sur une nouvelle branche. Ne changez jamais l'`id`.
 - **Supprimer** : supprimez le JSON et la photo dans une pull request. L'historique permet de les retrouver.
 
+## Fais ton repas
+
+Pour qu'une recette soit proposée dans « Fais ton repas », ajoutez son `id` dans `livre/repas.json` : comme nouvelle protéine, ou dans les `sauces` ou les `accompagnements` des protéines avec lesquelles elle va bien. Une sauce se classe dans Accompagnements, avec le tag « Sauce ».
+
 ## Photos
 
 - Une photo du plat, en JPEG, avec le même nom que la recette.

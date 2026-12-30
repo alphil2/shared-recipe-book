@@ -47,8 +47,9 @@ Décidée par Philippe après le lot 0 : le projet doit être le moins complexe 
 | D-15 | Le dépôt deviendra **public** au moment d'activer GitHub Pages : le compte `alphil2` est gratuit, et Pages ne publie pas depuis un dépôt privé sans forfait payant. On ne paie pas pour ça | D-03 |
 | D-16 | L'interface du lot 1 est reprise en consultation seule. Navigation : Bibliothèque et Favoris. Les écrans Ajouter, Modifier, Importer et Réglages sont retirés | navigation de D-04 |
 | D-17 | Hors ligne : tout le livre, en lecture | D-08 |
+| D-18 | Troisième onglet, « Fais ton repas » : on choisit une protéine, puis une sauce et deux accompagnements au plus parmi ceux qui vont avec elle. Les associations sont dans `livre/repas.json`, hors du contrat de recette, qui reste en 1.0. Pas de catégorie « sauce » : une sauce est un accompagnement (`side`) avec le tag « Sauce » | navigation de D-16 |
 
-D-16 et D-17 sont adoptées avec la fusion de la PR qui les introduit.
+D-16 à D-18 sont adoptées avec la fusion de la PR qui les introduit.
 
 Conséquence de D-15 : le code, les recettes, les photos et l'historique Git sont visibles de tous, pas seulement de ceux qui ont le lien du site.
 

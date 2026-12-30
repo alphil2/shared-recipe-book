@@ -1,14 +1,20 @@
 /** Le livre vient des fichiers du dépôt, réunis à la compilation. Seuls les favoris sont gardés sur l'appareil. */
 import { useSyncExternalStore } from 'react';
+import { mealOptions, type MealFile } from '../domain/meal';
 import type { Recipe, StoredRecipe } from '../domain/recipe';
-import { demoRecipes } from './demo';
+import { demoMeals, demoRecipes } from './demo';
 
 const files = import.meta.glob<{ recipe: Recipe }>('/livre/recettes/*.json', { eager: true, import: 'default' });
 const photos = import.meta.glob<string>('/livre/photos/*.jpg', { eager: true, import: 'default', query: '?url' });
 const book = (): StoredRecipe[] => Object.values(files).map(({ recipe: r }) => ({ ...r, photo: photos[`/livre/photos/${r.id}.jpg`] ?? null }));
 
 /** Le mode « exemple » sert aux tests : recettes fictives, toujours les mêmes. */
-export const recipes: StoredRecipe[] = import.meta.env.MODE === 'exemple' ? demoRecipes() : book();
+const demo = import.meta.env.MODE === 'exemple';
+export const recipes: StoredRecipe[] = demo ? demoRecipes() : book();
+
+/** « Fais ton repas » : les associations de livre/repas.json, rattachées aux recettes. */
+const mealFile = import.meta.glob<MealFile>('/livre/repas.json', { eager: true, import: 'default' })['/livre/repas.json'];
+export const meals = mealOptions(demo ? demoMeals : mealFile ?? { proteines: [] }, recipes);
 
 const KEY = 'livre-recettes.favoris';
 function read(): ReadonlySet<string> {

@@ -1,0 +1,43 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "pommes-de-terre-rissolees",
+    "title": "Pommes de terre rissolées",
+    "description": null,
+    "category": "side",
+    "tags": [],
+    "servings": null,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Pommes de terre",
+        "quantity": null,
+        "unit": null,
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Faire bouillir les pommes de terre."
+      },
+      {
+        "section": null,
+        "text": "Les faire rissoler au four."
+      }
+    ],
+    "notes": null,
+    "variants": [],
+    "storage": null,
+    "source": null,
+    "nutrition": null,
+    "reviewNotes": [
+      "Test pilote de « Fais ton repas » : quantités, assaisonnement, température du four et temps de cuisson à préciser."
+    ]
+  }
+}

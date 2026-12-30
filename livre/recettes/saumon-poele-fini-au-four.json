@@ -1,0 +1,43 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "saumon-poele-fini-au-four",
+    "title": "Saumon poêlé, fini au four",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": null,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Filets de saumon",
+        "quantity": null,
+        "unit": null,
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Saisir les filets de saumon à la poêle."
+      },
+      {
+        "section": null,
+        "text": "Finir la cuisson au four."
+      }
+    ],
+    "notes": null,
+    "variants": [],
+    "storage": null,
+    "source": null,
+    "nutrition": null,
+    "reviewNotes": [
+      "Test pilote de « Fais ton repas » : quantités, assaisonnement, température du four et temps de cuisson à préciser."
+    ]
+  }
+}

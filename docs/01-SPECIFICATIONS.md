@@ -9,7 +9,7 @@ Les points marqués **(D-xx)** dépendent d'une décision du [registre](05-DECIS
 - Liste des recettes du livre : photo si elle existe, titre, catégorie, temps connus, favori.
 - Recherche dans le titre, les ingrédients et les tags, sans tenir compte des accents ni de la casse.
 - Filtres : une catégorie, plusieurs tags, favoris. Ils se combinent : une recette doit correspondre à la catégorie **et** à tous les tags choisis.
-- Navigation : Bibliothèque et Favoris (D-16).
+- Navigation : Bibliothèque, Fais ton repas et Favoris (D-16, D-18).
 
 ## 2. Catégories
 
@@ -48,6 +48,13 @@ Zéro, un ou plusieurs par recette. Ils sont libres, sans hiérarchie, et partag
 
 Une information inconnue est masquée ou affichée « non précisé », jamais « 0 ».
 
+## 4 bis. Fais ton repas (D-18)
+
+- On choisit d'abord une protéine. Le site propose ensuite seulement la sauce et les accompagnements qui vont avec elle.
+- Une sauce, deux accompagnements au plus ; rien n'est obligatoire. Changer de protéine efface les autres choix.
+- « Ton repas » réunit les recettes choisies ; chacune ouvre sa fiche.
+- Ce qui va ensemble est décidé par nous, dans `livre/repas.json` ([format](03-JSON-CONTRACT.md)). Le choix n'est pas gardé sur l'appareil.
+
 ## 5. Mode cuisine (à venir)
 
 - Cocher les ingrédients ; les coches restent sur l'appareil et s'effacent sur demande.
@@ -65,7 +72,7 @@ Une information inconnue est masquée ou affichée « non précisé », jamais �
 
 ## 7. Contrôle des fichiers
 
-Chaque PR vérifie : format JSON 1.0, `id` égal au nom du fichier, titres en double, photo rattachée à une recette, poids de la photo et absence de données EXIF.
+Chaque PR vérifie : format JSON 1.0, `id` égal au nom du fichier, titres en double, recettes nommées dans `repas.json`, photo rattachée à une recette, poids de la photo et absence de données EXIF.
 
 ## 8. Échanges avec HYBRID 2027 (à venir)
 
