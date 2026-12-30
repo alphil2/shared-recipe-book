@@ -53,6 +53,7 @@ Une information inconnue est masquée ou affichée « non précisé », jamais �
 
 - On choisit d'abord une protéine. Le site propose ensuite seulement la sauce et les accompagnements qui vont avec elle.
 - Une sauce, deux accompagnements au plus ; rien n'est obligatoire. Changer de protéine efface les autres choix.
+- **Repas complet** (D-22) : au lieu de composer, on choisit un seul plat qui contient déjà tout.
 - « Ton repas » réunit les recettes choisies ; chacune ouvre sa fiche.
 - Ce qui va ensemble est décidé par nous, dans `livre/repas.json` ([format](03-JSON-CONTRACT.md)). Le choix n'est pas gardé sur l'appareil.
 - **Cuisiner ce repas** (D-19) : les ingrédients de toutes les recettes choisies, puis la préparation, au choix :

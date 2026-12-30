@@ -1,0 +1,71 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "brocoli-carottes-vapeur",
+    "title": "Brocoli et carottes vapeur",
+    "description": null,
+    "category": "side",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Brocoli",
+        "quantity": 500,
+        "unit": "g",
+        "note": "en bouquets"
+      },
+      {
+        "section": null,
+        "name": "Carotte",
+        "quantity": 200,
+        "unit": "g",
+        "note": "en rondelles"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Porter un fond d'eau à ébullition sous une marguerite.",
+        "minutes": 5
+      },
+      {
+        "section": null,
+        "text": "Cuire les carottes à la vapeur 3 minutes, à couvert.",
+        "minutes": 3
+      },
+      {
+        "section": null,
+        "text": "Ajouter le brocoli et poursuivre 4 à 5 minutes.",
+        "minutes": 5
+      }
+    ],
+    "notes": "Pour le tofu, HYBRID 2027 prévoit 400 g de brocoli plutôt que 500 g.\nDurées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Poulet teriyaki », « Tofu sauce arachide »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 50.4,
+      "proteinG": 3.2,
+      "carbsG": 10.6,
+      "fatG": 0.5,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Poulet teriyaki », « Tofu sauce arachide » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "haricots-verts-vapeur",
+    "title": "Haricots verts vapeur",
+    "description": null,
+    "category": "side",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Haricots verts",
+        "quantity": 500,
+        "unit": "g",
+        "note": "équeutés"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Porter un fond d'eau à ébullition sous une marguerite.",
+        "minutes": 5
+      },
+      {
+        "section": null,
+        "text": "Cuire les haricots à la vapeur 5 à 6 minutes, à couvert.",
+        "minutes": 6
+      }
+    ],
+    "notes": "Durées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Porc érable Dijon »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 31,
+      "proteinG": 1.8,
+      "carbsG": 7,
+      "fatG": 0.2,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Porc érable Dijon » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

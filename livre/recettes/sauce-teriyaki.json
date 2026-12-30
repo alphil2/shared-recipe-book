@@ -1,0 +1,89 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "sauce-teriyaki",
+    "title": "Sauce teriyaki",
+    "description": null,
+    "category": "side",
+    "tags": [
+      "Sauce"
+    ],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Sauce soya",
+        "quantity": 60,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Miel",
+        "quantity": 40,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Fécule maïs",
+        "quantity": 8,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Gingembre",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      },
+      {
+        "section": null,
+        "name": "Eau",
+        "quantity": null,
+        "unit": null,
+        "note": "au besoin, pour allonger"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Hors du feu, délayer la fécule dans la sauce soya froide. Ajouter le miel et le gingembre.",
+        "minutes": 2
+      },
+      {
+        "section": null,
+        "text": "Porter à frémissement en fouettant, jusqu'à ce que la sauce épaississe. Allonger d'un peu d'eau au besoin.",
+        "minutes": 4
+      }
+    ],
+    "notes": "Durées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Poulet teriyaki »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 36.8,
+      "proteinG": 1,
+      "carbsG": 8.6,
+      "fatG": 0,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Poulet teriyaki » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

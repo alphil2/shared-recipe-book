@@ -3,11 +3,96 @@
     {
       "recette": "saumon-poele-fini-au-four",
       "sauces": [
+        "sauce-poires-vinaigre-cidre",
+        "sauce-erable-dijon"
+      ],
+      "accompagnements": [
+        "pommes-de-terre-rissolees",
+        "riz-nature",
+        "brocoli-vapeur",
+        "brocoli-carottes-vapeur",
+        "haricots-verts-vapeur",
+        "pommes-de-terre-roties"
+      ]
+    },
+    {
+      "recette": "saumon-au-four",
+      "sauces": [
+        "sauce-erable-dijon",
+        "sauce-teriyaki",
         "sauce-poires-vinaigre-cidre"
       ],
       "accompagnements": [
+        "riz-nature",
+        "brocoli-vapeur",
+        "brocoli-carottes-vapeur",
+        "haricots-verts-vapeur",
+        "pommes-de-terre-roties",
         "pommes-de-terre-rissolees"
       ]
+    },
+    {
+      "recette": "filet-de-porc-roti",
+      "sauces": [
+        "sauce-erable-dijon",
+        "sauce-poires-vinaigre-cidre",
+        "sauce-teriyaki"
+      ],
+      "accompagnements": [
+        "riz-nature",
+        "brocoli-vapeur",
+        "brocoli-carottes-vapeur",
+        "haricots-verts-vapeur",
+        "pommes-de-terre-roties",
+        "pommes-de-terre-rissolees"
+      ]
+    },
+    {
+      "recette": "poulet-saute",
+      "sauces": [
+        "sauce-teriyaki",
+        "sauce-arachide",
+        "sauce-erable-dijon"
+      ],
+      "accompagnements": [
+        "riz-nature",
+        "brocoli-vapeur",
+        "brocoli-carottes-vapeur",
+        "haricots-verts-vapeur",
+        "pommes-de-terre-roties",
+        "pommes-de-terre-rissolees"
+      ]
+    },
+    {
+      "recette": "tofu-dore-fecule",
+      "sauces": [
+        "sauce-arachide",
+        "sauce-teriyaki"
+      ],
+      "accompagnements": [
+        "riz-nature",
+        "brocoli-vapeur",
+        "brocoli-carottes-vapeur",
+        "haricots-verts-vapeur"
+      ]
     }
+  ],
+  "complets": [
+    "poulet-citron-feta-orzo",
+    "poulet-mediterraneen",
+    "soupe-poulet-nouilles",
+    "poulet-curry-coco",
+    "boulettes-dinde",
+    "pates-boeuf-feta",
+    "chili-mijoteuse",
+    "bol-taco",
+    "saute-porc-gingembre",
+    "bol-saumon-edamames",
+    "tacos-poisson",
+    "pates-thon-epinards",
+    "dahl-lentilles",
+    "curry-pois-chiches",
+    "soupe-lentilles-legumes",
+    "pates-lentilles-feta"
   ]
 }

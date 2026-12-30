@@ -1,0 +1,66 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "poulet-saute",
+    "title": "Poulet sauté au sésame",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Poulet",
+        "quantity": 750,
+        "unit": "g",
+        "note": "en bouchées"
+      },
+      {
+        "section": null,
+        "name": "Huile sésame",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Chauffer l'huile dans une grande poêle à feu moyen-vif.",
+        "minutes": 2
+      },
+      {
+        "section": null,
+        "text": "Cuire le poulet en deux fois, 5 à 6 minutes chaque fois, jusqu'à 74 °C (165 °F) au centre.",
+        "minutes": 13
+      }
+    ],
+    "notes": "Durées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Poulet teriyaki »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 203.9,
+      "proteinG": 33.8,
+      "carbsG": 0,
+      "fatG": 6.6,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Poulet teriyaki » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

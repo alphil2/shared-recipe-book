@@ -1,0 +1,73 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "pommes-de-terre-roties",
+    "title": "Pommes de terre rôties",
+    "description": null,
+    "category": "side",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Pommes de terrees",
+        "quantity": 1000,
+        "unit": "g",
+        "note": "en cubes"
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sel et poivre",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Préchauffer le four à 200 °C (400 °F). Enrober les pommes de terre d'huile, saler et poivrer.",
+        "minutes": 10
+      },
+      {
+        "section": null,
+        "text": "Rôtir 35 à 40 minutes sur une plaque, en retournant à mi-cuisson.",
+        "minutes": 40
+      }
+    ],
+    "notes": "Durées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Porc érable Dijon »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 177.9,
+      "proteinG": 4,
+      "carbsG": 34,
+      "fatG": 2.9,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Porc érable Dijon » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

@@ -89,6 +89,29 @@ test('fais ton repas : la protéine décide de la sauce et des accompagnements',
   await expect(cards(page)).toHaveCount(1);
 });
 
+test('fais ton repas : un repas complet se choisit seul', async ({ page }) => {
+  await page.getByRole('link', { name: 'Fais ton repas' }).click();
+  const kind = (name: string) => page.getByRole('group', { name: 'Sorte de repas' }).getByRole('button', { name }).click();
+  const full = page.getByRole('group', { name: 'Repas complet' }).getByRole('button');
+  await page.getByRole('group', { name: 'Protéine' }).getByRole('button', { name: 'Poulet rôti' }).click();
+  await kind('Repas complet');
+  await expect(cards(page)).toHaveCount(0);
+  await expect(full).toHaveText(['Mijoté de lentilles au paprika', 'Poulet rôti au citron et au thym']);
+  await full.first().click();
+  await expect(full).toHaveCount(1);
+  await expect(cards(page)).toHaveCount(1);
+  await noOverflow(page);
+  await page.getByRole('link', { name: 'Cuisiner ce repas' }).click();
+  await expect(page.locator('.ingredients')).toContainText('Lentilles vertes sèches');
+  await expect(page.locator('.steps ol')).toHaveCount(1);
+  await page.getByRole('link', { name: 'Changer le repas' }).click();
+  await expect(full).toHaveCount(1);
+  await page.getByRole('button', { name: 'Voir tous les repas complets' }).click();
+  await expect(full).toHaveCount(2);
+  await kind('À composer');
+  await expect(page.getByRole('group', { name: 'Protéine' })).toBeVisible();
+});
+
 const compose = async (page: Page) => {
   await page.goto('./#repas'); await page.reload(); // repartir d'un repas vide
   const pick = (group: string, name: string) => page.getByRole('group', { name: group }).getByRole('button', { name }).click();

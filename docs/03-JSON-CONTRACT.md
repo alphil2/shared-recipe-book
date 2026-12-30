@@ -56,11 +56,12 @@ Le chrono unique d'un repas vient des `minutes` des étapes : chaque recette est
       "sauces": ["sauce-poires-vinaigre-cidre"],
       "accompagnements": ["pommes-de-terre-rissolees"]
     }
-  ]
+  ],
+  "complets": ["chili-mijoteuse"]
 }
 ```
 
-Chaque valeur est l'`id` d'une recette du livre. Une protéine n'apparaît qu'une fois ; `sauces` et `accompagnements` peuvent être vides. Les contrôles refusent un `id` inconnu.
+Chaque valeur est l'`id` d'une recette du livre. Une protéine n'apparaît qu'une fois ; `sauces` et `accompagnements` peuvent être vides. `complets`, facultatif, nomme les plats qui contiennent déjà tout (D-22). Les contrôles refusent un `id` inconnu.
 
 ## 3. Doublons
 

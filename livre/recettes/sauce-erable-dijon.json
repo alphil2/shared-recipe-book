@@ -1,0 +1,68 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "sauce-erable-dijon",
+    "title": "Sauce érable Dijon",
+    "description": null,
+    "category": "side",
+    "tags": [
+      "Sauce"
+    ],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Sirop érable",
+        "quantity": 60,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Moutarde Dijon",
+        "quantity": 30,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Fouetter le sirop d'érable et la moutarde.",
+        "minutes": 1
+      },
+      {
+        "section": null,
+        "text": "Tiédir à feu doux 2 à 3 minutes, puis napper au service.",
+        "minutes": 3
+      }
+    ],
+    "notes": "Avec le saumon, HYBRID 2027 prévoit 40 g de sirop plutôt que 60 g. On peut aussi en badigeonner la viande ou le poisson avant la cuisson.\nDurées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Porc érable Dijon », « Saumon érable Dijon »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 35.2,
+      "proteinG": 0.2,
+      "carbsG": 8.4,
+      "fatG": 0.2,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Porc érable Dijon », « Saumon érable Dijon » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

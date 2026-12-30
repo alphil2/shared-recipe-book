@@ -1,0 +1,59 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "brocoli-vapeur",
+    "title": "Brocoli vapeur",
+    "description": null,
+    "category": "side",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Brocoli",
+        "quantity": 500,
+        "unit": "g",
+        "note": "en bouquets"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Porter un fond d'eau à ébullition sous une marguerite.",
+        "minutes": 5
+      },
+      {
+        "section": null,
+        "text": "Cuire le brocoli à la vapeur 4 à 5 minutes, à couvert.",
+        "minutes": 5
+      }
+    ],
+    "notes": "Durées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Saumon érable Dijon »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 34,
+      "proteinG": 2.8,
+      "carbsG": 6.6,
+      "fatG": 0.4,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Saumon érable Dijon » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}
