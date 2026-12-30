@@ -1,0 +1,126 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "pates-lentilles-feta",
+    "title": "Pâtes lentilles feta",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Pâtes sèches",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Lentilles cuites",
+        "quantity": 600,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Feta",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tomates",
+        "quantity": 400,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Épinards",
+        "quantity": 200,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 27,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Cuire pâtes; revenir tomates et lentilles, ajouter épinards, pâtes et feta."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 535,
+      "proteinG": 25.3,
+      "carbsG": 80.2,
+      "fatG": 13.6,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU20",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Pâtes sèches",
+            "unit": "g",
+            "ref": "pates"
+          },
+          {
+            "name": "Lentilles cuites",
+            "unit": "g",
+            "ref": "lentilles"
+          },
+          {
+            "name": "Feta",
+            "unit": "g",
+            "ref": "feta"
+          },
+          {
+            "name": "Tomates",
+            "unit": "g",
+            "ref": "tomate"
+          },
+          {
+            "name": "Épinards",
+            "unit": "g",
+            "ref": "epinard"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          }
+        ]
+      }
+    }
+  }
+}

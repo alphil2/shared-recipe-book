@@ -1,0 +1,156 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "dahl-lentilles",
+    "title": "Dahl lentilles",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Lentilles sèches",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Riz sec",
+        "quantity": 250,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Lait coco entier",
+        "quantity": 400,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tomates en dés",
+        "quantity": 400,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Épinards",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Oignon",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 200,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Eau",
+        "quantity": null,
+        "unit": null,
+        "note": "quantité non précisée"
+      },
+      {
+        "section": null,
+        "name": "Épices",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mijoter lentilles avec coco, tomates, eau et épices; ajouter épinards, servir sur riz avec yogourt."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 642.2,
+      "proteinG": 28.4,
+      "carbsG": 92.8,
+      "fatG": 17.8,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Eau : nommé dans les étapes, sans quantité dans HYBRID 2027.",
+      "Épices : nommé dans les étapes, sans quantité dans HYBRID 2027."
+    ],
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU16",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Lentilles sèches",
+            "unit": "g",
+            "ref": "lentillessec"
+          },
+          {
+            "name": "Riz sec",
+            "unit": "g",
+            "ref": "riz"
+          },
+          {
+            "name": "Lait coco entier",
+            "unit": "ml",
+            "ref": "coco"
+          },
+          {
+            "name": "Tomates en dés",
+            "unit": "ml",
+            "ref": "tomateboite"
+          },
+          {
+            "name": "Épinards",
+            "unit": "g",
+            "ref": "epinard"
+          },
+          {
+            "name": "Oignon",
+            "unit": "g",
+            "ref": "oignon"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          }
+        ]
+      }
+    }
+  }
+}

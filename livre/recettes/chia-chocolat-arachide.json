@@ -1,0 +1,126 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "chia-chocolat-arachide",
+    "title": "Chia chocolat-arachide",
+    "description": null,
+    "category": "breakfast",
+    "tags": [],
+    "servings": 1,
+    "yield": null,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Graines chia",
+        "quantity": 24,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Lait 2 %",
+        "quantity": 125,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 115,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Whey chocolat",
+        "quantity": 20,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Beurre arachide",
+        "quantity": 15,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Banane",
+        "quantity": 59,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mélanger et réfrigérer toute la nuit."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 479.6,
+      "proteinG": 36.1,
+      "carbsG": 42.1,
+      "fatG": 20.1,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "DEJ05",
+        "version": 1,
+        "category": "Déjeuner",
+        "freezer": false,
+        "leftovers": false,
+        "ingredientRefs": [
+          {
+            "name": "Graines chia",
+            "unit": "g",
+            "ref": "chia"
+          },
+          {
+            "name": "Lait 2 %",
+            "unit": "ml",
+            "ref": "lait"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          },
+          {
+            "name": "Whey chocolat",
+            "unit": "g",
+            "ref": "whey"
+          },
+          {
+            "name": "Beurre arachide",
+            "unit": "g",
+            "ref": "arachide"
+          },
+          {
+            "name": "Banane",
+            "unit": "g",
+            "ref": "banane"
+          }
+        ]
+      }
+    }
+  }
+}

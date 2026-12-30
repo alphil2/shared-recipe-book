@@ -1,0 +1,126 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "saumon-erable-dijon",
+    "title": "Saumon érable Dijon",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 15,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Saumon cru",
+        "quantity": 750,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Riz sec",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Brocoli",
+        "quantity": 500,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sirop érable",
+        "quantity": 40,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Moutarde Dijon",
+        "quantity": 30,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Badigeonner saumon; cuire à 200 °C et servir avec riz et brocoli."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 650.1,
+      "proteinG": 37.9,
+      "carbsG": 68.3,
+      "fatG": 23.3,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU12",
+        "version": 1,
+        "category": "Souper",
+        "freezer": false,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Saumon cru",
+            "unit": "g",
+            "ref": "saumon"
+          },
+          {
+            "name": "Riz sec",
+            "unit": "g",
+            "ref": "riz"
+          },
+          {
+            "name": "Brocoli",
+            "unit": "g",
+            "ref": "brocoli"
+          },
+          {
+            "name": "Sirop érable",
+            "unit": "g",
+            "ref": "erable"
+          },
+          {
+            "name": "Moutarde Dijon",
+            "unit": "g",
+            "ref": "dijon"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          }
+        ]
+      }
+    }
+  }
+}

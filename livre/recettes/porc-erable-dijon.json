@@ -1,0 +1,126 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "porc-erable-dijon",
+    "title": "Porc érable Dijon",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 15,
+    "cookMinutes": 40,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Filet de porc cru",
+        "quantity": 800,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pommes de terre crues",
+        "quantity": 1000,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Haricots verts",
+        "quantity": 500,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sirop érable",
+        "quantity": 60,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Moutarde Dijon",
+        "quantity": 30,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 27,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Badigeonner porc; rôtir avec pommes de terre, ajouter haricots en fin de cuisson."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 459.9,
+      "proteinG": 41.2,
+      "carbsG": 49.4,
+      "fatG": 11.6,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU10",
+        "version": 1,
+        "category": "Souper",
+        "freezer": false,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Filet de porc cru",
+            "unit": "g",
+            "ref": "porc"
+          },
+          {
+            "name": "Pommes de terre crues",
+            "unit": "g",
+            "ref": "patate"
+          },
+          {
+            "name": "Haricots verts",
+            "unit": "g",
+            "ref": "haricotsverts"
+          },
+          {
+            "name": "Sirop érable",
+            "unit": "g",
+            "ref": "erable"
+          },
+          {
+            "name": "Moutarde Dijon",
+            "unit": "g",
+            "ref": "dijon"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          }
+        ]
+      }
+    }
+  }
+}

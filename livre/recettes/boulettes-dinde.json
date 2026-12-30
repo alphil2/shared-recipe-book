@@ -1,0 +1,150 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "boulettes-dinde",
+    "title": "Boulettes dinde",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 25,
+    "cookMinutes": 25,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Dinde hachée maigre",
+        "quantity": 750,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pâtes sèches",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Œuf entier",
+        "quantity": 50,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Chapelure",
+        "quantity": 60,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sauce tomate",
+        "quantity": 700,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Parmesan",
+        "quantity": 50,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Courgette",
+        "quantity": 400,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Former boulettes avec œuf et chapelure; dorer, mijoter dans sauce avec courgettes, servir sur pâtes."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 661.3,
+      "proteinG": 49.6,
+      "carbsG": 71.8,
+      "fatG": 19.5,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU06",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Dinde hachée maigre",
+            "unit": "g",
+            "ref": "dinde"
+          },
+          {
+            "name": "Pâtes sèches",
+            "unit": "g",
+            "ref": "pates"
+          },
+          {
+            "name": "Œuf entier",
+            "unit": "g",
+            "ref": "oeuf"
+          },
+          {
+            "name": "Chapelure",
+            "unit": "g",
+            "ref": "chapelure"
+          },
+          {
+            "name": "Sauce tomate",
+            "unit": "ml",
+            "ref": "saucetomate"
+          },
+          {
+            "name": "Parmesan",
+            "unit": "g",
+            "ref": "parmesan"
+          },
+          {
+            "name": "Courgette",
+            "unit": "g",
+            "ref": "courgette"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          }
+        ]
+      }
+    }
+  }
+}

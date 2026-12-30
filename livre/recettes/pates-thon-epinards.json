@@ -1,0 +1,138 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "pates-thon-epinards",
+    "title": "Pâtes thon épinards",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Thon pâle égoutté",
+        "quantity": 450,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pâtes sèches",
+        "quantity": 400,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 250,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Épinards",
+        "quantity": 200,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Petits pois",
+        "quantity": 250,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Parmesan",
+        "quantity": 50,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Cuire pâtes; revenir légumes, ajouter thon et pâtes, yogourt hors feu."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 535.9,
+      "proteinG": 45.2,
+      "carbsG": 68.2,
+      "fatG": 9.1,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU15",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Thon pâle égoutté",
+            "unit": "g",
+            "ref": "thon"
+          },
+          {
+            "name": "Pâtes sèches",
+            "unit": "g",
+            "ref": "pates"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          },
+          {
+            "name": "Épinards",
+            "unit": "g",
+            "ref": "epinard"
+          },
+          {
+            "name": "Petits pois",
+            "unit": "g",
+            "ref": "petitpois"
+          },
+          {
+            "name": "Parmesan",
+            "unit": "g",
+            "ref": "parmesan"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          }
+        ]
+      }
+    }
+  }
+}

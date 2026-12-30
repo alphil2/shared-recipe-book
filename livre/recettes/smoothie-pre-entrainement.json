@@ -1,0 +1,126 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "smoothie-pre-entrainement",
+    "title": "Smoothie pré-entraînement",
+    "description": null,
+    "category": "drink",
+    "tags": [],
+    "servings": 1,
+    "yield": null,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Espresso",
+        "quantity": 1,
+        "unit": "unité",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Lait 2 %",
+        "quantity": 125,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Protéines végétales vanille",
+        "quantity": 20.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 115,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Beurre arachide",
+        "quantity": 15,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Banane",
+        "quantity": 118,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mixer et réfrigérer si préparé la veille."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 428,
+      "proteinG": 35.9,
+      "carbsG": 43.1,
+      "fatG": 14.1,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "MAT02",
+        "version": 1,
+        "category": "Boisson",
+        "freezer": false,
+        "leftovers": false,
+        "ingredientRefs": [
+          {
+            "name": "Espresso",
+            "unit": "unité",
+            "ref": "espresso"
+          },
+          {
+            "name": "Lait 2 %",
+            "unit": "ml",
+            "ref": "lait"
+          },
+          {
+            "name": "Protéines végétales vanille",
+            "unit": "g",
+            "ref": "vanille"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          },
+          {
+            "name": "Beurre arachide",
+            "unit": "g",
+            "ref": "arachide"
+          },
+          {
+            "name": "Banane",
+            "unit": "g",
+            "ref": "banane"
+          }
+        ]
+      }
+    }
+  }
+}

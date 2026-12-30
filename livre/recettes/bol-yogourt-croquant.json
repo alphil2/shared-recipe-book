@@ -1,0 +1,114 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "bol-yogourt-croquant",
+    "title": "Bol yogourt croquant",
+    "description": null,
+    "category": "breakfast",
+    "tags": [],
+    "servings": 1,
+    "yield": null,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 172.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Granola",
+        "quantity": 30,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Petits fruits",
+        "quantity": 70,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Protéines végétales vanille",
+        "quantity": 20.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Graines chia",
+        "quantity": 4,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mélanger et garnir."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 394.4,
+      "proteinG": 35.7,
+      "carbsG": 37.1,
+      "fatG": 12.1,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "DEJ08",
+        "version": 1,
+        "category": "Déjeuner",
+        "freezer": false,
+        "leftovers": false,
+        "ingredientRefs": [
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          },
+          {
+            "name": "Granola",
+            "unit": "g",
+            "ref": "granola"
+          },
+          {
+            "name": "Petits fruits",
+            "unit": "g",
+            "ref": "fruits"
+          },
+          {
+            "name": "Protéines végétales vanille",
+            "unit": "g",
+            "ref": "vanille"
+          },
+          {
+            "name": "Graines chia",
+            "unit": "g",
+            "ref": "chia"
+          }
+        ]
+      }
+    }
+  }
+}

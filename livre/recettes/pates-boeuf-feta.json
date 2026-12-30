@@ -1,0 +1,126 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "pates-boeuf-feta",
+    "title": "Pâtes bœuf feta",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 15,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Bœuf haché maigre",
+        "quantity": 650,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pâtes sèches",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Feta",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tomates",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Épinards",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Cuire pâtes; dorer bœuf, ajouter légumes puis pâtes et feta."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 596.7,
+      "proteinG": 40.1,
+      "carbsG": 55.4,
+      "fatG": 23.3,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU07",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Bœuf haché maigre",
+            "unit": "g",
+            "ref": "boeuf"
+          },
+          {
+            "name": "Pâtes sèches",
+            "unit": "g",
+            "ref": "pates"
+          },
+          {
+            "name": "Feta",
+            "unit": "g",
+            "ref": "feta"
+          },
+          {
+            "name": "Tomates",
+            "unit": "g",
+            "ref": "tomate"
+          },
+          {
+            "name": "Épinards",
+            "unit": "g",
+            "ref": "epinard"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          }
+        ]
+      }
+    }
+  }
+}
