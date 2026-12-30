@@ -8,36 +8,58 @@
     "description": null,
     "category": "meal",
     "tags": [],
-    "servings": null,
+    "servings": 4,
     "yield": null,
-    "prepMinutes": null,
-    "cookMinutes": null,
+    "prepMinutes": 5,
+    "cookMinutes": 10,
     "ingredients": [
       {
         "section": null,
         "name": "Filets de saumon",
+        "quantity": 4,
+        "unit": "unité",
+        "note": "avec la peau, environ 170 g (6 oz) chacun"
+      },
+      {
+        "section": null,
+        "name": "Huile d'avocat",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": "ou autre huile neutre"
+      },
+      {
+        "section": null,
+        "name": "Sel et poivre",
         "quantity": null,
         "unit": null,
-        "note": null
+        "note": "au goût"
       }
     ],
     "steps": [
       {
         "section": null,
-        "text": "Saisir les filets de saumon à la poêle."
+        "text": "Préchauffer le four à 220 °C (425 °F). Bien assécher les filets, puis les saler et les poivrer."
       },
       {
         "section": null,
-        "text": "Finir la cuisson au four."
+        "text": "Chauffer l'huile à feu moyen-vif dans une poêle allant au four. Déposer les filets côté peau et saisir 3 à 4 minutes sans les déplacer, jusqu'à ce que la peau soit croustillante."
+      },
+      {
+        "section": null,
+        "text": "Retourner les filets et enfourner 4 à 6 minutes, selon l'épaisseur, jusqu'à ce que la chair se défasse à la fourchette."
+      },
+      {
+        "section": null,
+        "text": "Réserver le saumon dans une assiette. La poêle peut servir tout de suite à la sauce ; attention à la poignée, très chaude."
       }
     ],
-    "notes": null,
+    "notes": "Même température de four que les pommes de terre rissolées : enfourner le saumon vers la fin de leur cuisson.",
     "variants": [],
     "storage": null,
     "source": null,
     "nutrition": null,
     "reviewNotes": [
-      "Test pilote de « Fais ton repas » : quantités, assaisonnement, température du four et temps de cuisson à préciser."
+      "Test pilote de « Fais ton repas » : quantités, températures et temps proposés par Claude, à valider en cuisinant."
     ]
   }
 }
