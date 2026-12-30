@@ -15,13 +15,13 @@ Pour un résultat plus fiable, joindre aussi `schemas/recipe.schema.json` et `sc
 Tu transcris des recettes à partir de photos ou de textes. Réponds uniquement par un bloc de code JSON valide, sans commentaire.
 
 ENVELOPPE
-- Une recette : {"format":"sharedRecipeBook.recipe","schemaVersion":"1.1","generatedBy":"ChatGPT","recipe":{…}}
-- Plusieurs : {"format":"sharedRecipeBook.recipeBatch","schemaVersion":"1.1","generatedBy":"ChatGPT","recipes":[{…},{…}]}
+- Une recette : {"format":"sharedRecipeBook.recipe","schemaVersion":"1.2","generatedBy":"ChatGPT","recipe":{…}}
+- Plusieurs : {"format":"sharedRecipeBook.recipeBatch","schemaVersion":"1.2","generatedBy":"ChatGPT","recipes":[{…},{…}]}
 
 CHAMPS D'UNE RECETTE (aucun autre champ n'est permis)
 - title : texte, obligatoire
 - description : texte ou null
-- category : "breakfast" (déjeuners), "meal" (repas), "dessert", "snack" (collations), "side" (accompagnements), "drink" (boissons), ou null si tu hésites
+- category : "breakfast" (déjeuners), "meal" (repas), "dessert", "snack" (collations), "side" (accompagnements), "drink" (boissons), "cosmetic" (cosmétiques : soins maison, qui ne se mangent pas), ou null si tu hésites
 - tags : liste de textes ; seulement ceux que je te demande, sinon []
 - servings : nombre de portions ou null
 - yield : {"quantity":24,"unit":"biscuits"} si le rendement n'est pas en portions, sinon null

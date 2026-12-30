@@ -23,6 +23,7 @@ Une seule par recette. L'identifiant ne change jamais, même si le libellé chan
 | `snack` | Collations |
 | `side` | Accompagnements |
 | `drink` | Boissons |
+| `cosmetic` | Cosmétiques (D-21) : soins maison, qui ne se mangent pas |
 
 ## 3. Tags
 

@@ -1,0 +1,78 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.2",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "huile-a-barbe",
+    "title": "Huile à barbe",
+    "description": null,
+    "category": "cosmetic",
+    "tags": [],
+    "servings": null,
+    "yield": {
+      "quantity": 60,
+      "unit": "ml"
+    },
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Huile de jojoba dorée",
+        "quantity": 24,
+        "unit": "ml",
+        "note": "40 %, soit environ 20,76 g"
+      },
+      {
+        "section": null,
+        "name": "Huile d'argan",
+        "quantity": 18,
+        "unit": "ml",
+        "note": "30 %, soit environ 16,38 g"
+      },
+      {
+        "section": null,
+        "name": "Squalane d'origine végétale",
+        "quantity": 12,
+        "unit": "ml",
+        "note": "20 %, soit environ 9,72 g"
+      },
+      {
+        "section": null,
+        "name": "Huile de graines de limnanthe (meadowfoam)",
+        "quantity": 6,
+        "unit": "ml",
+        "note": "10 %, soit environ 5,46 g"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Déposer une bouteille propre et sèche sur la balance et faire la tare."
+      },
+      {
+        "section": null,
+        "text": "Ajouter les huiles une à la fois, jusqu'au poids cumulé de chacune : 20,76 g après le jojoba, 37,14 g après l'argan, 46,86 g après le squalane et 52,32 g après le limnanthe."
+      },
+      {
+        "section": null,
+        "text": "Fermer la bouteille et agiter 30 secondes."
+      }
+    ],
+    "notes": "Usage externe seulement : ne se mange pas. Les poids sont approximatifs, calculés selon la densité habituelle de chaque huile ; total d'environ 52,32 g pour 60 ml. Premier lot sans parfum.",
+    "variants": [],
+    "storage": "À l'abri du soleil et de la chaleur.",
+    "source": {
+      "type": "personal",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": null,
+    "reviewNotes": [
+      "Traduit de l'anglais.",
+      "Poids cumulés calculés par addition : la colonne était coupée sur la capture."
+    ]
+  }
+}

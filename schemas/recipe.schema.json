@@ -1,14 +1,14 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://shared-recipe-book.local/schemas/recipe.schema.json",
-  "title": "Livre de recettes partagé — recette individuelle (sharedRecipeBook.recipe 1.1)",
+  "title": "Livre de recettes partagé — recette individuelle (sharedRecipeBook.recipe 1.2)",
   "description": "Échange d'une seule recette. null ou champ absent = inconnu, jamais 0. Voir docs/03-JSON-CONTRACT.md.",
   "type": "object",
   "required": ["format", "schemaVersion", "recipe"],
   "additionalProperties": false,
   "properties": {
     "format": { "const": "sharedRecipeBook.recipe" },
-    "schemaVersion": { "enum": ["1.0", "1.1"], "description": "1.1 ajoute la durée d'une étape (minutes)." },
+    "schemaVersion": { "enum": ["1.0", "1.1", "1.2"], "description": "1.1 ajoute la durée d'une étape (minutes). 1.2 ajoute la catégorie cosmetic." },
     "generatedBy": { "$ref": "#/$defs/nullableText", "description": "Outil ou personne à l'origine du fichier (ex. « ChatGPT »). Informatif." },
     "generatedAt": { "$ref": "#/$defs/nullableDateTime" },
     "recipe": { "$ref": "#/$defs/recipe" }
@@ -19,8 +19,8 @@
     "nullableDateTime": { "type": ["string", "null"], "format": "date-time" },
     "minutes": { "type": ["integer", "null"], "minimum": 0, "maximum": 20160 },
     "category": {
-      "description": "Identifiant technique stable. Libellés : breakfast = Déjeuners, meal = Repas, dessert = Desserts, snack = Collations, side = Accompagnements, drink = Boissons. null = à choisir dans l'aperçu ; une recette ne peut pas être enregistrée sans catégorie.",
-      "enum": ["breakfast", "meal", "dessert", "snack", "side", "drink", null]
+      "description": "Identifiant technique stable. Libellés : breakfast = Déjeuners, meal = Repas, dessert = Desserts, snack = Collations, side = Accompagnements, drink = Boissons, cosmetic = Cosmétiques (depuis 1.2 ; ne se mange pas). null = à choisir dans l'aperçu ; une recette ne peut pas être enregistrée sans catégorie.",
+      "enum": ["breakfast", "meal", "dessert", "snack", "side", "drink", "cosmetic", null]
     },
     "nutrient": { "type": ["number", "null"], "minimum": 0, "maximum": 2000 },
     "recipe": {

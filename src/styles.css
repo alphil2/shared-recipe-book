@@ -111,6 +111,7 @@ svg { flex: none; display: block; }
 .art-dessert { --bg: #F0D6C8; --a1: #C17C60; --a2: #97502F; --a4: #FBEFE2; }
 .art-snack { --bg: #EADDC7; --a1: #C99A66; --a2: #6B4630; --a4: #DDB685; }
 .art-side { --bg: #E9E5D3; --a1: #C17C60; --a2: #6F8566; --a4: #FAF6EF; }
+.art-cosmetic { --bg: #E8DFCF; --a1: #C99A66; --a2: #465747; --a4: #FAF6EF; }
 .art-drink { --bg: #D3DBCF; --a1: #FAF6EF; --a2: #7A4B34; --a4: #FAF6EF; }
 
 /* Navigation */

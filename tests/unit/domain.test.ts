@@ -19,7 +19,7 @@ const wrap = (recipe: StoredRecipe) => { const { photo: _photo, ...r } = recipe;
 const demo = demoRecipes();
 const titles = (f: Partial<typeof NO_FILTERS>) => filterRecipes(demo, { ...NO_FILTERS, ...f }).map((r) => r.id);
 
-describe('contrat JSON 1.1', () => {
+describe('contrat JSON 1.2', () => {
   it('les exemples officiels sont valides', () => { expect(one(json('examples/recipe.json'))).toBe(true); expect(batch(json('examples/recipe-batch.json'))).toBe(true); });
   it.each(demo.map((r) => [r.title, r] as const))('recette fictive conforme : %s', (_, r) => { one(wrap(r)); expect(one.errors).toBeNull(); });
   it.each([
@@ -86,7 +86,8 @@ describe('livre', () => {
     const x = json(`livre/recettes/${f}`);
     one(x); expect(one.errors).toBeNull();
     expect(`${x.recipe.id}.json`, 'l’id doit être le nom du fichier').toBe(f);
-    if (x.recipe.steps.some((s: { minutes?: number }) => s.minutes != null)) expect(x.schemaVersion, 'une durée d’étape exige schemaVersion 1.1').toBe('1.1');
+    if (x.recipe.steps.some((s: { minutes?: number }) => s.minutes != null)) expect(['1.1', '1.2'], 'une durée d’étape exige schemaVersion 1.1 ou plus').toContain(x.schemaVersion);
+    if (x.recipe.category === 'cosmetic') expect(x.schemaVersion, 'la catégorie cosmetic exige schemaVersion 1.2').toBe('1.2');
   });
   it('aucun titre en double', () => { const t = files.map((f) => fold(json(`livre/recettes/${f}`).recipe.title)); expect(t.filter((x, i) => t.indexOf(x) !== i)).toEqual([]); });
   it('repas.json ne nomme que des recettes du livre, chacune une fois', () => {

@@ -1,6 +1,6 @@
-# Contrat JSON 1.1
+# Contrat JSON 1.2
 
-Statut : 1.0 **validé** le 2026-12-26 (D-02) ; 1.1 ajouté le 2026-12-30 (D-19). Références officielles : [recipe.schema.json](../schemas/recipe.schema.json) et [recipe-batch.schema.json](../schemas/recipe-batch.schema.json). En cas d'écart, le schéma l'emporte.
+Statut : 1.0 **validé** le 2026-12-26 (D-02) ; 1.1 et 1.2 ajoutés le 2026-12-30 (D-19, D-21). Références officielles : [recipe.schema.json](../schemas/recipe.schema.json) et [recipe-batch.schema.json](../schemas/recipe-batch.schema.json). En cas d'écart, le schéma l'emporte.
 
 ## 1. Formats
 
@@ -30,11 +30,12 @@ Les 22 unités de HYBRID sont recommandées : g, kg, ml, l, oz, lb, unité, port
 
 ### Versions
 
-`schemaVersion` vaut `1.0` ou `1.1`. Un ajout crée une version 1.x, un changement incompatible la 2.0.
+`schemaVersion` vaut `1.0`, `1.1` ou `1.2`. Un ajout crée une version 1.x, un changement incompatible la 2.0.
 
 | Version | Ajout |
 |---|---|
-| 1.1 | `minutes` sur une étape : sa durée en minutes entières, attente comprise (cuisson, repos). `null` ou absent = inconnue. Un fichier qui s'en sert déclare `1.1` |
+| 1.1 | `minutes` sur une étape : sa durée en minutes entières, attente comprise (cuisson, repos). `null` ou absent = inconnue. Un fichier qui s'en sert déclare `1.1` ou plus |
+| 1.2 | catégorie `cosmetic` (Cosmétiques) : soins maison, qui ne se mangent pas. Un fichier qui s'en sert déclare `1.2` |
  L'application continue de lire toutes les versions déjà publiées et refuse clairement une version plus récente qu'elle.
 
 ### Dans le dépôt
@@ -106,7 +107,7 @@ Résultat : `hybrid2027.foodLibrary` 1.0, une entrée de type `recipe` par recet
 | `description`, `notes`, `yield`, `source` | `notes` | réunis en texte |
 | `interop.hybrid2027` | portion personnelle, congélation, restants, portions usuelles, quantité totale, liens d'ingrédients | restitués |
 
-**Blocages.** Sans portions ou sans catégorie, la recette n'est pas exportable. L'application demande l'information ; elle ne l'invente pas. Les autres recettes restent exportables.
+**Blocages.** Sans portions ou sans catégorie, la recette n'est pas exportable. Une recette `cosmetic` ne s'exporte jamais : HYBRID est une bibliothèque d'aliments. L'application demande l'information ; elle ne l'invente pas. Les autres recettes restent exportables.
 
 **Liens d'ingrédients.** Un ingrédient HYBRID peut pointer vers un autre aliment. Le lien est restitué si le nom et l'unité n'ont pas changé. Il exige que cet aliment existe dans le HYBRID d'arrivée ; une option permet de retirer les liens pour l'envoyer à quelqu'un d'autre.
 
