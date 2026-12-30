@@ -57,6 +57,7 @@ Une information inconnue est masquée ou affichée « non précisé », jamais �
 - **Cuisiner ce repas** (D-19) : les ingrédients de toutes les recettes choisies, puis la préparation, au choix :
   - *Par recette* : les étapes de chaque recette, l'une après l'autre ;
   - *Un seul chrono* : un compte à rebours de la durée totale. Chaque étape affiche la minute où la commencer (« 42 min ») pour que tout soit prêt à zéro. L'étape en cours est encadrée et l'écran reste allumé si l'appareil le permet.
+- **Chef prep** (D-20) : la liste des ingrédients devient une mise en place à cocher, pour tout couper et mesurer avant de partir le chrono. Un compteur dit ce qui reste. Les coches s'effacent si on change de repas ou si la page est rechargée.
 - Le chrono place seulement les recettes dont chaque étape a une durée ; les autres sont nommées à part. Il ne sonne pas et ne continue pas si la page est rechargée.
 
 ## 5. Mode cuisine (à venir)

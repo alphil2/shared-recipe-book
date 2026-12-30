@@ -104,6 +104,16 @@ test('cuisiner : tous les ingrédients, par recette ou sur un seul chrono', asyn
   await compose(page);
   const ing = page.locator('.ingredients');
   await expect(ing).toContainText('Poulet entier'); await expect(ing).toContainText('Aneth frais'); await expect(ing).toContainText('Cumin moulu'); await expect(ing).toContainText('Moutarde à l’ancienne');
+  await page.getByRole('button', { name: 'Chef prep' }).click();
+  await expect(ing.getByRole('checkbox')).toHaveCount(19);
+  await expect(ing.getByRole('status')).toHaveText('0 sur 19 prêts');
+  await ing.getByRole('checkbox', { name: /Aneth frais/ }).check();
+  await page.getByRole('button', { name: 'Ingrédients', exact: true }).click();
+  await expect(ing.getByRole('checkbox')).toHaveCount(0);
+  await page.getByRole('button', { name: 'Chef prep' }).click();
+  await expect(ing.getByRole('checkbox', { name: /Aneth frais/ })).toBeChecked();
+  await expect(ing.getByRole('status')).toHaveText('1 sur 19 prêts');
+  await noOverflow(page);
   const clock = page.getByRole('timer');
   await expect(clock).toHaveText('115:00');
   await expect(page.locator('.timeline li')).toHaveCount(10);
@@ -139,7 +149,7 @@ test('petit écran et liens inconnus', async ({ page }) => {
 
 test('contraste AA des textes et cibles tactiles d’au moins 44 px', async ({ page }) => {
   for (const h of ['bibliotheque', 'recette/demo-pouding-erable', 'favoris', 'repas', 'cuisine', 'recette/absente']) {
-    if (h === 'cuisine') await compose(page); else await page.goto(`./#${h}`);
+    if (h === 'cuisine') { await compose(page); await page.getByRole('button', { name: 'Chef prep' }).click(); await page.getByRole('checkbox').first().check(); } else await page.goto(`./#${h}`);
     await expect(page.locator('h1')).toBeVisible();
     if (h === 'repas') for (const g of ['Protéine', 'Sauce', 'Accompagnements']) await page.getByRole('group', { name: g }).getByRole('button').first().click();
     const bad = await page.evaluate(() => {

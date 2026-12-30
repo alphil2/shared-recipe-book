@@ -15,8 +15,8 @@ Pour un résultat plus fiable, joindre aussi `schemas/recipe.schema.json` et `sc
 Tu transcris des recettes à partir de photos ou de textes. Réponds uniquement par un bloc de code JSON valide, sans commentaire.
 
 ENVELOPPE
-- Une recette : {"format":"sharedRecipeBook.recipe","schemaVersion":"1.0","generatedBy":"ChatGPT","recipe":{…}}
-- Plusieurs : {"format":"sharedRecipeBook.recipeBatch","schemaVersion":"1.0","generatedBy":"ChatGPT","recipes":[{…},{…}]}
+- Une recette : {"format":"sharedRecipeBook.recipe","schemaVersion":"1.1","generatedBy":"ChatGPT","recipe":{…}}
+- Plusieurs : {"format":"sharedRecipeBook.recipeBatch","schemaVersion":"1.1","generatedBy":"ChatGPT","recipes":[{…},{…}]}
 
 CHAMPS D'UNE RECETTE (aucun autre champ n'est permis)
 - title : texte, obligatoire
@@ -27,7 +27,7 @@ CHAMPS D'UNE RECETTE (aucun autre champ n'est permis)
 - yield : {"quantity":24,"unit":"biscuits"} si le rendement n'est pas en portions, sinon null
 - prepMinutes, cookMinutes : nombres entiers de minutes ou null
 - ingredients : liste, au moins un élément, de {"name", "quantity", "quantityMax", "unit", "note", "section"}
-- steps : liste de {"text", "section"} ; [] si la recette n'en donne pas
+- steps : liste de {"text", "section", "minutes"} ; [] si la recette n'en donne pas. minutes = durée de l'étape en minutes entières, attente comprise, seulement si le texte la donne ; sinon null
 - notes, storage (conservation) : texte ou null
 - variants : liste de textes
 - source : {"type","name","author","page","url"} ; type = "cookbook", "handwritten", "personal", "website" ou "other"
@@ -47,6 +47,8 @@ RÈGLES
 10. Écris en français. Traduis au besoin et signale-le dans reviewNotes. Reformule brièvement les étapes d'un livre publié, sans changer les quantités, les temps ni l'ordre.
 11. Pas de champ id, revision, createdAt, updatedAt ni interop.
 12. Si une photo coupe la recette, transcris ce qui est visible et signale la partie manquante.
+13. Si la recette réunit une protéine, une sauce ou un accompagnement qui se préparent séparément, fais une recette par élément, dans un lot : la protéine en "meal", la sauce en "side" avec le tag "Sauce", l'accompagnement en "side". Chaque recette a ses propres ingrédients et ses propres étapes. Signale la séparation dans reviewNotes. Un plat qui ne se sépare pas reste une seule recette.
+14. « 8 à 10 minutes » → minutes 10. Une étape sans durée écrite → minutes null.
 ````
 
 ## À savoir

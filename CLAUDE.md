@@ -2,7 +2,7 @@
 
 Petit site web familial (mobile d'abord, en français) pour consulter notre livre de recettes. Projet personnel, non commercial. C'est le projet d'Alexe ; Philippe et elle sont les deux seuls à le modifier.
 
-**État : lot 0 validé le 2026-12-26 ; simplification décidée le même jour (D-11 à D-15) ; interface de consultation prête (lot 1) ; publication en cours (lot 2).**
+**État : lot 0 validé le 2026-12-26 ; simplification décidée le même jour (D-11 à D-15) ; interface de consultation prête (lot 1) ; publication en cours (lot 2) ; « Fais ton repas », chrono unique et Chef prep ajoutés le 2026-12-30 (D-18 à D-20).**
 
 ## L'idée en une phrase
 
@@ -38,6 +38,10 @@ Ce qui n'y va jamais :
 Avant de fusionner une PR, relire le diff avec cette liste en tête. Si quelque chose de personnel a été poussé par erreur, le dire tout de suite à l'autre : le supprimer dans un nouveau commit ne suffit pas, il faut nettoyer l'historique.
 
 Pour Claude : ne jamais ajouter ce genre d'information dans un fichier, même si elle figure dans la source (photo de recette, note, courriel). La retirer et le signaler.
+
+## Fais ton repas
+
+Pour Claude, à chaque recette ajoutée : vérifier si elle peut servir dans « Fais ton repas ». Si oui, la scinder en une recette par élément (protéine, sauce, accompagnement), donner une durée à chaque étape et l'inscrire dans `livre/repas.json`. Règles dans [docs/07-AJOUTER-UNE-RECETTE.md](docs/07-AJOUTER-UNE-RECETTE.md). Une durée absente de la source n'est proposée que si on le demande, et elle est notée dans `reviewNotes`.
 
 ## Git et PR
 
