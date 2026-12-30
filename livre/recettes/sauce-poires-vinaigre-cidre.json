@@ -1,0 +1,123 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "sauce-poires-vinaigre-cidre",
+    "title": "Sauce aux poires et au vinaigre de cidre",
+    "description": null,
+    "category": "side",
+    "tags": [
+      "Sauce"
+    ],
+    "servings": 4,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Poires mûres",
+        "quantity": 2,
+        "unit": "unité",
+        "note": "Bartlett ou Anjou, pelées, évidées et coupées en petits dés"
+      },
+      {
+        "section": null,
+        "name": "Échalote française",
+        "quantity": 1,
+        "unit": "unité",
+        "note": "petite, hachée finement ; ou 2 c. à soupe d'oignon haché finement"
+      },
+      {
+        "section": null,
+        "name": "Ail",
+        "quantity": 1,
+        "unit": "gousse",
+        "note": "râpé ou haché finement"
+      },
+      {
+        "section": null,
+        "name": "Beurre ou huile d'olive",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Beurre froid",
+        "quantity": 1,
+        "unit": "c. à soupe",
+        "note": "pour finir"
+      },
+      {
+        "section": null,
+        "name": "Bouillon de poulet réduit en sodium",
+        "quantity": 0.5,
+        "unit": "tasse",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Vinaigre de cidre",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": "un trait de plus à la fin, au besoin"
+      },
+      {
+        "section": null,
+        "name": "Moutarde de Dijon",
+        "quantity": 1,
+        "unit": "c. à thé",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Thym frais",
+        "quantity": 2,
+        "quantityMax": 3,
+        "unit": "branche",
+        "note": "ou ¼ c. à thé de thym séché"
+      },
+      {
+        "section": null,
+        "name": "Sel et poivre noir",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Une fois le saumon saisi et réservé dans une assiette, jeter l'excès de gras pour en garder environ 1 c. à soupe dans la poêle, à feu moyen. Ajouter l'échalote et une pincée de sel, puis cuire 2 à 3 minutes, jusqu'à ce qu'elle soit tendre. Ajouter l'ail et le thym et cuire 30 secondes."
+      },
+      {
+        "section": null,
+        "text": "Ajouter les poires et cuire 3 à 4 minutes en remuant de temps en temps, jusqu'à ce que les bords ramollissent et colorent légèrement."
+      },
+      {
+        "section": null,
+        "text": "Verser le vinaigre de cidre et gratter le fond de la poêle. Laisser bouillonner environ 30 secondes, puis ajouter le bouillon. Laisser mijoter 5 à 6 minutes, jusqu'à ce que le liquide ait réduit d'environ la moitié et que les poires soient tendres."
+      },
+      {
+        "section": null,
+        "text": "Pour une sauce avec morceaux, écraser environ le tiers des poires avec le dos d'une cuillère de bois. Pour une sauce lisse, retirer les branches de thym et passer brièvement au mélangeur à main."
+      },
+      {
+        "section": null,
+        "text": "Hors du feu, incorporer au fouet la moutarde et le beurre froid, jusqu'à ce que la sauce soit lustrée et nappe la cuillère. Goûter, puis rectifier avec du sel, du poivre ou quelques gouttes de vinaigre. Napper le saumon."
+      }
+    ],
+    "notes": "Pour 4 filets de saumon. La moutarde aide à lier le vinaigre, le bouillon et le beurre.",
+    "variants": [],
+    "storage": null,
+    "source": null,
+    "nutrition": null,
+    "reviewNotes": [
+      "Provenance non précisée.",
+      "Traduit de l'anglais.",
+      "Temps de préparation et de cuisson non précisés."
+    ]
+  }
+}

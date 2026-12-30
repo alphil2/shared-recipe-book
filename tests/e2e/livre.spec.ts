@@ -9,13 +9,13 @@ test.beforeEach(async ({ page }) => {
   page.on('pageerror', (e) => list.push(String(e)));
   page.on('console', (m) => { if (m.type() === 'error') list.push(m.text()); });
   await page.goto('./');
-  await expect(cards(page)).toHaveCount(10);
+  await expect(cards(page)).toHaveCount(11);
 });
 test.afterEach(async ({ page }) => { expect(errors.get(page)).toEqual([]); });
 
 test('la bibliothèque est l’accueil, avec recherche et navigation', async ({ page }) => {
   await expect(page.getByRole('heading', { level: 1 })).toHaveText('Notre livre de recettes');
-  await expect(page.getByRole('navigation').getByRole('link')).toHaveText(['Bibliothèque', 'Favoris']);
+  await expect(page.getByRole('navigation').getByRole('link')).toHaveText(['Bibliothèque', 'Fais ton repas', 'Favoris']);
   await expect(page.getByLabel('Rechercher une recette')).toBeInViewport();
   await noOverflow(page);
 });
@@ -31,7 +31,7 @@ test('recherche, catégorie et tags se combinent', async ({ page }) => {
   await page.getByRole('group', { name: 'Catégories' }).getByRole('button', { name: 'Desserts' }).click();
   await expect(page.getByText('Rien ne correspond')).toBeVisible();
   await page.getByRole('button', { name: 'Tout afficher' }).click();
-  await expect(cards(page)).toHaveCount(10);
+  await expect(cards(page)).toHaveCount(11);
 });
 
 test('la fiche montre l’essentiel et le retour garde les filtres et la position', async ({ page }) => {
@@ -68,9 +68,30 @@ test('favori : ajouté, retrouvé après rechargement, retiré', async ({ page }
   await expect(page.getByText('Pas encore de favori')).toBeVisible();
 });
 
+test('fais ton repas : la protéine décide de la sauce et des accompagnements', async ({ page }) => {
+  await page.getByRole('link', { name: 'Fais ton repas' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fais ton repas');
+  await expect(page.getByRole('group', { name: 'Sauce' })).toHaveCount(0);
+  const pick = (group: string, name: string) => page.getByRole('group', { name: group }).getByRole('button', { name }).click();
+  await pick('Protéine', 'Poulet rôti au citron et au thym');
+  await pick('Sauce', 'Sauce au yogourt et à l’aneth');
+  await pick('Accompagnements', 'Carottes rôties au miel');
+  await pick('Accompagnements', 'Salade de pommes de terre tiède à la moutarde');
+  await expect(cards(page)).toHaveCount(4);
+  await noOverflow(page);
+  await card(page, 'demo-sauce').getByRole('link').click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Sauce au yogourt et à l’aneth');
+  await page.getByRole('button', { name: 'Retour' }).click();
+  await expect(cards(page)).toHaveCount(4);
+  await pick('Protéine', 'Mijoté de lentilles au paprika');
+  await expect(page.getByRole('group', { name: 'Sauce' })).toHaveCount(0);
+  await expect(page.getByRole('group', { name: 'Accompagnements' }).getByRole('button')).toHaveCount(1);
+  await expect(cards(page)).toHaveCount(1);
+});
+
 test('petit écran et liens inconnus', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 568 });
-  for (const h of ['bibliotheque', 'recette/demo-lentilles', 'favoris']) { await page.goto(`./#${h}`); await expect(page.locator('h1')).toBeVisible(); await noOverflow(page); }
+  for (const h of ['bibliotheque', 'recette/demo-lentilles', 'favoris', 'repas']) { await page.goto(`./#${h}`); await expect(page.locator('h1')).toBeVisible(); await noOverflow(page); }
   await page.goto('./#recette/nexiste-pas');
   await expect(page.getByRole('heading', { name: 'Recette introuvable' })).toBeVisible();
   await page.goto('./#modifier/demo-poulet');
@@ -78,8 +99,9 @@ test('petit écran et liens inconnus', async ({ page }) => {
 });
 
 test('contraste AA des textes et cibles tactiles d’au moins 44 px', async ({ page }) => {
-  for (const h of ['bibliotheque', 'recette/demo-pouding-erable', 'favoris', 'recette/absente']) {
+  for (const h of ['bibliotheque', 'recette/demo-pouding-erable', 'favoris', 'repas', 'recette/absente']) {
     await page.goto(`./#${h}`); await expect(page.locator('h1')).toBeVisible();
+    if (h === 'repas') for (const g of ['Protéine', 'Sauce', 'Accompagnements']) await page.getByRole('group', { name: g }).getByRole('button').first().click();
     const bad = await page.evaluate(() => {
       const rgb = (s: string) => (s.match(/[\d.]+/g) ?? []).map(Number);
       const lum = (c: number[]) => { const f = c.slice(0, 3).map((v) => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; }); return 0.2126 * f[0] + 0.7152 * f[1] + 0.0722 * f[2]; };
@@ -108,5 +130,5 @@ test('hors ligne : l’application installée s’ouvre avec ses recettes', asyn
   await page.waitForFunction(() => !!navigator.serviceWorker.controller);
   await context.setOffline(true);
   await page.reload();
-  await expect(cards(page)).toHaveCount(10);
+  await expect(cards(page)).toHaveCount(11);
 });

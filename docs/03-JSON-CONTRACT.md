@@ -36,6 +36,24 @@ Les 22 unités de HYBRID sont recommandées : g, kg, ml, l, oz, lb, unité, port
 
 Une recette par fichier, `livre/recettes/<id>.json`, dans une enveloppe `sharedRecipeBook.recipe`. L'`id` y est obligatoire et égal au nom du fichier, en minuscules, chiffres et tirets. Le contrat reste en version 1.0.
 
+### Fais ton repas
+
+`livre/repas.json` dit ce qui va ensemble (D-18). Ce fichier ne fait pas partie du contrat de recette et n'est jamais échangé avec HYBRID.
+
+```json
+{
+  "proteines": [
+    {
+      "recette": "saumon-poele-fini-au-four",
+      "sauces": ["sauce-poires-vinaigre-cidre"],
+      "accompagnements": ["pommes-de-terre-rissolees"]
+    }
+  ]
+}
+```
+
+Chaque valeur est l'`id` d'une recette du livre. Une protéine n'apparaît qu'une fois ; `sauces` et `accompagnements` peuvent être vides. Les contrôles refusent un `id` inconnu.
+
 ## 3. Doublons
 
 Dans l'ordre :

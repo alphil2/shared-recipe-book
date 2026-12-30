@@ -1,0 +1,65 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "pommes-de-terre-rissolees",
+    "title": "Pommes de terre rissolées",
+    "description": null,
+    "category": "side",
+    "tags": [],
+    "servings": 4,
+    "yield": null,
+    "prepMinutes": 10,
+    "cookMinutes": 40,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Pommes de terre grelots",
+        "quantity": 700,
+        "unit": "g",
+        "note": "coupées en deux"
+      },
+      {
+        "section": null,
+        "name": "Huile d'olive",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sel et poivre",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Préchauffer le four à 220 °C (425 °F). Couvrir une plaque de papier parchemin."
+      },
+      {
+        "section": null,
+        "text": "Cuire les pommes de terre dans l'eau bouillante salée 8 à 10 minutes, jusqu'à ce qu'elles soient tout juste tendres. Égoutter et laisser sécher 2 minutes."
+      },
+      {
+        "section": null,
+        "text": "Enrober d'huile, saler et poivrer. Étaler sur la plaque, côté coupé vers le bas."
+      },
+      {
+        "section": null,
+        "text": "Rôtir 25 à 30 minutes, en retournant à mi-cuisson, jusqu'à ce qu'elles soient dorées et croustillantes."
+      }
+    ],
+    "notes": null,
+    "variants": [],
+    "storage": null,
+    "source": null,
+    "nutrition": null,
+    "reviewNotes": [
+      "Test pilote de « Fais ton repas » : quantités, températures et temps proposés par Claude, à valider en cuisinant."
+    ]
+  }
+}

@@ -17,10 +17,10 @@ React, TypeScript et Vite. Aucun serveur, aucune base de données, aucun compte.
 
 | Endroit | Rôle |
 |---|---|
-| `livre/` | une recette par fichier, une photo facultative du même nom |
+| `livre/` | une recette par fichier, une photo facultative du même nom ; `repas.json` pour « Fais ton repas » |
 | `src/data/store.ts` | réunit les fichiers du livre à la compilation ; garde les favoris sur l'appareil |
-| `src/domain/` | modèle, recherche, affichage des quantités ; sans interface |
-| `src/screens/`, `src/ui/` | bibliothèque, favoris, fiche |
+| `src/domain/` | modèle, recherche, composition d'un repas, affichage des quantités ; sans interface |
+| `src/screens/`, `src/ui/` | bibliothèque, « Fais ton repas », favoris, fiche |
 | `src/data/demo.ts` | recettes fictives, pour les tests seulement |
 
 Le site est compilé pour l'adresse `/shared-recipe-book/` (`base` dans `vite.config.ts`).
