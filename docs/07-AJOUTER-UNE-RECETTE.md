@@ -37,6 +37,10 @@ Claude sépare le lot, attribue les identifiants, repère les doublons, scinde c
 - **Modifier** : ouvrez le fichier, cliquez sur le crayon, augmentez `revision` de 1 (ajoutez `"revision": 2` si elle est absente), puis proposez le changement sur une nouvelle branche. Ne changez jamais l'`id`.
 - **Supprimer** : supprimez le JSON et la photo dans une pull request. L'historique permet de les retrouver.
 
+## Cosmétiques
+
+Un soin maison (huile à barbe, baume) va dans la catégorie `cosmetic`, avec `"schemaVersion": "1.2"`. Sans portions : le rendement dit ce que ça donne (`"yield": {"quantity": 60, "unit": "ml"}`). Écrire « usage externe seulement » dans les notes, et rien sur la peau ou la santé de quelqu'un.
+
 ## Fais ton repas
 
 À chaque nouvelle recette, se demander si elle peut servir dans « Fais ton repas ». Si oui, trois choses à faire.

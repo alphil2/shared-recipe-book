@@ -1,14 +1,14 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://shared-recipe-book.local/schemas/recipe-batch.schema.json",
-  "title": "Livre de recettes partagé — lot de recettes (sharedRecipeBook.recipeBatch 1.1)",
+  "title": "Livre de recettes partagé — lot de recettes (sharedRecipeBook.recipeBatch 1.2)",
   "description": "Échange de plusieurs recettes. Chaque élément suit exactement le modèle de recipe.schema.json. Les identifiants présents doivent être uniques dans le lot (contrôle fait par l'application, inexprimable en JSON Schema).",
   "type": "object",
   "required": ["format", "schemaVersion", "recipes"],
   "additionalProperties": false,
   "properties": {
     "format": { "const": "sharedRecipeBook.recipeBatch" },
-    "schemaVersion": { "enum": ["1.0", "1.1"] },
+    "schemaVersion": { "enum": ["1.0", "1.1", "1.2"] },
     "batchId": { "type": ["string", "null"], "description": "Identifiant du lot, pour s'y retrouver." },
     "generatedBy": { "$ref": "recipe.schema.json#/$defs/nullableText" },
     "generatedAt": { "$ref": "recipe.schema.json#/$defs/nullableDateTime" },

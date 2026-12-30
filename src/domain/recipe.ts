@@ -1,8 +1,8 @@
-/** Modèle de recette. Même forme que le contrat JSON 1.1 (schemas/recipe.schema.json). null = inconnu, jamais 0. */
-export const CATEGORIES = ['breakfast', 'meal', 'dessert', 'snack', 'side', 'drink'] as const;
+/** Modèle de recette. Même forme que le contrat JSON 1.2 (schemas/recipe.schema.json). null = inconnu, jamais 0. */
+export const CATEGORIES = ['breakfast', 'meal', 'dessert', 'snack', 'side', 'drink', 'cosmetic'] as const;
 export type Category = (typeof CATEGORIES)[number];
 export const CATEGORY_LABELS: Record<Category, string> = {
-  breakfast: 'Déjeuners', meal: 'Repas', dessert: 'Desserts', snack: 'Collations', side: 'Accompagnements', drink: 'Boissons',
+  breakfast: 'Déjeuners', meal: 'Repas', dessert: 'Desserts', snack: 'Collations', side: 'Accompagnements', drink: 'Boissons', cosmetic: 'Cosmétiques',
 };
 
 export interface Ingredient { name: string; quantity?: number | null; quantityMax?: number | null; unit?: string | null; note?: string | null; section?: string | null }
