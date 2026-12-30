@@ -30,6 +30,7 @@ Redécoupés le 2026-12-26. Les lots 2 à 5 sont **proposés**.
 - Lire les recettes des menus HYBRID (`nutritionPlan`)
 - Plusieurs photos par recette
 - Temps de repos distinct
-- Minuteries dans le mode cuisine
+- Minuteries dans le mode cuisine (le chrono unique de « Fais ton repas » existe, D-19)
+- Chrono du repas : sonnerie ou vibration à chaque étape ; étapes qui dépendent d'une autre recette (même poêle, même four)
 - Impression ou PDF
 - Plusieurs livres

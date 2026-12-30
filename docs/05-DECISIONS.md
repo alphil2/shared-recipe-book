@@ -48,8 +48,9 @@ Décidée par Philippe après le lot 0 : le projet doit être le moins complexe 
 | D-16 | L'interface du lot 1 est reprise en consultation seule. Navigation : Bibliothèque et Favoris. Les écrans Ajouter, Modifier, Importer et Réglages sont retirés | navigation de D-04 |
 | D-17 | Hors ligne : tout le livre, en lecture | D-08 |
 | D-18 | Troisième onglet, « Fais ton repas » : on choisit une protéine, puis une sauce et deux accompagnements au plus parmi ceux qui vont avec elle. Les associations sont dans `livre/repas.json`, hors du contrat de recette, qui reste en 1.0. Pas de catégorie « sauce » : une sauce est un accompagnement (`side`) avec le tag « Sauce » | navigation de D-16 |
+| D-19 | « Cuisiner ce repas » : les ingrédients de toutes les recettes choisies, puis les étapes par recette ou sur **un seul chrono** à rebours, où chaque recette finit au moment de servir. Pour ça, le contrat passe en 1.1 : une étape peut porter sa durée (`minutes`). Rien n'est deviné : une recette sans durées n'est pas placée sur le chrono. Le chrono est visuel, sans son ni notification | — |
 
-D-16 à D-18 sont adoptées avec la fusion de la PR qui les introduit.
+D-16 à D-19 sont adoptées avec la fusion de la PR qui les introduit.
 
 Conséquence de D-15 : le code, les recettes, les photos et l'historique Git sont visibles de tous, pas seulement de ceux qui ont le lien du site.
 

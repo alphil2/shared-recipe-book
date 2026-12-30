@@ -1,17 +1,18 @@
 {
   "format": "sharedRecipeBook.recipe",
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
   "generatedBy": "Claude",
   "recipe": {
     "id": "pommes-de-terre-rissolees",
+    "revision": 2,
     "title": "Pommes de terre rissolées",
     "description": null,
     "category": "side",
     "tags": [],
     "servings": 4,
     "yield": null,
-    "prepMinutes": 10,
-    "cookMinutes": 40,
+    "prepMinutes": 15,
+    "cookMinutes": 38,
     "ingredients": [
       {
         "section": null,
@@ -38,19 +39,23 @@
     "steps": [
       {
         "section": null,
-        "text": "Préchauffer le four à 220 °C (425 °F). Couvrir une plaque de papier parchemin."
+        "text": "Préchauffer le four à 220 °C (425 °F) et couvrir une plaque de papier parchemin. Porter une casserole d'eau salée à ébullition.",
+        "minutes": 10
       },
       {
         "section": null,
-        "text": "Cuire les pommes de terre dans l'eau bouillante salée 8 à 10 minutes, jusqu'à ce qu'elles soient tout juste tendres. Égoutter et laisser sécher 2 minutes."
+        "text": "Cuire les pommes de terre dans l'eau bouillante salée 8 à 10 minutes, jusqu'à ce qu'elles soient tout juste tendres. Égoutter et laisser sécher 2 minutes.",
+        "minutes": 12
       },
       {
         "section": null,
-        "text": "Enrober d'huile, saler et poivrer. Étaler sur la plaque, côté coupé vers le bas."
+        "text": "Enrober d'huile, saler et poivrer. Étaler sur la plaque, côté coupé vers le bas.",
+        "minutes": 3
       },
       {
         "section": null,
-        "text": "Rôtir 25 à 30 minutes, en retournant à mi-cuisson, jusqu'à ce qu'elles soient dorées et croustillantes."
+        "text": "Rôtir 25 à 30 minutes, en retournant à mi-cuisson, jusqu'à ce qu'elles soient dorées et croustillantes.",
+        "minutes": 28
       }
     ],
     "notes": null,
@@ -59,7 +64,7 @@
     "source": null,
     "nutrition": null,
     "reviewNotes": [
-      "Test pilote de « Fais ton repas » : quantités, températures et temps proposés par Claude, à valider en cuisinant."
+      "Test pilote de « Fais ton repas » : quantités, températures, temps et durées des étapes proposés par Claude, à valider en cuisinant."
     ]
   }
 }

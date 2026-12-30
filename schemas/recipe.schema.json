@@ -1,14 +1,14 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
   "$id": "https://shared-recipe-book.local/schemas/recipe.schema.json",
-  "title": "Livre de recettes partagé — recette individuelle (sharedRecipeBook.recipe 1.0)",
+  "title": "Livre de recettes partagé — recette individuelle (sharedRecipeBook.recipe 1.1)",
   "description": "Échange d'une seule recette. null ou champ absent = inconnu, jamais 0. Voir docs/03-JSON-CONTRACT.md.",
   "type": "object",
   "required": ["format", "schemaVersion", "recipe"],
   "additionalProperties": false,
   "properties": {
     "format": { "const": "sharedRecipeBook.recipe" },
-    "schemaVersion": { "const": "1.0" },
+    "schemaVersion": { "enum": ["1.0", "1.1"], "description": "1.1 ajoute la durée d'une étape (minutes)." },
     "generatedBy": { "$ref": "#/$defs/nullableText", "description": "Outil ou personne à l'origine du fichier (ex. « ChatGPT »). Informatif." },
     "generatedAt": { "$ref": "#/$defs/nullableDateTime" },
     "recipe": { "$ref": "#/$defs/recipe" }
@@ -108,7 +108,8 @@
       "additionalProperties": false,
       "properties": {
         "text": { "$ref": "#/$defs/text" },
-        "section": { "$ref": "#/$defs/nullableText" }
+        "section": { "$ref": "#/$defs/nullableText" },
+        "minutes": { "type": ["integer", "null"], "minimum": 1, "maximum": 1440, "description": "Depuis 1.1. Durée de l'étape en minutes, attente comprise (cuisson, repos). null ou absent = inconnue. Sert au chrono de « Fais ton repas »." }
       }
     },
     "source": {

@@ -1,6 +1,6 @@
 {
   "format": "sharedRecipeBook.recipe",
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
   "generatedBy": "Exemple fictif",
   "generatedAt": "2026-12-26T12:00:00-05:00",
   "recipe": {
@@ -27,7 +27,7 @@
       { "section": "Sirop", "text": "Porter le sirop d'érable et la crème à ébullition, puis verser dans un plat de 20 cm." },
       { "section": "Pâte", "text": "Battre le beurre et le sucre, puis ajouter l'œuf." },
       { "section": "Pâte", "text": "Incorporer les ingrédients secs en alternant avec le lait." },
-      { "text": "Déposer la pâte à la cuillère sur le sirop et cuire 40 minutes à 180 °C (350 °F)." }
+      { "text": "Déposer la pâte à la cuillère sur le sirop et cuire 40 minutes à 180 °C (350 °F).", "minutes": 42 }
     ],
     "notes": "Servir tiède.",
     "variants": ["Ajouter une demi-tasse de noix à la pâte."],

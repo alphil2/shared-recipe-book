@@ -1,5 +1,5 @@
 import { meals } from '../data/store';
-import { NO_MEAL, toggleSide, type MealChoice } from '../domain/meal';
+import { chosenRecipes, NO_MEAL, toggleSide, type MealChoice } from '../domain/meal';
 import type { StoredRecipe } from '../domain/recipe';
 import { RecipeCard } from '../ui/kit';
 
@@ -9,7 +9,7 @@ function Choices({ label, list, on, pick }: { label: string; list: StoredRecipe[
 
 export function MealBuilder({ choice: c, setChoice }: { choice: MealChoice; setChoice: (c: MealChoice) => void }) {
   const opt = meals.find((m) => m.protein.id === c.protein);
-  const chosen = opt ? [opt.protein, ...opt.sauces.filter((r) => r.id === c.sauce), ...opt.sides.filter((r) => c.sides.includes(r.id))] : [];
+  const chosen = chosenRecipes(meals, c);
   return (
     <main className="wrap meal">
       <header className="masthead"><h1>Fais ton repas</h1><p className="muted">Une protéine, une sauce, deux accompagnements.</p></header>
@@ -23,7 +23,7 @@ export function MealBuilder({ choice: c, setChoice }: { choice: MealChoice; setC
         {opt && opt.sides.length > 0 && <section><h2>3. Tes accompagnements</h2><p className="muted">Deux au maximum.</p>
           <Choices label="Accompagnements" list={opt.sides} on={(id) => c.sides.includes(id)} pick={(id) => setChoice({ ...c, sides: toggleSide(c.sides, id) })} />
         </section>}
-        {opt && <section aria-labelledby="h-repas"><h2 id="h-repas">Ton repas</h2><div className="grid">{chosen.map((r) => <RecipeCard key={r.id} r={r} />)}</div></section>}
+        {opt && <section aria-labelledby="h-repas"><h2 id="h-repas">Ton repas</h2><div className="grid">{chosen.map((r) => <RecipeCard key={r.id} r={r} />)}</div><a className="btn cook-go" href="#repas/cuisine">Cuisiner ce repas</a></section>}
       </>}
     </main>
   );

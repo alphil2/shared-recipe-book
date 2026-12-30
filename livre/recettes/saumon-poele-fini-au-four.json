@@ -1,16 +1,17 @@
 {
   "format": "sharedRecipeBook.recipe",
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
   "generatedBy": "Claude",
   "recipe": {
     "id": "saumon-poele-fini-au-four",
+    "revision": 2,
     "title": "Saumon poêlé, fini au four",
     "description": null,
     "category": "meal",
     "tags": [],
     "servings": 4,
     "yield": null,
-    "prepMinutes": 5,
+    "prepMinutes": 4,
     "cookMinutes": 10,
     "ingredients": [
       {
@@ -38,28 +39,32 @@
     "steps": [
       {
         "section": null,
-        "text": "Préchauffer le four à 220 °C (425 °F). Bien assécher les filets, puis les saler et les poivrer."
+        "text": "Préchauffer le four à 220 °C (425 °F). Bien assécher les filets, puis les saler et les poivrer.",
+        "minutes": 3
       },
       {
         "section": null,
-        "text": "Chauffer l'huile à feu moyen-vif dans une poêle allant au four. Déposer les filets côté peau et saisir 3 à 4 minutes sans les déplacer, jusqu'à ce que la peau soit croustillante."
+        "text": "Chauffer l'huile à feu moyen-vif dans une poêle allant au four. Déposer les filets côté peau et saisir 3 à 4 minutes sans les déplacer, jusqu'à ce que la peau soit croustillante.",
+        "minutes": 5
       },
       {
         "section": null,
-        "text": "Retourner les filets et enfourner 4 à 6 minutes, selon l'épaisseur, jusqu'à ce que la chair se défasse à la fourchette."
+        "text": "Retourner les filets et enfourner 4 à 6 minutes, selon l'épaisseur, jusqu'à ce que la chair se défasse à la fourchette.",
+        "minutes": 5
       },
       {
         "section": null,
-        "text": "Réserver le saumon dans une assiette. La poêle peut servir tout de suite à la sauce ; attention à la poignée, très chaude."
+        "text": "Sortir du four et servir aussitôt.",
+        "minutes": 1
       }
     ],
-    "notes": "Même température de four que les pommes de terre rissolées : enfourner le saumon vers la fin de leur cuisson.",
+    "notes": "Même température de four que les pommes de terre rissolées.",
     "variants": [],
     "storage": null,
     "source": null,
     "nutrition": null,
     "reviewNotes": [
-      "Test pilote de « Fais ton repas » : quantités, températures et temps proposés par Claude, à valider en cuisinant."
+      "Test pilote de « Fais ton repas » : quantités, températures, temps et durées des étapes proposés par Claude, à valider en cuisinant."
     ]
   }
 }

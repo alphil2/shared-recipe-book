@@ -1,9 +1,10 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
-import { recipes } from './data/store';
-import { NO_MEAL, type MealChoice } from './domain/meal';
+import { meals, recipes } from './data/store';
+import { chosenRecipes, NO_MEAL, type MealChoice } from './domain/meal';
 import { NO_FILTERS, type Filters } from './domain/search';
 import { Library } from './screens/Library';
 import { MealBuilder } from './screens/MealBuilder';
+import { MealCook } from './screens/MealCook';
 import { RecipeDetail } from './screens/RecipeDetail';
 import { Icon, type IconName } from './ui/Icon';
 
@@ -17,6 +18,9 @@ export function App() {
   const [filters, setFilters] = useState<Filters>(NO_FILTERS);
   const [favFilters, setFavFilters] = useState<Filters>(NO_FILTERS);
   const [meal, setMeal] = useState<MealChoice>(NO_MEAL);
+  /** Fin du chrono du repas, gardée ici pour survivre à un détour par une fiche. */
+  const [endAt, setEndAt] = useState<number | null>(null);
+  const cooking = chosenRecipes(meals, meal);
   const scroll = useRef<Record<string, number>>({});
   const route = `${page}/${rawId ?? ''}`;
   let id = rawId; try { id = rawId && decodeURIComponent(rawId); } catch { /* lien abîmé : recette introuvable */ }
@@ -30,7 +34,8 @@ export function App() {
   const screen = () => {
     if (page === 'bibliotheque') return <Library filters={filters} setFilters={setFilters} />;
     if (page === 'favoris') return <Library favorites filters={favFilters} setFilters={setFavFilters} />;
-    if (page === 'repas' && !rawId) return <MealBuilder choice={meal} setChoice={setMeal} />;
+    if (page === 'repas' && rawId === 'cuisine' && cooking.length) return <MealCook list={cooking} endAt={endAt} setEndAt={setEndAt} />;
+    if (page === 'repas' && (!rawId || rawId === 'cuisine')) return <MealBuilder choice={meal} setChoice={(c) => { setMeal(c); setEndAt(null); }} />;
     if (page === 'recette' && recipe) return <RecipeDetail r={recipe} />;
     return <main className="wrap plain"><h1>Recette introuvable</h1><p>Elle a peut-être été retirée du livre.</p><a className="btn" href="#bibliotheque">Retour à la bibliothèque</a></main>;
   };
