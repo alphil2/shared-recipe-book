@@ -17,7 +17,7 @@ Donnez-lui le JSON, seul ou en lot, et les photos de plats. Par exemple :
 
 > Ajoute ces recettes au livre et prépare la pull request.
 
-Claude sépare le lot, attribue les identifiants, repère les doublons, réduit les photos, montre les points douteux et prépare la pull request. **Vous la relisez et vous décidez de la fusion.**
+Claude sépare le lot, attribue les identifiants, repère les doublons, scinde ce qui peut servir dans « Fais ton repas » ([plus bas](#fais-ton-repas)), réduit les photos, montre les points douteux et prépare la pull request. **Vous la relisez et vous décidez de la fusion.**
 
 ## Façon 2 : sur github.com
 
@@ -39,9 +39,23 @@ Claude sépare le lot, attribue les identifiants, repère les doublons, réduit 
 
 ## Fais ton repas
 
-Pour qu'une recette soit proposée dans « Fais ton repas », ajoutez son `id` dans `livre/repas.json` : comme nouvelle protéine, ou dans les `sauces` ou les `accompagnements` des protéines avec lesquelles elle va bien. Une sauce se classe dans Accompagnements, avec le tag « Sauce ».
+À chaque nouvelle recette, se demander si elle peut servir dans « Fais ton repas ». Si oui, trois choses à faire.
 
-Pour qu'elle entre dans le chrono unique, donnez une durée à **chaque** étape (`"minutes": 12`, attente comprise) et mettez `"schemaVersion": "1.1"`. La dernière étape finit au moment de servir.
+**1. La scinder.** Une recette qui réunit plusieurs éléments (« Saumon, sauce aux poires et pommes de terre ») devient un fichier par élément, pour que chacun se combine avec autre chose :
+
+| Élément | Catégorie | Tag |
+|---|---|---|
+| Protéine (viande, poisson, tofu…) | `meal` | aucun |
+| Sauce | `side` | « Sauce » |
+| Accompagnement (féculent, légume, salade) | `side` | aucun |
+
+Chaque fichier est une recette complète : ses propres ingrédients, ses propres étapes, son titre. Une étape ne dépend pas d'une autre recette (pas de « dans la poêle du saumon » sans autre possibilité). Un plat qui ne se sépare pas (mijoté, lasagne, bol) reste une seule recette et ne va pas dans « Fais ton repas ».
+
+**2. Donner une durée à chaque étape.** `"minutes": 12`, en minutes entières, attente comprise (cuisson, repos, eau à faire bouillir), et `"schemaVersion": "1.1"`. La dernière étape finit au moment de servir. S'il manque une seule durée, la recette reste hors du chrono unique. Une durée absente de l'original n'est pas inventée : la laisser vide, ou la proposer en le notant dans `reviewNotes`.
+
+**3. L'inscrire dans `livre/repas.json`.** Son `id` comme nouvelle protéine, ou dans les `sauces` ou les `accompagnements` de chaque protéine avec laquelle elle va bien.
+
+Pour Chef prep, rien de plus : la préparation d'un ingrédient (« en dés », « haché finement ») est dans sa `note`, comme d'habitude.
 
 ## Photos
 
