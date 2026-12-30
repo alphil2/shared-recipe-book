@@ -17,3 +17,30 @@ export function mealOptions(file: MealFile, recipes: StoredRecipe[]): MealOption
 export function toggleSide(sides: string[], id: string): string[] {
   return sides.includes(id) ? sides.filter((s) => s !== id) : [...sides, id].slice(-MAX_SIDES);
 }
+
+/** Les recettes du repas choisi : protéine, sauce, accompagnements. */
+export function chosenRecipes(options: MealOption[], c: MealChoice): StoredRecipe[] {
+  const o = options.find((m) => m.protein.id === c.protein);
+  return o ? [o.protein, ...o.sauces.filter((r) => r.id === c.sauce), ...o.sides.filter((r) => c.sides.includes(r.id))] : [];
+}
+
+export interface TimelineItem { /** Minutes restantes au chrono quand l'étape commence. */ at: number; minutes: number; recipe: StoredRecipe; text: string }
+/**
+ * Un seul compte à rebours : chaque recette est placée pour finir à zéro, au moment de servir.
+ * Une recette dont une étape n'a pas de durée n'est pas placée : sa durée n'est pas devinée.
+ */
+export function mealTimeline(list: StoredRecipe[]): { total: number; items: TimelineItem[]; untimed: StoredRecipe[] } {
+  const items: TimelineItem[] = [], untimed: StoredRecipe[] = [];
+  for (const r of list) {
+    if (!r.steps.length || r.steps.some((s) => s.minutes == null)) { untimed.push(r); continue; }
+    const own: TimelineItem[] = [];
+    let at = 0;
+    for (const s of [...r.steps].reverse()) { at += s.minutes!; own.unshift({ at, minutes: s.minutes!, recipe: r, text: s.text }); }
+    items.push(...own);
+  }
+  items.sort((a, b) => b.at - a.at);
+  return { total: items[0]?.at ?? 0, items, untimed };
+}
+
+/** 2715 s → « 45:15 ». */
+export const formatClock = (seconds: number) => `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;

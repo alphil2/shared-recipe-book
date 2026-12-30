@@ -89,6 +89,45 @@ test('fais ton repas : la protéine décide de la sauce et des accompagnements',
   await expect(cards(page)).toHaveCount(1);
 });
 
+const compose = async (page: Page) => {
+  await page.goto('./#repas'); await page.reload(); // repartir d'un repas vide
+  const pick = (group: string, name: string) => page.getByRole('group', { name: group }).getByRole('button', { name }).click();
+  await pick('Protéine', 'Poulet rôti au citron et au thym');
+  await pick('Sauce', 'Sauce au yogourt et à l’aneth');
+  await pick('Accompagnements', 'Carottes rôties au miel');
+  await pick('Accompagnements', 'Salade de pommes de terre tiède à la moutarde');
+  await page.getByRole('link', { name: 'Cuisiner ce repas' }).click();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Cuisiner ce repas');
+};
+
+test('cuisiner : tous les ingrédients, par recette ou sur un seul chrono', async ({ page }) => {
+  await compose(page);
+  const ing = page.locator('.ingredients');
+  await expect(ing).toContainText('Poulet entier'); await expect(ing).toContainText('Aneth frais'); await expect(ing).toContainText('Cumin moulu'); await expect(ing).toContainText('Moutarde à l’ancienne');
+  const clock = page.getByRole('timer');
+  await expect(clock).toHaveText('115:00');
+  await expect(page.locator('.timeline li')).toHaveCount(10);
+  await expect(page.locator('.timeline li').first()).toContainText('115 min');
+  await expect(page.locator('.untimed')).toContainText('Salade de pommes de terre');
+  await noOverflow(page);
+  await page.getByRole('button', { name: 'Par recette' }).click();
+  await expect(page.locator('.steps ol')).toHaveCount(4);
+  await page.getByRole('button', { name: 'Un seul chrono' }).click();
+  await page.clock.install();
+  await page.getByRole('button', { name: 'Partir le chrono' }).click();
+  await page.clock.fastForward('06:00');
+  await expect(clock).toHaveText('109:00');
+  await expect(page.locator('.timeline li[aria-current]')).toContainText('110 min');
+  await expect(page.getByText('Prochaine étape dans 9:00')).toBeVisible();
+  await page.clock.fastForward('01:49:00');
+  await expect(page.getByText('C’est prêt, on sert !')).toBeVisible();
+  await page.getByRole('button', { name: 'Arrêter' }).click();
+  await expect(clock).toHaveText('115:00');
+  await page.goto('./#repas/cuisine');
+  await page.reload();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText('Fais ton repas');
+});
+
 test('petit écran et liens inconnus', async ({ page }) => {
   await page.setViewportSize({ width: 320, height: 568 });
   for (const h of ['bibliotheque', 'recette/demo-lentilles', 'favoris', 'repas']) { await page.goto(`./#${h}`); await expect(page.locator('h1')).toBeVisible(); await noOverflow(page); }
@@ -99,8 +138,9 @@ test('petit écran et liens inconnus', async ({ page }) => {
 });
 
 test('contraste AA des textes et cibles tactiles d’au moins 44 px', async ({ page }) => {
-  for (const h of ['bibliotheque', 'recette/demo-pouding-erable', 'favoris', 'repas', 'recette/absente']) {
-    await page.goto(`./#${h}`); await expect(page.locator('h1')).toBeVisible();
+  for (const h of ['bibliotheque', 'recette/demo-pouding-erable', 'favoris', 'repas', 'cuisine', 'recette/absente']) {
+    if (h === 'cuisine') await compose(page); else await page.goto(`./#${h}`);
+    await expect(page.locator('h1')).toBeVisible();
     if (h === 'repas') for (const g of ['Protéine', 'Sauce', 'Accompagnements']) await page.getByRole('group', { name: g }).getByRole('button').first().click();
     const bad = await page.evaluate(() => {
       const rgb = (s: string) => (s.match(/[\d.]+/g) ?? []).map(Number);
@@ -115,7 +155,7 @@ test('contraste AA des textes et cibles tactiles d’au moins 44 px', async ({ p
           const a = lum(rgb(getComputedStyle(el).color)), b = lum(bg), k = (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05);
           if (k < 4.5) out.push(`contraste ${k.toFixed(2)} : ${el.textContent!.slice(0, 30)}`);
         }
-        if (el.matches('button, .btn, .round, .tabs a, summary')) { const r = el.getBoundingClientRect(); if (r.height < 43.5 || r.width < 43.5) out.push(`cible ${r.width}x${r.height} : ${el.textContent!.slice(0, 30)}`); }
+        if (el.matches('button, .btn, .link, .round, .tabs a, summary')) { const r = el.getBoundingClientRect(); if (r.height < 43.5 || r.width < 43.5) out.push(`cible ${r.width}x${r.height} : ${el.textContent!.slice(0, 30)}`); }
       }
       return out;
     });

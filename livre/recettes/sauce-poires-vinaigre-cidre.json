@@ -1,9 +1,10 @@
 {
   "format": "sharedRecipeBook.recipe",
-  "schemaVersion": "1.0",
+  "schemaVersion": "1.1",
   "generatedBy": "Claude",
   "recipe": {
     "id": "sauce-poires-vinaigre-cidre",
+    "revision": 2,
     "title": "Sauce aux poires et au vinaigre de cidre",
     "description": null,
     "category": "side",
@@ -13,7 +14,7 @@
     "servings": 4,
     "yield": null,
     "prepMinutes": null,
-    "cookMinutes": null,
+    "cookMinutes": 18,
     "ingredients": [
       {
         "section": null,
@@ -90,23 +91,28 @@
     "steps": [
       {
         "section": null,
-        "text": "Une fois le saumon saisi et réservé dans une assiette, jeter l'excès de gras pour en garder environ 1 c. à soupe dans la poêle, à feu moyen. Ajouter l'échalote et une pincée de sel, puis cuire 2 à 3 minutes, jusqu'à ce qu'elle soit tendre. Ajouter l'ail et le thym et cuire 30 secondes."
+        "text": "Chauffer le beurre ou l'huile dans une poêle à feu moyen ; ou, si le saumon vient d'y être saisi, garder environ 1 c. à soupe de son gras. Ajouter l'échalote et une pincée de sel, puis cuire 2 à 3 minutes, jusqu'à ce qu'elle soit tendre. Ajouter l'ail et le thym et cuire 30 secondes.",
+        "minutes": 4
       },
       {
         "section": null,
-        "text": "Ajouter les poires et cuire 3 à 4 minutes en remuant de temps en temps, jusqu'à ce que les bords ramollissent et colorent légèrement."
+        "text": "Ajouter les poires et cuire 3 à 4 minutes en remuant de temps en temps, jusqu'à ce que les bords ramollissent et colorent légèrement.",
+        "minutes": 4
       },
       {
         "section": null,
-        "text": "Verser le vinaigre de cidre et gratter le fond de la poêle. Laisser bouillonner environ 30 secondes, puis ajouter le bouillon. Laisser mijoter 5 à 6 minutes, jusqu'à ce que le liquide ait réduit d'environ la moitié et que les poires soient tendres."
+        "text": "Verser le vinaigre de cidre et gratter le fond de la poêle. Laisser bouillonner environ 30 secondes, puis ajouter le bouillon. Laisser mijoter 5 à 6 minutes, jusqu'à ce que le liquide ait réduit d'environ la moitié et que les poires soient tendres.",
+        "minutes": 7
       },
       {
         "section": null,
-        "text": "Pour une sauce avec morceaux, écraser environ le tiers des poires avec le dos d'une cuillère de bois. Pour une sauce lisse, retirer les branches de thym et passer brièvement au mélangeur à main."
+        "text": "Pour une sauce avec morceaux, écraser environ le tiers des poires avec le dos d'une cuillère de bois. Pour une sauce lisse, retirer les branches de thym et passer brièvement au mélangeur à main.",
+        "minutes": 1
       },
       {
         "section": null,
-        "text": "Hors du feu, incorporer au fouet la moutarde et le beurre froid, jusqu'à ce que la sauce soit lustrée et nappe la cuillère. Goûter, puis rectifier avec du sel, du poivre ou quelques gouttes de vinaigre. Napper le saumon."
+        "text": "Hors du feu, incorporer au fouet la moutarde et le beurre froid, jusqu'à ce que la sauce soit lustrée et nappe la cuillère. Goûter, puis rectifier avec du sel, du poivre ou quelques gouttes de vinaigre. Napper le saumon.",
+        "minutes": 2
       }
     ],
     "notes": "Pour 4 filets de saumon. La moutarde aide à lier le vinaigre, le bouillon et le beurre.",
@@ -117,7 +123,7 @@
     "reviewNotes": [
       "Provenance non précisée.",
       "Traduit de l'anglais.",
-      "Temps de préparation et de cuisson non précisés."
+      "Temps de préparation (coupes) non précisé ; durées des étapes déduites du texte, à valider en cuisinant."
     ]
   }
 }

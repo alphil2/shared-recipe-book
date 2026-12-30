@@ -41,6 +41,8 @@ Claude sépare le lot, attribue les identifiants, repère les doublons, réduit 
 
 Pour qu'une recette soit proposée dans « Fais ton repas », ajoutez son `id` dans `livre/repas.json` : comme nouvelle protéine, ou dans les `sauces` ou les `accompagnements` des protéines avec lesquelles elle va bien. Une sauce se classe dans Accompagnements, avec le tag « Sauce ».
 
+Pour qu'elle entre dans le chrono unique, donnez une durée à **chaque** étape (`"minutes": 12`, attente comprise) et mettez `"schemaVersion": "1.1"`. La dernière étape finit au moment de servir.
+
 ## Photos
 
 - Une photo du plat, en JPEG, avec le même nom que la recette.

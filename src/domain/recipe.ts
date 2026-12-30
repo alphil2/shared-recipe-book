@@ -1,4 +1,4 @@
-/** Modèle de recette. Même forme que le contrat JSON 1.0 (schemas/recipe.schema.json). null = inconnu, jamais 0. */
+/** Modèle de recette. Même forme que le contrat JSON 1.1 (schemas/recipe.schema.json). null = inconnu, jamais 0. */
 export const CATEGORIES = ['breakfast', 'meal', 'dessert', 'snack', 'side', 'drink'] as const;
 export type Category = (typeof CATEGORIES)[number];
 export const CATEGORY_LABELS: Record<Category, string> = {
@@ -6,7 +6,7 @@ export const CATEGORY_LABELS: Record<Category, string> = {
 };
 
 export interface Ingredient { name: string; quantity?: number | null; quantityMax?: number | null; unit?: string | null; note?: string | null; section?: string | null }
-export interface Step { text: string; section?: string | null }
+export interface Step { text: string; section?: string | null; /** Durée de l'étape, attente comprise. null : inconnue. */ minutes?: number | null }
 export type SourceType = 'cookbook' | 'handwritten' | 'personal' | 'website' | 'hybrid2027' | 'other';
 export interface Source { type?: SourceType | null; name?: string | null; author?: string | null; page?: string | null; url?: string | null }
 export interface Nutrition {

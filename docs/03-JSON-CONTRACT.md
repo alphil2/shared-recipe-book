@@ -1,6 +1,6 @@
-# Contrat JSON 1.0
+# Contrat JSON 1.1
 
-Statut : **validé** le 2026-12-26 (D-02). Références officielles : [recipe.schema.json](../schemas/recipe.schema.json) et [recipe-batch.schema.json](../schemas/recipe-batch.schema.json). En cas d'écart, le schéma l'emporte.
+Statut : 1.0 **validé** le 2026-12-26 (D-02) ; 1.1 ajouté le 2026-12-30 (D-19). Références officielles : [recipe.schema.json](../schemas/recipe.schema.json) et [recipe-batch.schema.json](../schemas/recipe-batch.schema.json). En cas d'écart, le schéma l'emporte.
 
 ## 1. Formats
 
@@ -30,15 +30,22 @@ Les 22 unités de HYBRID sont recommandées : g, kg, ml, l, oz, lb, unité, port
 
 ### Versions
 
-`schemaVersion` vaut exactement `1.0`. Un ajout crée la version 1.1, un changement incompatible la 2.0. L'application continue de lire toutes les versions déjà publiées et refuse clairement une version plus récente qu'elle.
+`schemaVersion` vaut `1.0` ou `1.1`. Un ajout crée une version 1.x, un changement incompatible la 2.0.
+
+| Version | Ajout |
+|---|---|
+| 1.1 | `minutes` sur une étape : sa durée en minutes entières, attente comprise (cuisson, repos). `null` ou absent = inconnue. Un fichier qui s'en sert déclare `1.1` |
+ L'application continue de lire toutes les versions déjà publiées et refuse clairement une version plus récente qu'elle.
 
 ### Dans le dépôt
 
-Une recette par fichier, `livre/recettes/<id>.json`, dans une enveloppe `sharedRecipeBook.recipe`. L'`id` y est obligatoire et égal au nom du fichier, en minuscules, chiffres et tirets. Le contrat reste en version 1.0.
+Une recette par fichier, `livre/recettes/<id>.json`, dans une enveloppe `sharedRecipeBook.recipe`. L'`id` y est obligatoire et égal au nom du fichier, en minuscules, chiffres et tirets. Un fichier sans durée d'étape peut rester en 1.0.
 
 ### Fais ton repas
 
 `livre/repas.json` dit ce qui va ensemble (D-18). Ce fichier ne fait pas partie du contrat de recette et n'est jamais échangé avec HYBRID.
+
+Le chrono unique d'un repas vient des `minutes` des étapes : chaque recette est placée pour finir au moment de servir. Une recette dont une étape n'a pas de durée n'est pas placée.
 
 ```json
 {
@@ -92,7 +99,7 @@ Résultat : `hybrid2027.foodLibrary` 1.0, une entrée de type `recipe` par recet
 | intervalle « 2 à 3 » | quantité 2 + note « 2 à 3 » | |
 | unité non reconnue | sans unité + note « gousse » | annoncé |
 | `section` d'un ingrédient | note « Pour : Glaçage » | |
-| `steps[]` | `recipe.instructions[]` | préfixé par « Section : » s'il y a lieu |
+| `steps[]` | `recipe.instructions[]` | préfixé par « Section : » s'il y a lieu ; `minutes` n'a pas d'équivalent et ne revient pas |
 | `prepMinutes`, `cookMinutes` | `prepMin`, `cookMin` | omis si inconnus |
 | `storage`, `variants` | `storage`, `variants` | |
 | `nutrition` | `values` | par portion ; `null` conservé |
