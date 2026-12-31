@@ -73,7 +73,7 @@ Une information inconnue est masquée ou affichée « non précisé », jamais �
 ## 6. Partage
 
 - La famille consulte le site par son lien. Il n'y a pas de compte.
-- Alexe et Philippe ajoutent, corrigent et retirent des recettes par PR ([mode d'emploi](07-AJOUTER-UNE-RECETTE.md)).
+- Alexe et Philippe ajoutent, corrigent et retirent des recettes par PR ; une correction triviale (une quantité, un temps) va directement dans `main`, D-23 ([mode d'emploi](07-AJOUTER-UNE-RECETTE.md)).
 - Les favoris restent sur l'appareil. Ils disparaissent si on efface les données du site.
 - Une fois le site ouvert, tout le livre se consulte hors ligne (D-17).
 
