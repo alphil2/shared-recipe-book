@@ -52,8 +52,9 @@ Décidée par Philippe après le lot 0 : le projet doit être le moins complexe 
 | D-20 | « Chef prep », dans « Cuisiner ce repas » : la mise en place à cocher avant de cuisiner (couper, mesurer, mettre en bols). C'est la liste des ingrédients avec leur note de préparation ; aucune donnée nouvelle. Les coches durent le temps de la visite | — |
 | D-21 | Septième catégorie, « Cosmétiques » (`cosmetic`), pour les soins maison comme l'huile à barbe. Le contrat passe en 1.2. Ces recettes ne s'exportent pas vers HYBRID et n'entrent pas dans « Fais ton repas » | M-03 (six catégories) |
 | D-22 | « Fais ton repas » offre aussi des **repas complets** : un plat qui ne se sépare pas (chili, soupe, cari) se choisit seul, puis passe à « Cuisiner ce repas ». Leur liste est dans `livre/repas.json` (`complets`). Demandé par Alexe le 2026-12-30 pour les soupers de HYBRID 2027 | D-18 (un plat qui ne se sépare pas en était exclu) |
+| D-23 | Une correction triviale dans une recette existante (quantité, unité, temps, température, portions, faute de frappe, note) va directement dans `main`, sans PR ; Claude lance `npm test` avant. Tout le reste garde la PR. Pas de bouton « Modifier » ni de clé GitHub dans le site : les changements se demandent à Claude. Décidé par Alexe et Philippe le 2026-12-30 | D-12 (tout par PR) |
 
-D-16 à D-22 sont adoptées avec la fusion de la PR qui les introduit.
+D-16 à D-23 sont adoptées avec la fusion de la PR qui les introduit.
 
 Conséquence de D-15 : le code, les recettes, les photos et l'historique Git sont visibles de tous, pas seulement de ceux qui ont le lien du site.
 

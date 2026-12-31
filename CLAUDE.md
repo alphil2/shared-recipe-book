@@ -2,7 +2,7 @@
 
 Petit site web familial (mobile d'abord, en français) pour consulter notre livre de recettes. Projet personnel, non commercial. C'est le projet d'Alexe ; Philippe et elle sont les deux seuls à le modifier.
 
-**État : lot 0 validé le 2026-12-26 ; simplification décidée le même jour (D-11 à D-15) ; interface de consultation prête (lot 1) ; publication en cours (lot 2) ; « Fais ton repas », chrono unique et Chef prep ajoutés le 2026-12-30 (D-18 à D-20).**
+**État : lot 0 validé le 2026-12-26 ; simplification décidée le même jour (D-11 à D-15) ; interface de consultation prête (lot 1) ; publication en cours (lot 2) ; « Fais ton repas », chrono unique et Chef prep ajoutés le 2026-12-30 (D-18 à D-20) ; corrections triviales sans PR (D-23).**
 
 ## L'idée en une phrase
 
@@ -54,6 +54,14 @@ Pour Claude, à chaque recette ajoutée : vérifier si elle peut servir dans « 
 C'est tout. Pas d'approbation à attendre, pas de nom de branche imposé, pas de protection de branche. Si deux PR se marchent sur les pieds, on se parle.
 
 Pour Claude : quand on demande un changement, faire la branche, le commit et la PR d'un coup, sans redemander à chaque étape. Ne jamais fusionner : c'est Alexe ou Philippe qui fusionne.
+
+### Changement trivial : directement dans `main`
+
+Une petite correction dans une recette qui existe déjà se passe de PR (D-23) : une quantité, une unité, un temps, une température, des portions, une faute de frappe, une note.
+
+Pour Claude : faire le changement sur `main` à jour, lancer `npm test`, puis commit et push dans `main`, sans redemander. Dire ensuite ce qui a changé. La liste « Rien de personnel dans le dépôt » s'applique quand même.
+
+Tout le reste garde la PR : nouvelle recette, recette retirée ou scindée, photo, `livre/repas.json`, schéma, code, documents. Dans le doute, une PR.
 
 ## Code
 
