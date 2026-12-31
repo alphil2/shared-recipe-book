@@ -1,0 +1,160 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "chili-mijoteuse",
+    "title": "Chili mijoteuse",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 15,
+    "cookMinutes": 420,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Bœuf haché maigre",
+        "quantity": 600,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Haricots rouges cuits",
+        "quantity": 500,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Haricots noirs cuits",
+        "quantity": 250,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tomates en dés",
+        "quantity": 796,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Poivron",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Oignon",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Maïs",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Riz sec",
+        "quantity": 250,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Épices",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Dorer bœuf; mijoter avec légumes et épices 6–8 h à basse température; servir sur riz."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 674.9,
+      "proteinG": 44.2,
+      "carbsG": 93.4,
+      "fatG": 14,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Épices : nommé dans les étapes, sans quantité dans HYBRID 2027."
+    ],
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU08",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Bœuf haché maigre",
+            "unit": "g",
+            "ref": "boeuf"
+          },
+          {
+            "name": "Haricots rouges cuits",
+            "unit": "g",
+            "ref": "rouges"
+          },
+          {
+            "name": "Haricots noirs cuits",
+            "unit": "g",
+            "ref": "noirs"
+          },
+          {
+            "name": "Tomates en dés",
+            "unit": "ml",
+            "ref": "tomateboite"
+          },
+          {
+            "name": "Poivron",
+            "unit": "g",
+            "ref": "poivron"
+          },
+          {
+            "name": "Oignon",
+            "unit": "g",
+            "ref": "oignon"
+          },
+          {
+            "name": "Maïs",
+            "unit": "g",
+            "ref": "mais"
+          },
+          {
+            "name": "Riz sec",
+            "unit": "g",
+            "ref": "riz"
+          }
+        ]
+      }
+    }
+  }
+}

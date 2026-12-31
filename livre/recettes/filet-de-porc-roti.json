@@ -1,0 +1,78 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "filet-de-porc-roti",
+    "title": "Filet de porc rôti",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Filet de porc",
+        "quantity": 800,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sel et poivre",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Préchauffer le four à 200 °C (400 °F). Assécher le porc, l'huiler, le saler et le poivrer.",
+        "minutes": 10
+      },
+      {
+        "section": null,
+        "text": "Rôtir 25 à 30 minutes, jusqu'à 71 °C (160 °F) au centre.",
+        "minutes": 30
+      },
+      {
+        "section": null,
+        "text": "Laisser reposer 5 minutes, puis trancher.",
+        "minutes": 5
+      }
+    ],
+    "notes": "Durées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Porc érable Dijon »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 215.9,
+      "proteinG": 35.2,
+      "carbsG": 0,
+      "fatG": 8.3,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Porc érable Dijon » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

@@ -1,0 +1,162 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "tofu-sauce-arachide",
+    "title": "Tofu sauce arachide",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 25,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Tofu extra-ferme",
+        "quantity": 800,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Riz sec",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Brocoli",
+        "quantity": 400,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Carotte",
+        "quantity": 200,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Beurre arachide",
+        "quantity": 75,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sauce soya",
+        "quantity": 45,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Miel",
+        "quantity": 20,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Fécule maïs",
+        "quantity": 16,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Enrober tofu de fécule et dorer; mélanger sauce arachide et servir avec riz et légumes."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 637.6,
+      "proteinG": 37.1,
+      "carbsG": 72.7,
+      "fatG": 23.3,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU17",
+        "version": 1,
+        "category": "Souper",
+        "freezer": false,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Tofu extra-ferme",
+            "unit": "g",
+            "ref": "tofu"
+          },
+          {
+            "name": "Riz sec",
+            "unit": "g",
+            "ref": "riz"
+          },
+          {
+            "name": "Brocoli",
+            "unit": "g",
+            "ref": "brocoli"
+          },
+          {
+            "name": "Carotte",
+            "unit": "g",
+            "ref": "carotte"
+          },
+          {
+            "name": "Beurre arachide",
+            "unit": "g",
+            "ref": "arachide"
+          },
+          {
+            "name": "Sauce soya",
+            "unit": "ml",
+            "ref": "soya"
+          },
+          {
+            "name": "Miel",
+            "unit": "g",
+            "ref": "miel"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          },
+          {
+            "name": "Fécule maïs",
+            "unit": "g",
+            "ref": "fecule"
+          }
+        ]
+      }
+    }
+  }
+}

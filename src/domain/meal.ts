@@ -1,10 +1,10 @@
 /** « Fais ton repas » : une protéine, puis la sauce et les accompagnements qui vont avec. Forme de livre/repas.json. */
 import type { StoredRecipe } from './recipe';
 
-export interface MealFile { proteines: { recette: string; sauces: string[]; accompagnements: string[] }[] }
+export interface MealFile { proteines: { recette: string; sauces: string[]; accompagnements: string[] }[]; /** Plats qui contiennent déjà tout. */ complets?: string[] }
 export interface MealOption { protein: StoredRecipe; sauces: StoredRecipe[]; sides: StoredRecipe[] }
-export interface MealChoice { protein: string | null; sauce: string | null; sides: string[] }
-export const NO_MEAL: MealChoice = { protein: null, sauce: null, sides: [] };
+export interface MealChoice { protein: string | null; sauce: string | null; sides: string[]; /** Un repas complet, choisi seul. */ complete: string | null }
+export const NO_MEAL: MealChoice = { protein: null, sauce: null, sides: [], complete: null };
 export const MAX_SIDES = 2;
 
 /** Rattache les identifiants aux recettes du livre. Un identifiant sans recette est écarté. */
@@ -13,13 +13,19 @@ export function mealOptions(file: MealFile, recipes: StoredRecipe[]): MealOption
   return file.proteines.flatMap((p) => { const [protein] = find([p.recette]); return protein ? [{ protein, sauces: find(p.sauces), sides: find(p.accompagnements) }] : []; });
 }
 
+/** Les repas complets, dans l'ordre alphabétique. Un identifiant sans recette est écarté. */
+export function completeMeals(file: MealFile, recipes: StoredRecipe[]): StoredRecipe[] {
+  return recipes.filter((r) => file.complets?.includes(r.id)).sort((a, b) => a.title.localeCompare(b.title, 'fr'));
+}
+
 /** Deux accompagnements au plus : un troisième remplace le plus ancien. */
 export function toggleSide(sides: string[], id: string): string[] {
   return sides.includes(id) ? sides.filter((s) => s !== id) : [...sides, id].slice(-MAX_SIDES);
 }
 
-/** Les recettes du repas choisi : protéine, sauce, accompagnements. */
-export function chosenRecipes(options: MealOption[], c: MealChoice): StoredRecipe[] {
+/** Les recettes du repas choisi : un repas complet, ou protéine, sauce, accompagnements. */
+export function chosenRecipes(options: MealOption[], complete: StoredRecipe[], c: MealChoice): StoredRecipe[] {
+  if (c.complete) return complete.filter((r) => r.id === c.complete);
   const o = options.find((m) => m.protein.id === c.protein);
   return o ? [o.protein, ...o.sauces.filter((r) => r.id === c.sauce), ...o.sides.filter((r) => c.sides.includes(r.id))] : [];
 }

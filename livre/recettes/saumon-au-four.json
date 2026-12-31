@@ -1,0 +1,73 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "saumon-au-four",
+    "title": "Saumon au four",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Saumon",
+        "quantity": 750,
+        "unit": "g",
+        "note": "en 5 morceaux"
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sel et poivre",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Préchauffer le four à 200 °C (400 °F). Assécher le saumon, l'huiler, le saler et le poivrer.",
+        "minutes": 10
+      },
+      {
+        "section": null,
+        "text": "Cuire 12 à 14 minutes, selon l'épaisseur, jusqu'à 70 °C (158 °F) au centre.",
+        "minutes": 14
+      }
+    ],
+    "notes": "Durées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Saumon érable Dijon »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 335.9,
+      "proteinG": 30,
+      "carbsG": 0,
+      "fatG": 22.2,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Saumon érable Dijon » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

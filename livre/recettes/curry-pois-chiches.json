@@ -1,0 +1,148 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "curry-pois-chiches",
+    "title": "Curry pois chiches",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 15,
+    "cookMinutes": 25,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Pois chiches cuits",
+        "quantity": 750,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Riz sec",
+        "quantity": 250,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Lait coco entier",
+        "quantity": 400,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tomates en dés",
+        "quantity": 400,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Épinards",
+        "quantity": 200,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Oignon",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 250,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Épices",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mijoter pois chiches, tomates, coco et épices; ajouter épinards; servir sur riz avec yogourt."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 652.5,
+      "proteinG": 25.7,
+      "carbsG": 92,
+      "fatG": 20.9,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Épices : nommé dans les étapes, sans quantité dans HYBRID 2027."
+    ],
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU18",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Pois chiches cuits",
+            "unit": "g",
+            "ref": "pois"
+          },
+          {
+            "name": "Riz sec",
+            "unit": "g",
+            "ref": "riz"
+          },
+          {
+            "name": "Lait coco entier",
+            "unit": "ml",
+            "ref": "coco"
+          },
+          {
+            "name": "Tomates en dés",
+            "unit": "ml",
+            "ref": "tomateboite"
+          },
+          {
+            "name": "Épinards",
+            "unit": "g",
+            "ref": "epinard"
+          },
+          {
+            "name": "Oignon",
+            "unit": "g",
+            "ref": "oignon"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          }
+        ]
+      }
+    }
+  }
+}

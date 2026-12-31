@@ -1,0 +1,162 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "soupe-lentilles-legumes",
+    "title": "Soupe lentilles légumes",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 15,
+    "cookMinutes": 30,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Lentilles sèches",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pommes de terre crues",
+        "quantity": 500,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Carotte",
+        "quantity": 180,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Céleri",
+        "quantity": 120,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Oignon",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tomates en dés",
+        "quantity": 796,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Bouillon",
+        "quantity": 1500,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 27,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pain multigrain",
+        "quantity": 200,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Revenir légumes, ajouter lentilles, pommes de terre, tomates et bouillon; mijoter et servir avec pain."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 550.2,
+      "proteinG": 27.4,
+      "carbsG": 91.1,
+      "fatG": 9.2,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU19",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Lentilles sèches",
+            "unit": "g",
+            "ref": "lentillessec"
+          },
+          {
+            "name": "Pommes de terre crues",
+            "unit": "g",
+            "ref": "patate"
+          },
+          {
+            "name": "Carotte",
+            "unit": "g",
+            "ref": "carotte"
+          },
+          {
+            "name": "Céleri",
+            "unit": "g",
+            "ref": "celeri"
+          },
+          {
+            "name": "Oignon",
+            "unit": "g",
+            "ref": "oignon"
+          },
+          {
+            "name": "Tomates en dés",
+            "unit": "ml",
+            "ref": "tomateboite"
+          },
+          {
+            "name": "Bouillon",
+            "unit": "ml",
+            "ref": "bouillon"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          },
+          {
+            "name": "Pain multigrain",
+            "unit": "g",
+            "ref": "pain"
+          }
+        ]
+      }
+    }
+  }
+}

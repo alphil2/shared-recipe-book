@@ -1,0 +1,102 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "crepes-proteinees",
+    "title": "Crêpes protéinées",
+    "description": null,
+    "category": "breakfast",
+    "tags": [],
+    "servings": 8,
+    "yield": null,
+    "prepMinutes": 5,
+    "cookMinutes": 15,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Œuf entier",
+        "quantity": 200,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Protéines végétales vanille",
+        "quantity": 41,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Farine tout usage",
+        "quantity": 125,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Lait 2 %",
+        "quantity": 500,
+        "unit": "ml",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mélanger et cuire en huit crêpes."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 146.4,
+      "proteinG": 10.7,
+      "carbsG": 15.4,
+      "fatG": 4.2,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "DEJ06-base",
+        "version": 1,
+        "category": "Déjeuner",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Œuf entier",
+            "unit": "g",
+            "ref": "oeuf"
+          },
+          {
+            "name": "Protéines végétales vanille",
+            "unit": "g",
+            "ref": "vanille"
+          },
+          {
+            "name": "Farine tout usage",
+            "unit": "g",
+            "ref": "farine"
+          },
+          {
+            "name": "Lait 2 %",
+            "unit": "ml",
+            "ref": "lait"
+          }
+        ]
+      }
+    }
+  }
+}

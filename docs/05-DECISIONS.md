@@ -51,8 +51,9 @@ Décidée par Philippe après le lot 0 : le projet doit être le moins complexe 
 | D-19 | « Cuisiner ce repas » : les ingrédients de toutes les recettes choisies, puis les étapes par recette ou sur **un seul chrono** à rebours, où chaque recette finit au moment de servir. Pour ça, le contrat passe en 1.1 : une étape peut porter sa durée (`minutes`). Rien n'est deviné : une recette sans durées n'est pas placée sur le chrono. Le chrono est visuel, sans son ni notification | — |
 | D-20 | « Chef prep », dans « Cuisiner ce repas » : la mise en place à cocher avant de cuisiner (couper, mesurer, mettre en bols). C'est la liste des ingrédients avec leur note de préparation ; aucune donnée nouvelle. Les coches durent le temps de la visite | — |
 | D-21 | Septième catégorie, « Cosmétiques » (`cosmetic`), pour les soins maison comme l'huile à barbe. Le contrat passe en 1.2. Ces recettes ne s'exportent pas vers HYBRID et n'entrent pas dans « Fais ton repas » | M-03 (six catégories) |
+| D-22 | « Fais ton repas » offre aussi des **repas complets** : un plat qui ne se sépare pas (chili, soupe, cari) se choisit seul, puis passe à « Cuisiner ce repas ». Leur liste est dans `livre/repas.json` (`complets`). Demandé par Alexe le 2026-12-30 pour les soupers de HYBRID 2027 | D-18 (un plat qui ne se sépare pas en était exclu) |
 
-D-16 à D-21 sont adoptées avec la fusion de la PR qui les introduit.
+D-16 à D-22 sont adoptées avec la fusion de la PR qui les introduit.
 
 Conséquence de D-15 : le code, les recettes, les photos et l'historique Git sont visibles de tous, pas seulement de ceux qui ont le lien du site.
 

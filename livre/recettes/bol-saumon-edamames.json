@@ -1,0 +1,150 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "bol-saumon-edamames",
+    "title": "Bol saumon edamames",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 20,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Saumon cru",
+        "quantity": 650,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Riz sec",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Edamames cuits",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Concombre",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Carotte",
+        "quantity": 120,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Avocat",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sauce soya",
+        "quantity": 45,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile sésame",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Cuire saumon, riz et edamames; assembler avec légumes et sauce."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 657.5,
+      "proteinG": 39.4,
+      "carbsG": 61,
+      "fatG": 27.5,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU13",
+        "version": 1,
+        "category": "Souper",
+        "freezer": false,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Saumon cru",
+            "unit": "g",
+            "ref": "saumon"
+          },
+          {
+            "name": "Riz sec",
+            "unit": "g",
+            "ref": "riz"
+          },
+          {
+            "name": "Edamames cuits",
+            "unit": "g",
+            "ref": "edamame"
+          },
+          {
+            "name": "Concombre",
+            "unit": "g",
+            "ref": "concombre"
+          },
+          {
+            "name": "Carotte",
+            "unit": "g",
+            "ref": "carotte"
+          },
+          {
+            "name": "Avocat",
+            "unit": "g",
+            "ref": "avocat"
+          },
+          {
+            "name": "Sauce soya",
+            "unit": "ml",
+            "ref": "soya"
+          },
+          {
+            "name": "Huile sésame",
+            "unit": "g",
+            "ref": "huile-sesame"
+          }
+        ]
+      }
+    }
+  }
+}

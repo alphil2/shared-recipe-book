@@ -56,11 +56,12 @@ Le chrono unique d'un repas vient des `minutes` des étapes : chaque recette est
       "sauces": ["sauce-poires-vinaigre-cidre"],
       "accompagnements": ["pommes-de-terre-rissolees"]
     }
-  ]
+  ],
+  "complets": ["chili-mijoteuse"]
 }
 ```
 
-Chaque valeur est l'`id` d'une recette du livre. Une protéine n'apparaît qu'une fois ; `sauces` et `accompagnements` peuvent être vides. Les contrôles refusent un `id` inconnu.
+Chaque valeur est l'`id` d'une recette du livre. Une protéine n'apparaît qu'une fois ; `sauces` et `accompagnements` peuvent être vides. `complets`, facultatif, nomme les plats qui contiennent déjà tout (D-22). Les contrôles refusent un `id` inconnu.
 
 ## 3. Doublons
 
@@ -90,7 +91,7 @@ Résultat : `hybrid2027.foodLibrary` 1.0, une entrée de type `recipe` par recet
 
 | Natif | HYBRID | Règle |
 |---|---|---|
-| `id` | `id` | identique |
+| `id` | `id` | `interop.hybrid2027.id` s'il existe, sinon identique |
 | `revision` | `version` | version HYBRID d'origine (1 si aucune) + `revision` − 1 |
 | `title` | `name` | |
 | `category` | `category` | libellé français ; le libellé HYBRID d'origine est repris si la catégorie n'a pas changé |
@@ -129,6 +130,7 @@ La sauvegarde contient des **données de santé**. Elle est lue uniquement sur l
 | `values`, si la référence est autre (100 g) | `recipe.total` ÷ portions si disponible, sinon inconnu |
 | `notes` | `notes` ; la description n'est pas devinée |
 | `favorite` | ignoré : les favoris sont personnels |
+| `id` refusé comme nom de fichier (« SOU01 ») | nouvel `id` tiré du titre ; l'original va dans `interop.hybrid2027.id` |
 | champs sans équivalent | `interop.hybrid2027` |
 
 Les recettes des **menus** HYBRID (`hybrid2027.nutritionPlan`) ne sont pas lues. Il faut d'abord les ajouter à la bibliothèque dans HYBRID.

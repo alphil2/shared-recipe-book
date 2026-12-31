@@ -1,0 +1,148 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "overnight-pomme-cannelle",
+    "title": "Overnight pomme-cannelle",
+    "description": null,
+    "category": "breakfast",
+    "tags": [],
+    "servings": 1,
+    "yield": null,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Flocons avoine",
+        "quantity": 30,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Lait 2 %",
+        "quantity": 125,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 115,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Protéines végétales vanille",
+        "quantity": 20.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pomme",
+        "quantity": 91,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Noix Grenoble",
+        "quantity": 10,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sirop érable",
+        "quantity": 7,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Cannelle",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mélanger et réfrigérer toute la nuit."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 474.6,
+      "proteinG": 36.2,
+      "carbsG": 50.7,
+      "fatG": 15.4,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Cannelle : nommé seulement dans le titre, sans quantité dans HYBRID 2027."
+    ],
+    "interop": {
+      "hybrid2027": {
+        "id": "DEJ03",
+        "version": 1,
+        "category": "Déjeuner",
+        "freezer": false,
+        "leftovers": false,
+        "ingredientRefs": [
+          {
+            "name": "Flocons avoine",
+            "unit": "g",
+            "ref": "avoine"
+          },
+          {
+            "name": "Lait 2 %",
+            "unit": "ml",
+            "ref": "lait"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          },
+          {
+            "name": "Protéines végétales vanille",
+            "unit": "g",
+            "ref": "vanille"
+          },
+          {
+            "name": "Pomme",
+            "unit": "g",
+            "ref": "pomme"
+          },
+          {
+            "name": "Noix Grenoble",
+            "unit": "g",
+            "ref": "noix"
+          },
+          {
+            "name": "Sirop érable",
+            "unit": "g",
+            "ref": "erable"
+          }
+        ]
+      }
+    }
+  }
+}

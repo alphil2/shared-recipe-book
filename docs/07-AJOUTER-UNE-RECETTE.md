@@ -53,7 +53,7 @@ Un soin maison (huile à barbe, baume) va dans la catégorie `cosmetic`, avec `"
 | Sauce | `side` | « Sauce » |
 | Accompagnement (féculent, légume, salade) | `side` | aucun |
 
-Chaque fichier est une recette complète : ses propres ingrédients, ses propres étapes, son titre. Une étape ne dépend pas d'une autre recette (pas de « dans la poêle du saumon » sans autre possibilité). Un plat qui ne se sépare pas (mijoté, lasagne, bol) reste une seule recette et ne va pas dans « Fais ton repas ».
+Chaque fichier est une recette complète : ses propres ingrédients, ses propres étapes, son titre. Une étape ne dépend pas d'une autre recette (pas de « dans la poêle du saumon » sans autre possibilité). Un plat qui ne se sépare pas (mijoté, lasagne, bol) reste une seule recette : si c'est un repas, l'inscrire dans `complets` de `livre/repas.json`, sans rien changer d'autre.
 
 **2. Donner une durée à chaque étape.** `"minutes": 12`, en minutes entières, attente comprise (cuisson, repos, eau à faire bouillir), et `"schemaVersion": "1.1"`. La dernière étape finit au moment de servir. S'il manque une seule durée, la recette reste hors du chrono unique. Une durée absente de l'original n'est pas inventée : la laisser vide, ou la proposer en le notant dans `reviewNotes`.
 

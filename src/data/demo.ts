@@ -39,6 +39,6 @@ const SEEDS: Seed[] = [
 export const demoMeals: MealFile = { proteines: [
   { recette: 'demo-poulet', sauces: ['demo-sauce'], accompagnements: ['demo-legumes', 'demo-salade'] },
   { recette: 'demo-lentilles', sauces: [], accompagnements: ['demo-salade'] },
-] };
+], complets: ['demo-lentilles', 'demo-poulet'] };
 
 export const demoRecipes = (): StoredRecipe[] => SEEDS.map((r) => ({ revision: 1, tags: [], createdAt: '2026-12-26T12:00:00.000Z', updatedAt: '2026-12-26T12:00:00.000Z', ...structuredClone(r) }));

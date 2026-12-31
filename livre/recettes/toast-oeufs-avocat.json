@@ -1,0 +1,117 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "toast-oeufs-avocat",
+    "title": "Toast œufs avocat",
+    "description": null,
+    "category": "breakfast",
+    "tags": [],
+    "servings": 1,
+    "yield": null,
+    "prepMinutes": 10,
+    "cookMinutes": 0,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Œuf entier",
+        "quantity": 100,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pain multigrain",
+        "quantity": 40,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Avocat",
+        "quantity": 75,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 4.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tomates",
+        "quantity": 50,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Cuire les œufs et servir avec toast et avocat."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 411.8,
+      "proteinG": 18.6,
+      "carbsG": 26.2,
+      "fatG": 26.7,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "HYBRID 2027 indique 0 minute de cuisson, mais les étapes demandent de cuire les œufs."
+    ],
+    "interop": {
+      "hybrid2027": {
+        "id": "DEJ07",
+        "version": 1,
+        "category": "Déjeuner",
+        "freezer": false,
+        "leftovers": false,
+        "ingredientRefs": [
+          {
+            "name": "Œuf entier",
+            "unit": "g",
+            "ref": "oeuf"
+          },
+          {
+            "name": "Pain multigrain",
+            "unit": "g",
+            "ref": "pain"
+          },
+          {
+            "name": "Avocat",
+            "unit": "g",
+            "ref": "avocat"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          },
+          {
+            "name": "Tomates",
+            "unit": "g",
+            "ref": "tomate"
+          }
+        ]
+      }
+    }
+  }
+}

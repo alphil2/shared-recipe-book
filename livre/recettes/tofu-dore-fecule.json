@@ -1,0 +1,78 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "tofu-dore-fecule",
+    "title": "Tofu doré à la fécule",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Tofu extra-ferme",
+        "quantity": 800,
+        "unit": "g",
+        "note": "épongé, en cubes"
+      },
+      {
+        "section": null,
+        "name": "Fécule maïs",
+        "quantity": 16,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Enrober les cubes de tofu de fécule.",
+        "minutes": 3
+      },
+      {
+        "section": null,
+        "text": "Chauffer l'huile dans une grande poêle à feu moyen-vif.",
+        "minutes": 2
+      },
+      {
+        "section": null,
+        "text": "Dorer le tofu 10 à 12 minutes, en le retournant pour colorer tous les côtés.",
+        "minutes": 12
+      }
+    ],
+    "notes": "Durées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Tofu sauce arachide »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 268.1,
+      "proteinG": 25.6,
+      "carbsG": 7.7,
+      "fatG": 15.5,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Tofu sauce arachide » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

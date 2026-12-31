@@ -1,0 +1,156 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "poulet-citron-feta-orzo",
+    "title": "Poulet citron feta orzo",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 25,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Poulet cru",
+        "quantity": 750,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pâtes sèches",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Feta",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tomates",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Épinards",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Jus citron",
+        "quantity": 60,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 27,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Ail",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      },
+      {
+        "section": null,
+        "name": "Origan",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Cuire orzo. Dorer poulet avec ail et origan; ajouter légumes, citron, orzo et feta."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 572.6,
+      "proteinG": 47.8,
+      "carbsG": 55.9,
+      "fatG": 16.9,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Ail : nommé dans les étapes, sans quantité dans HYBRID 2027.",
+      "Origan : nommé dans les étapes, sans quantité dans HYBRID 2027."
+    ],
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU01",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Poulet cru",
+            "unit": "g",
+            "ref": "poulet"
+          },
+          {
+            "name": "Pâtes sèches",
+            "unit": "g",
+            "ref": "pates"
+          },
+          {
+            "name": "Feta",
+            "unit": "g",
+            "ref": "feta"
+          },
+          {
+            "name": "Tomates",
+            "unit": "g",
+            "ref": "tomate"
+          },
+          {
+            "name": "Épinards",
+            "unit": "g",
+            "ref": "epinard"
+          },
+          {
+            "name": "Jus citron",
+            "unit": "g",
+            "ref": "citron"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          }
+        ]
+      }
+    }
+  }
+}

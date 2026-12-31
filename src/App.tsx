@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useRef, useState, useSyncExternalStore } from 'react';
-import { meals, recipes } from './data/store';
+import { fullMeals, meals, recipes } from './data/store';
 import { chosenRecipes, NO_MEAL, type MealChoice } from './domain/meal';
 import { NO_FILTERS, type Filters } from './domain/search';
 import { Library } from './screens/Library';
@@ -21,7 +21,7 @@ export function App() {
   /** Fin du chrono du repas, gardée ici pour survivre à un détour par une fiche. */
   const [endAt, setEndAt] = useState<number | null>(null);
   const [prepped, setPrepped] = useState<ReadonlySet<string>>(new Set());
-  const cooking = chosenRecipes(meals, meal);
+  const cooking = chosenRecipes(meals, fullMeals, meal);
   const scroll = useRef<Record<string, number>>({});
   const route = `${page}/${rawId ?? ''}`;
   let id = rawId; try { id = rawId && decodeURIComponent(rawId); } catch { /* lien abîmé : recette introuvable */ }

@@ -1,0 +1,126 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "overnight-original",
+    "title": "Overnight original",
+    "description": null,
+    "category": "breakfast",
+    "tags": [],
+    "servings": 1,
+    "yield": null,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Flocons avoine",
+        "quantity": 20,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Lait 2 %",
+        "quantity": 83,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 57.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Petits fruits",
+        "quantity": 140,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Whey chocolat",
+        "quantity": 20,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Beurre arachide",
+        "quantity": 15,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mélanger et réfrigérer toute la nuit."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 394.5,
+      "proteinG": 28.2,
+      "carbsG": 44.9,
+      "fatG": 12.3,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "DEJ01",
+        "version": 1,
+        "category": "Déjeuner",
+        "freezer": false,
+        "leftovers": false,
+        "ingredientRefs": [
+          {
+            "name": "Flocons avoine",
+            "unit": "g",
+            "ref": "avoine"
+          },
+          {
+            "name": "Lait 2 %",
+            "unit": "ml",
+            "ref": "lait"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          },
+          {
+            "name": "Petits fruits",
+            "unit": "g",
+            "ref": "fruits"
+          },
+          {
+            "name": "Whey chocolat",
+            "unit": "g",
+            "ref": "whey"
+          },
+          {
+            "name": "Beurre arachide",
+            "unit": "g",
+            "ref": "arachide"
+          }
+        ]
+      }
+    }
+  }
+}

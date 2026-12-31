@@ -1,0 +1,155 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "tacos-poisson",
+    "title": "Tacos poisson",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 25,
+    "cookMinutes": 15,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Morue crue",
+        "quantity": 750,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Tortilla",
+        "quantity": 450,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Chou",
+        "quantity": 400,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Avocat",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Maïs",
+        "quantity": 200,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Jus de lime",
+        "quantity": 60,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Épices",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Cuire poisson épicé; mélanger chou, yogourt et lime; garnir tortillas."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 599.8,
+      "proteinG": 40.7,
+      "carbsG": 66.2,
+      "fatG": 21.1,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Épices : nommé dans les étapes, sans quantité dans HYBRID 2027."
+    ],
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU14",
+        "version": 1,
+        "category": "Souper",
+        "freezer": false,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Morue crue",
+            "unit": "g",
+            "ref": "morue"
+          },
+          {
+            "name": "Tortilla",
+            "unit": "g",
+            "ref": "tortilla"
+          },
+          {
+            "name": "Chou",
+            "unit": "g",
+            "ref": "chou"
+          },
+          {
+            "name": "Avocat",
+            "unit": "g",
+            "ref": "avocat"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          },
+          {
+            "name": "Maïs",
+            "unit": "g",
+            "ref": "mais"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "poulet-mediterraneen",
+    "title": "Poulet méditerranéen",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 15,
+    "cookMinutes": 35,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Poulet cru",
+        "quantity": 800,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Pommes de terre crues",
+        "quantity": 1000,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Poivron",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Courgette",
+        "quantity": 400,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Oignon",
+        "quantity": 150,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Feta",
+        "quantity": 100,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 40.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Jus citron",
+        "quantity": 30,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Herbes",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Cuire sur plaque à 220 °C avec herbes; ajouter feta au service."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 516.1,
+      "proteinG": 44.7,
+      "carbsG": 44,
+      "fatG": 17.1,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Herbes : nommé dans les étapes, sans quantité dans HYBRID 2027."
+    ],
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU03",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Poulet cru",
+            "unit": "g",
+            "ref": "poulet"
+          },
+          {
+            "name": "Pommes de terre crues",
+            "unit": "g",
+            "ref": "patate"
+          },
+          {
+            "name": "Poivron",
+            "unit": "g",
+            "ref": "poivron"
+          },
+          {
+            "name": "Courgette",
+            "unit": "g",
+            "ref": "courgette"
+          },
+          {
+            "name": "Oignon",
+            "unit": "g",
+            "ref": "oignon"
+          },
+          {
+            "name": "Feta",
+            "unit": "g",
+            "ref": "feta"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          },
+          {
+            "name": "Jus citron",
+            "unit": "g",
+            "ref": "citron"
+          }
+        ]
+      }
+    }
+  }
+}

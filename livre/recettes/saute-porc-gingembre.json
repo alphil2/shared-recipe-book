@@ -1,0 +1,160 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "saute-porc-gingembre",
+    "title": "Sauté porc gingembre",
+    "description": null,
+    "category": "meal",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": 25,
+    "cookMinutes": 15,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Filet de porc cru",
+        "quantity": 750,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Nouilles riz sèches",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Brocoli",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Carotte",
+        "quantity": 200,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Poivron",
+        "quantity": 300,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sauce soya",
+        "quantity": 60,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Miel",
+        "quantity": 40,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile sésame",
+        "quantity": 13.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Gingembre",
+        "quantity": null,
+        "unit": null,
+        "note": "au goût"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Cuire nouilles; sauter porc et légumes puis ajouter sauce et nouilles."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 544.7,
+      "proteinG": 40.8,
+      "carbsG": 74.7,
+      "fatG": 8.9,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Gingembre : nommé seulement dans le titre, sans quantité dans HYBRID 2027."
+    ],
+    "interop": {
+      "hybrid2027": {
+        "id": "SOU11",
+        "version": 1,
+        "category": "Souper",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Filet de porc cru",
+            "unit": "g",
+            "ref": "porc"
+          },
+          {
+            "name": "Nouilles riz sèches",
+            "unit": "g",
+            "ref": "nouillesriz"
+          },
+          {
+            "name": "Brocoli",
+            "unit": "g",
+            "ref": "brocoli"
+          },
+          {
+            "name": "Carotte",
+            "unit": "g",
+            "ref": "carotte"
+          },
+          {
+            "name": "Poivron",
+            "unit": "g",
+            "ref": "poivron"
+          },
+          {
+            "name": "Sauce soya",
+            "unit": "ml",
+            "ref": "soya"
+          },
+          {
+            "name": "Miel",
+            "unit": "g",
+            "ref": "miel"
+          },
+          {
+            "name": "Huile sésame",
+            "unit": "g",
+            "ref": "huile-sesame"
+          }
+        ]
+      }
+    }
+  }
+}

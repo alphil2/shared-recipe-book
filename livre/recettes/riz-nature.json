@@ -1,0 +1,71 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.1",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "riz-nature",
+    "title": "Riz nature",
+    "description": null,
+    "category": "side",
+    "tags": [],
+    "servings": 5,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": null,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Riz sec",
+        "quantity": 350,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Eau",
+        "quantity": null,
+        "unit": null,
+        "note": "selon l'emballage"
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Rincer le riz. Le mettre dans une casserole avec l'eau et porter à ébullition.",
+        "minutes": 7
+      },
+      {
+        "section": null,
+        "text": "Couvrir et cuire à feu doux environ 18 minutes, ou selon l'emballage.",
+        "minutes": 18
+      },
+      {
+        "section": null,
+        "text": "Retirer du feu et laisser reposer 5 minutes à couvert. Défaire à la fourchette.",
+        "minutes": 5
+      }
+    ],
+    "notes": "Pour le tofu, HYBRID 2027 prévoit 300 g de riz plutôt que 350 g.\nDurées et températures proposées par Claude, à valider en cuisinant.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": "HYBRID 2027, tiré de « Poulet teriyaki », « Saumon érable Dijon », « Tofu sauce arachide »",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 255.5,
+      "proteinG": 4.9,
+      "carbsG": 56,
+      "fatG": 0.5,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "reviewNotes": [
+      "Séparé de « Poulet teriyaki », « Saumon érable Dijon », « Tofu sauce arachide » pour « Fais ton repas ». Étapes, durées et températures rédigées par Claude, à valider en cuisinant."
+    ]
+  }
+}

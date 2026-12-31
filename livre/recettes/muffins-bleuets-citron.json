@@ -1,0 +1,178 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "muffins-bleuets-citron",
+    "title": "Muffins Bleuets citron",
+    "description": null,
+    "category": "snack",
+    "tags": [],
+    "servings": 12,
+    "yield": null,
+    "prepMinutes": 10,
+    "cookMinutes": 25,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Farine tout usage",
+        "quantity": 187.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Protéines végétales vanille",
+        "quantity": 82,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Œuf entier",
+        "quantity": 100,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 172.5,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Lait 2 %",
+        "quantity": 125,
+        "unit": "ml",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Sirop érable",
+        "quantity": 80,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Huile olive",
+        "quantity": 27,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Bleuets",
+        "quantity": 148,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Poudre à pâte",
+        "quantity": 8,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Jus citron",
+        "quantity": 15,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Mélanger ingrédients humides puis secs."
+      },
+      {
+        "section": null,
+        "text": "Répartir en 12 moules et cuire à 175 °C, 18–25 min."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 157.4,
+      "proteinG": 9.5,
+      "carbsG": 19.9,
+      "fatG": 4.3,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "COL06-B",
+        "version": 1,
+        "category": "Collation",
+        "freezer": true,
+        "leftovers": true,
+        "ingredientRefs": [
+          {
+            "name": "Farine tout usage",
+            "unit": "g",
+            "ref": "farine"
+          },
+          {
+            "name": "Protéines végétales vanille",
+            "unit": "g",
+            "ref": "vanille"
+          },
+          {
+            "name": "Œuf entier",
+            "unit": "g",
+            "ref": "oeuf"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          },
+          {
+            "name": "Lait 2 %",
+            "unit": "ml",
+            "ref": "lait"
+          },
+          {
+            "name": "Sirop érable",
+            "unit": "g",
+            "ref": "erable"
+          },
+          {
+            "name": "Huile olive",
+            "unit": "g",
+            "ref": "huile"
+          },
+          {
+            "name": "Bleuets",
+            "unit": "g",
+            "ref": "bleuets"
+          },
+          {
+            "name": "Poudre à pâte",
+            "unit": "g",
+            "ref": "poudre"
+          },
+          {
+            "name": "Jus citron",
+            "unit": "g",
+            "ref": "citron"
+          }
+        ]
+      }
+    }
+  }
+}

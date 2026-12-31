@@ -1,0 +1,90 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.0",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "crepes-garnies",
+    "title": "Crêpes garnies",
+    "description": null,
+    "category": "breakfast",
+    "tags": [],
+    "servings": 1,
+    "yield": null,
+    "prepMinutes": 5,
+    "cookMinutes": 0,
+    "ingredients": [
+      {
+        "section": null,
+        "name": "Crêpes protéinées",
+        "quantity": 2,
+        "unit": "portion",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Yogourt grec nature",
+        "quantity": 115,
+        "unit": "g",
+        "note": null
+      },
+      {
+        "section": null,
+        "name": "Petits fruits",
+        "quantity": 70,
+        "unit": "g",
+        "note": null
+      }
+    ],
+    "steps": [
+      {
+        "section": null,
+        "text": "Réchauffer les crêpes et garnir."
+      }
+    ],
+    "notes": "Valeurs estimées; assaisonnements au goût non comptés.",
+    "variants": [],
+    "storage": null,
+    "source": {
+      "type": "hybrid2027",
+      "name": null,
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": {
+      "kcal": 407.8,
+      "proteinG": 33,
+      "carbsG": 43.2,
+      "fatG": 11.2,
+      "fiberG": null,
+      "source": "recipe_calculated",
+      "precision": "approximate"
+    },
+    "interop": {
+      "hybrid2027": {
+        "id": "DEJ06",
+        "version": 1,
+        "category": "Déjeuner",
+        "freezer": false,
+        "leftovers": false,
+        "ingredientRefs": [
+          {
+            "name": "Crêpes protéinées",
+            "unit": "portion",
+            "ref": "DEJ06-base"
+          },
+          {
+            "name": "Yogourt grec nature",
+            "unit": "g",
+            "ref": "yog"
+          },
+          {
+            "name": "Petits fruits",
+            "unit": "g",
+            "ref": "fruits"
+          }
+        ]
+      }
+    }
+  }
+}
