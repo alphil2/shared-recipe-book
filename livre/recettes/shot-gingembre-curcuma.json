@@ -1,0 +1,119 @@
+{
+  "format": "sharedRecipeBook.recipe",
+  "schemaVersion": "1.2",
+  "generatedBy": "Claude",
+  "recipe": {
+    "id": "shot-gingembre-curcuma",
+    "title": "Shot gingembre et curcuma",
+    "description": null,
+    "category": "drink",
+    "tags": [],
+    "servings": null,
+    "yield": null,
+    "prepMinutes": null,
+    "cookMinutes": 20,
+    "ingredients": [
+      {
+        "section": "Base",
+        "name": "Gingembre frais",
+        "quantity": 150,
+        "unit": "g",
+        "note": "biologique, râpé"
+      },
+      {
+        "section": "Base",
+        "name": "Curcuma frais",
+        "quantity": 50,
+        "unit": "g",
+        "note": "biologique, râpé"
+      },
+      {
+        "section": "Base",
+        "name": "Eau froide",
+        "quantity": 2000,
+        "unit": "ml",
+        "note": "2 litres"
+      },
+      {
+        "section": "Base",
+        "name": "Poivre noir",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": "biologique, fraîchement moulu"
+      },
+      {
+        "section": "Base",
+        "name": "Poivre de Cayenne",
+        "quantity": 2,
+        "unit": "c. à soupe",
+        "note": "biologique"
+      },
+      {
+        "section": "Au moment de boire",
+        "name": "Citron",
+        "quantity": 0.25,
+        "unit": "unité",
+        "note": "biologique, environ un quart, pressé"
+      },
+      {
+        "section": "Au moment de boire",
+        "name": "Huile d'olive extra vierge",
+        "quantity": null,
+        "unit": null,
+        "note": "biologique, un trait"
+      },
+      {
+        "section": "Au moment de boire",
+        "name": "Miel cru",
+        "quantity": null,
+        "unit": null,
+        "note": "biologique, un trait"
+      }
+    ],
+    "steps": [
+      {
+        "section": "Base",
+        "text": "Râper le gingembre et le curcuma. Les mettre dans une casserole avec l'eau froide."
+      },
+      {
+        "section": "Base",
+        "text": "Ajouter le poivre noir et le poivre de Cayenne."
+      },
+      {
+        "section": "Base",
+        "text": "Porter à ébullition, puis baisser le feu et laisser mijoter 20 minutes.",
+        "minutes": 20
+      },
+      {
+        "section": "Base",
+        "text": "Filtrer dans une passoire fine en pressant la pulpe avec le dos d'une cuillère."
+      },
+      {
+        "section": "Base",
+        "text": "Verser dans des pots de 4 oz (environ 120 ml) en les remplissant à environ 3 oz (90 ml). Laisser refroidir au réfrigérateur."
+      },
+      {
+        "section": "Au moment de boire",
+        "text": "Ajouter au pot froid le jus de citron, l'huile d'olive et le miel. Fermer, agiter et boire."
+      }
+    ],
+    "notes": "Le citron, l'huile et le miel s'ajoutent à froid, juste avant de boire, parce qu'ils supportent mal la chaleur.",
+    "variants": [],
+    "storage": "Au réfrigérateur, en pots fermés.",
+    "source": {
+      "type": "website",
+      "name": "Publication sur X (@gfbeef_)",
+      "author": null,
+      "page": null,
+      "url": null
+    },
+    "nutrition": null,
+    "reviewNotes": [
+      "Traduit de l'anglais.",
+      "Étape « Filtrer » ajoutée à la demande de Philippe : elle n'est pas dans la source, mais les recettes comparables filtrent.",
+      "La source ne dit pas combien de pots on obtient ni combien de temps ça se conserve.",
+      "La source ne dit pas si le citron, l'huile et le miel sont pour un pot ou pour tout le lot ; compris ici comme pour un pot.",
+      "Durée de cuisson : les 20 minutes de mijotage seulement, sans le temps pour porter à ébullition."
+    ]
+  }
+}
