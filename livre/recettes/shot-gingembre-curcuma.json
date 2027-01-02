@@ -86,6 +86,10 @@
       },
       {
         "section": "Base",
+        "text": "Filtrer dans une passoire fine en pressant la pulpe avec le dos d'une cuillère."
+      },
+      {
+        "section": "Base",
         "text": "Verser dans des pots de 4 oz (environ 120 ml) en les remplissant à environ 3 oz (90 ml). Laisser refroidir au réfrigérateur."
       },
       {
@@ -106,7 +110,8 @@
     "nutrition": null,
     "reviewNotes": [
       "Traduit de l'anglais.",
-      "La source ne dit pas s'il faut filtrer avant de mettre en pots, ni combien de pots on obtient, ni combien de temps ça se conserve.",
+      "Étape « Filtrer » ajoutée à la demande de Philippe : elle n'est pas dans la source, mais les recettes comparables filtrent.",
+      "La source ne dit pas combien de pots on obtient ni combien de temps ça se conserve.",
       "La source ne dit pas si le citron, l'huile et le miel sont pour un pot ou pour tout le lot ; compris ici comme pour un pot.",
       "Durée de cuisson : les 20 minutes de mijotage seulement, sans le temps pour porter à ébullition."
     ]
